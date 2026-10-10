@@ -1,0 +1,427 @@
+/* ============================================================
+   DUNGEONS OF DREDMOR - WEB REIMPLEMENTATION DESIGN SYSTEM
+   Dark Gothic Stone, Polished Gold Accents & Rich Roguelike UI
+   ============================================================ */
+
+:root {
+  --bg-dark: #08090c;
+  --bg-surface: #12141c;
+  --bg-card: rgba(22, 25, 36, 0.9);
+  --border-stone: #2e3448;
+  --border-gold: #c5a059;
+  --border-gold-glow: rgba(197, 160, 89, 0.3);
+
+  --text-primary: #f0f2f8;
+  --text-secondary: #9aa2ba;
+  --text-muted: #636b83;
+  --text-gold: #e5c378;
+
+  --hp-red: #d9383a;
+  --hp-gradient: linear-gradient(90deg, #961919 0%, #e63946 100%);
+  --mana-blue: #2a82e4;
+  --mana-gradient: linear-gradient(90deg, #1d4ed8 0%, #38bdf8 100%);
+  --xp-purple: #9333ea;
+  --xp-gradient: linear-gradient(90deg, #6b21a8 0%, #c084fc 100%);
+
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Outfit', -apple-system, sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+
+  --shadow-panel: 0 10px 30px rgba(0, 0, 0, 0.6), 0 0 1px rgba(197, 160, 89, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow: hidden;
+  height: 100vh;
+  width: 100vw;
+  user-select: none;
+}
+
+/* App Container */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Header */
+.game-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 24px;
+  background: linear-gradient(180deg, #161824 0%, #0d0e15 100%);
+  border-bottom: 2px solid var(--border-stone);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  z-index: 20;
+}
+
+.header-branding {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-hero-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid var(--border-gold);
+  background: #1e2230;
+  image-rendering: pixelated;
+  padding: 2px;
+}
+
+.header-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: var(--text-gold);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.header-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.header-stats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(26, 30, 44, 0.8);
+  border: 1px solid var(--border-stone);
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.badge-floor {
+  border-color: rgba(197, 160, 89, 0.4);
+  color: var(--text-gold);
+}
+
+.badge-gold {
+  border-color: rgba(234, 179, 8, 0.3);
+  color: #facc15;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  padding: 7px 16px;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+.btn-primary {
+  background: linear-gradient(180deg, #c5a059 0%, #9e7b36 100%);
+  color: #12141a;
+  border: 1px solid #e5c378;
+  box-shadow: 0 2px 8px rgba(197, 160, 89, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(180deg, #d8b26a 0%, #b38b3f 100%);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: #1f2333;
+  color: var(--text-primary);
+  border: 1px solid var(--border-stone);
+}
+
+.btn-secondary:hover {
+  background: #282e42;
+  border-color: #47506d;
+}
+
+/* Main Layout */
+.game-main {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Canvas Viewport */
+.canvas-viewport {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #050608;
+  overflow: hidden;
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.canvas-vignette {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.85);
+}
+
+.controls-overlay {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 16px;
+  background: rgba(14, 16, 24, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-stone);
+  border-radius: 8px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.controls-overlay strong {
+  color: var(--text-gold);
+}
+
+/* Sidebar */
+.game-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  background: #0d0f17;
+  border-left: 2px solid var(--border-stone);
+  overflow-y: auto;
+}
+
+.panel {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-stone);
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: var(--shadow-panel);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.panel-header h2 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--text-gold);
+  letter-spacing: 1px;
+}
+
+.level-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: #23283c;
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+/* Vitals Bars */
+.vital-group {
+  margin-bottom: 12px;
+}
+
+.vital-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.meter-bar {
+  height: 10px;
+  background: #181b26;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+.meter-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.25s ease-out;
+}
+
+.meter-hp .meter-fill {
+  background: var(--hp-gradient);
+  box-shadow: 0 0 10px rgba(230, 57, 70, 0.4);
+}
+
+.meter-mana .meter-fill {
+  background: var(--mana-gradient);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);
+}
+
+.meter-xp .meter-fill {
+  background: var(--xp-gradient);
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.stat-cell {
+  background: rgba(16, 19, 28, 0.7);
+  border: 1px solid rgba(46, 52, 72, 0.6);
+  border-radius: 6px;
+  padding: 8px 6px;
+  text-align: center;
+  transition: transform 0.15s ease;
+}
+
+.stat-cell:hover {
+  border-color: var(--border-gold);
+  transform: translateY(-1px);
+}
+
+.stat-name {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 2px;
+}
+
+/* Action Log Feed (Iconic Dredmor Ticker) */
+.ticker-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+}
+
+.ticker-badge {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.ticker-feed {
+  flex: 1;
+  overflow-y: auto;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: #090a0f;
+  border: 1px solid var(--border-stone);
+  border-radius: 6px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ticker-feed::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ticker-feed::-webkit-scrollbar-track {
+  background: #090a0f;
+}
+
+.ticker-feed::-webkit-scrollbar-thumb {
+  background: #252a3b;
+  border-radius: 3px;
+}
+
+.log-entry {
+  padding: 4px 6px;
+  border-radius: 4px;
+  border-left: 3px solid transparent;
+}
+
+.log-info {
+  color: #9aa2ba;
+  border-left-color: #4b5563;
+}
+
+.log-combat-player {
+  color: #facc15;
+  border-left-color: #eab308;
+  background: rgba(234, 179, 8, 0.05);
+}
+
+.log-combat-monster {
+  color: #f87171;
+  border-left-color: #ef4444;
+  background: rgba(239, 68, 68, 0.05);
+}
+
+.log-loot {
+  color: #4ade80;
+  border-left-color: #22c55e;
+  background: rgba(34, 197, 94, 0.08);
+}
+
+.log-danger {
+  color: #ff3333;
+  font-weight: bold;
+  border-left-color: #dc2626;
+  background: rgba(220, 38, 38, 0.15);
+}

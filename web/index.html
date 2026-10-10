@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/assets/hero.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Dungeons of Dredmor - Web Reimplementation & Reverse Engineering Engine" />
+    <title>Dungeons of Dredmor - Web Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=MedievalSharp&family=Outfit:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app" class="game-container">
+      <!-- Top Header Navigation -->
+      <header class="game-header">
+        <div class="header-branding">
+          <img src="/assets/hero.png" alt="Dredmor Hero" class="header-hero-icon" />
+          <div>
+            <h1 class="header-title">DUNGEONS OF DREDMOR</h1>
+            <span class="header-subtitle">Reverse-Engineered Web Edition</span>
+          </div>
+        </div>
+
+        <div class="header-stats">
+          <div class="badge badge-floor">
+            <span class="badge-icon">🏰</span>
+            <span id="stat-floor">Floor 1</span>
+          </div>
+          <div class="badge badge-turn">
+            <span class="badge-icon">⏳</span>
+            <span>Turn <strong id="stat-turn">1</strong></span>
+          </div>
+          <div class="badge badge-gold">
+            <span class="badge-icon">💰</span>
+            <span id="stat-gold">50 Zorkmids</span>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="btn-wait" class="btn btn-secondary" title="Wait 1 Turn (Space)">Wait (Space)</button>
+          <button id="btn-restart" class="btn btn-primary" title="New Random Dungeon (R)">New Dungeon (R)</button>
+        </div>
+      </header>
+
+      <!-- Main Game Arena -->
+      <main class="game-main">
+        <!-- Viewport & Canvas -->
+        <div class="canvas-viewport">
+          <canvas id="game-canvas"></canvas>
+          <div class="canvas-vignette"></div>
+
+          <!-- Controls Overlay Tag -->
+          <div class="controls-overlay">
+            <span><strong>WASD / Nyilak:</strong> Mozgás & Támadás</span>
+            <span>•</span>
+            <span><strong>Space:</strong> Várakozás</span>
+            <span>•</span>
+            <span><strong>Enter:</strong> Lejáró (Lépcső)</span>
+          </div>
+        </div>
+
+        <!-- Sidebar / HUD Panels -->
+        <aside class="game-sidebar">
+          <!-- Character Vitals Card -->
+          <section class="panel character-card">
+            <div class="panel-header">
+              <h2 id="player-name">Lord Dredmorter</h2>
+              <span id="player-level" class="level-pill">Level 1</span>
+            </div>
+
+            <!-- Health Bar -->
+            <div class="vital-group">
+              <div class="vital-label">
+                <span>Health</span>
+                <span id="hp-val">45 / 45</span>
+              </div>
+              <div class="meter-bar meter-hp">
+                <div id="hp-fill" class="meter-fill" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <!-- Mana Bar -->
+            <div class="vital-group">
+              <div class="vital-label">
+                <span>Mana</span>
+                <span id="mana-val">25 / 25</span>
+              </div>
+              <div class="meter-bar meter-mana">
+                <div id="mana-fill" class="meter-fill" style="width: 100%;"></div>
+              </div>
+            </div>
+
+            <!-- XP Bar -->
+            <div class="vital-group">
+              <div class="vital-label">
+                <span>Experience</span>
+                <span id="xp-val">0 / 100</span>
+              </div>
+              <div class="meter-bar meter-xp">
+                <div id="xp-fill" class="meter-fill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+              <div class="stat-cell" title="Health and melee damage">
+                <span class="stat-name">Burliness</span>
+                <span id="stat-burliness" class="stat-value">5</span>
+              </div>
+              <div class="stat-cell" title="Mana pool and magic power">
+                <span class="stat-name">Sagacity</span>
+                <span id="stat-sagacity" class="stat-value">4</span>
+              </div>
+              <div class="stat-cell" title="Dodge rate and stealth">
+                <span class="stat-name">Nimbleness</span>
+                <span id="stat-nimbleness" class="stat-value">4</span>
+              </div>
+              <div class="stat-cell" title="Critical strike & counter chance">
+                <span class="stat-name">Caddishness</span>
+                <span id="stat-caddishness" class="stat-value">3</span>
+              </div>
+              <div class="stat-cell" title="Armor absorption">
+                <span class="stat-name">Armor</span>
+                <span id="stat-armor" class="stat-value">2</span>
+              </div>
+              <div class="stat-cell" title="Wand burn & resistances">
+                <span class="stat-name">Savvy</span>
+                <span id="stat-savvy" class="stat-value">3</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Iconic Dredmor Action Ticker Log -->
+          <section class="panel ticker-panel">
+            <div class="panel-header">
+              <h2>Action Log</h2>
+              <span class="ticker-badge">Combat Feed</span>
+            </div>
+            <div id="ticker-feed" class="ticker-feed">
+              <!-- Logs dynamically populated -->
+            </div>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
