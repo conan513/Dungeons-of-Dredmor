@@ -12,138 +12,345 @@
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app" class="game-container">
-      <!-- Top Header Navigation -->
-      <header class="game-header">
-        <div class="header-branding">
-          <img src="/assets/hero.png" alt="Dredmor Hero" class="header-hero-icon" />
-          <div>
-            <h1 class="header-title">DUNGEONS OF DREDMOR</h1>
-            <span class="header-subtitle">Reverse-Engineered Web Edition</span>
+    <!-- CRT Scanline Overlay (Toggleable in Settings) -->
+    <div id="crt-overlay" class="crt-overlay hidden"></div>
+
+    <!-- 1. MAIN TITLE / START MENU SCREEN -->
+    <section id="screen-main-menu" class="screen screen-main-menu">
+      <div class="menu-backdrop"></div>
+      <div class="menu-content-wrapper">
+        <div class="menu-branding">
+          <img src="/assets/ui/menus/main_titletext.png" alt="Dungeons of Dredmor" class="menu-logo-img" />
+          <p class="menu-tagline">Gaslamp Games Classic • Reverse-Engineered Web Edition</p>
+        </div>
+
+        <nav class="main-menu-nav">
+          <button id="btn-menu-newgame" class="menu-btn menu-btn-primary">
+            <span class="btn-glow"></span>
+            <span class="btn-text">⚔️ New Game</span>
+          </button>
+          <button id="btn-menu-continue" class="menu-btn menu-btn-secondary" disabled>
+            <span class="btn-text">📜 Continue Game</span>
+            <span id="save-summary-text" class="btn-subtext">No save file</span>
+          </button>
+          <button id="btn-menu-highscores" class="menu-btn">
+            <span class="btn-text">🏆 Hall of Fame</span>
+          </button>
+          <button id="btn-menu-settings" class="menu-btn">
+            <span class="btn-text">⚙️ Settings</span>
+          </button>
+          <button id="btn-menu-credits" class="menu-btn">
+            <span class="btn-text">📜 Credits</span>
+          </button>
+        </nav>
+
+        <footer class="menu-footer">
+          <span>v1.0.0 Web Reimplementation</span>
+          <span>•</span>
+          <span>Contains 52 Skills & 751 Items</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- 2. CHARACTER CREATION & SKILL SELECTION SCREEN -->
+    <section id="screen-new-game" class="screen screen-new-game hidden">
+      <div class="creation-container">
+        <header class="creation-header">
+          <div class="header-left">
+            <button id="btn-back-to-main" class="btn btn-secondary">◀ Back to Menu</button>
+            <h2 class="creation-title">Character & Skill Selection</h2>
+          </div>
+          <button id="btn-embark" class="btn btn-embark" disabled>
+            ⚔️ Embark into the Dungeon!
+          </button>
+        </header>
+
+        <!-- Top Configuration Bar (Name, Gender, Difficulty) -->
+        <div class="character-config-bar">
+          <!-- Name Input -->
+          <div class="config-group config-name">
+            <label for="char-name-input">Hero Name</label>
+            <div class="input-with-action">
+              <input type="text" id="char-name-input" maxlength="24" value="Lord Eyebrows" />
+              <button id="btn-random-name" class="btn btn-icon" title="Roll random humorous name">🎲</button>
+            </div>
+          </div>
+
+          <!-- Gender / Sprite Selection -->
+          <div class="config-group">
+            <label>Hero Sprite</label>
+            <div class="radio-pill-group">
+              <button id="btn-gender-male" class="pill-btn active">🧔 Lord</button>
+              <button id="btn-gender-female" class="pill-btn">👩 Lady</button>
+            </div>
+          </div>
+
+          <!-- Difficulty Selection -->
+          <div class="config-group">
+            <label for="select-difficulty">Difficulty</label>
+            <select id="select-difficulty" class="custom-select">
+              <option value="Elvishly Easy">🧝 Elvishly Easy</option>
+              <option value="Dwarvish Moderation" selected>⚔️ Dwarvish Moderation</option>
+              <option value="Going Rogue">💀 Going Rogue</option>
+            </select>
+          </div>
+
+          <!-- Permadeath Toggle -->
+          <div class="config-group config-checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="check-permadeath" checked />
+              <span>Permadeath Mode</span>
+            </label>
           </div>
         </div>
 
-        <div class="header-stats">
-          <div class="badge badge-floor">
-            <span class="badge-icon">🏰</span>
-            <span id="stat-floor">Floor 1</span>
+        <!-- Selected Skills Ribbon (7 Slots) -->
+        <div class="selected-skills-section">
+          <div class="section-title-row">
+            <h3>Selected Skill Trees (<span id="selected-skills-count">0</span> / 7)</h3>
+            <div class="skill-actions">
+              <button id="btn-random-skills" class="btn btn-small">🎲 Roll Random 7 Skills</button>
+              <button id="btn-clear-skills" class="btn btn-small btn-secondary">Clear</button>
+            </div>
           </div>
-          <div class="badge badge-turn">
-            <span class="badge-icon">⏳</span>
-            <span>Turn <strong id="stat-turn">1</strong></span>
-          </div>
-          <div class="badge badge-gold">
-            <span class="badge-icon">💰</span>
-            <span id="stat-gold">50 Zorkmids</span>
-          </div>
-        </div>
-
-        <div class="header-actions">
-          <button id="btn-wait" class="btn btn-secondary" title="Wait 1 Turn (Space)">Wait (Space)</button>
-          <button id="btn-restart" class="btn btn-primary" title="New Random Dungeon (R)">New Dungeon (R)</button>
-        </div>
-      </header>
-
-      <!-- Main Game Arena -->
-      <main class="game-main">
-        <!-- Viewport & Canvas -->
-        <div class="canvas-viewport">
-          <canvas id="game-canvas"></canvas>
-          <div class="canvas-vignette"></div>
-
-          <!-- Controls Overlay Tag -->
-          <div class="controls-overlay">
-            <span><strong>WASD / Nyilak:</strong> Mozgás & Támadás</span>
-            <span>•</span>
-            <span><strong>Space:</strong> Várakozás</span>
-            <span>•</span>
-            <span><strong>Enter:</strong> Lejáró (Lépcső)</span>
+          <div id="selected-skills-slots" class="selected-skills-slots">
+            <!-- 7 slots dynamically rendered -->
           </div>
         </div>
 
-        <!-- Sidebar / HUD Panels -->
-        <aside class="game-sidebar">
-          <!-- Character Vitals Card -->
-          <section class="panel character-card">
-            <div class="panel-header">
-              <h2 id="player-name">Lord Dredmorter</h2>
-              <span id="player-level" class="level-pill">Level 1</span>
-            </div>
+        <!-- Skill Pool Browser -->
+        <div class="skill-browser-section">
+          <div class="skill-filter-tabs">
+            <button class="tab-btn active" data-type="all">All Skills (52)</button>
+            <button class="tab-btn" data-type="warrior">⚔️ Warrior</button>
+            <button class="tab-btn" data-type="rogue">🗡️ Rogue</button>
+            <button class="tab-btn" data-type="wizard">🧙 Wizard</button>
+          </div>
+          <div id="skill-grid" class="skill-grid">
+            <!-- Dynamically populated skill cards -->
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <!-- Health Bar -->
-            <div class="vital-group">
-              <div class="vital-label">
-                <span>Health</span>
-                <span id="hp-val">45 / 45</span>
-              </div>
-              <div class="meter-bar meter-hp">
-                <div id="hp-fill" class="meter-fill" style="width: 100%;"></div>
-              </div>
+    <!-- 3. MAIN GAME SCREEN -->
+    <section id="screen-game" class="screen screen-game hidden">
+      <div id="app" class="game-container">
+        <!-- Top Header Navigation -->
+        <header class="game-header">
+          <div class="header-branding">
+            <img id="game-hero-portrait" src="/assets/hero.png" alt="Dredmor Hero" class="header-hero-icon" />
+            <div>
+              <h1 class="header-title">DUNGEONS OF DREDMOR</h1>
+              <span id="game-char-summary" class="header-subtitle">Lord Eyebrows • Dwarvish Moderation</span>
             </div>
+          </div>
 
-            <!-- Mana Bar -->
-            <div class="vital-group">
-              <div class="vital-label">
-                <span>Mana</span>
-                <span id="mana-val">25 / 25</span>
-              </div>
-              <div class="meter-bar meter-mana">
-                <div id="mana-fill" class="meter-fill" style="width: 100%;"></div>
-              </div>
+          <div class="header-stats">
+            <div class="badge badge-floor">
+              <span class="badge-icon">🏰</span>
+              <span id="stat-floor">Floor 1</span>
             </div>
+            <div class="badge badge-turn">
+              <span class="badge-icon">⏳</span>
+              <span>Turn <strong id="stat-turn">1</strong></span>
+            </div>
+            <div class="badge badge-gold">
+              <span class="badge-icon">💰</span>
+              <span id="stat-gold">50 Zorkmids</span>
+            </div>
+          </div>
 
-            <!-- XP Bar -->
-            <div class="vital-group">
-              <div class="vital-label">
-                <span>Experience</span>
-                <span id="xp-val">0 / 100</span>
-              </div>
-              <div class="meter-bar meter-xp">
-                <div id="xp-fill" class="meter-fill" style="width: 0%;"></div>
-              </div>
-            </div>
+          <div class="header-actions">
+            <button id="btn-wait" class="btn btn-secondary" title="Wait 1 Turn (Space)">Wait (Space)</button>
+            <button id="btn-open-pause" class="btn btn-primary" title="Game Menu (ESC)">Menu (ESC)</button>
+          </div>
+        </header>
 
-            <!-- Stats Grid -->
-            <div class="stats-grid">
-              <div class="stat-cell" title="Health and melee damage">
-                <span class="stat-name">Burliness</span>
-                <span id="stat-burliness" class="stat-value">5</span>
-              </div>
-              <div class="stat-cell" title="Mana pool and magic power">
-                <span class="stat-name">Sagacity</span>
-                <span id="stat-sagacity" class="stat-value">4</span>
-              </div>
-              <div class="stat-cell" title="Dodge rate and stealth">
-                <span class="stat-name">Nimbleness</span>
-                <span id="stat-nimbleness" class="stat-value">4</span>
-              </div>
-              <div class="stat-cell" title="Critical strike & counter chance">
-                <span class="stat-name">Caddishness</span>
-                <span id="stat-caddishness" class="stat-value">3</span>
-              </div>
-              <div class="stat-cell" title="Armor absorption">
-                <span class="stat-name">Armor</span>
-                <span id="stat-armor" class="stat-value">2</span>
-              </div>
-              <div class="stat-cell" title="Wand burn & resistances">
-                <span class="stat-name">Savvy</span>
-                <span id="stat-savvy" class="stat-value">3</span>
-              </div>
-            </div>
-          </section>
+        <!-- Main Game Arena -->
+        <main class="game-main">
+          <!-- Viewport & Canvas -->
+          <div class="canvas-viewport">
+            <canvas id="game-canvas"></canvas>
+            <div class="canvas-vignette"></div>
 
-          <!-- Iconic Dredmor Action Ticker Log -->
-          <section class="panel ticker-panel">
-            <div class="panel-header">
-              <h2>Action Log</h2>
-              <span class="ticker-badge">Combat Feed</span>
+            <!-- Controls Overlay Tag -->
+            <div class="controls-overlay">
+              <span><strong>WASD / Nyilak:</strong> Mozgás & Támadás</span>
+              <span>•</span>
+              <span><strong>Space:</strong> Várakozás</span>
+              <span>•</span>
+              <span><strong>Enter:</strong> Lépcső</span>
+              <span>•</span>
+              <span><strong>ESC:</strong> Menü</span>
             </div>
-            <div id="ticker-feed" class="ticker-feed">
-              <!-- Logs dynamically populated -->
-            </div>
-          </section>
-        </aside>
-      </main>
+          </div>
+
+          <!-- Sidebar / HUD Panels -->
+          <aside class="game-sidebar">
+            <!-- Character Vitals Card -->
+            <section class="panel character-card">
+              <div class="panel-header">
+                <h2 id="player-name">Lord Eyebrows</h2>
+                <span id="player-level" class="level-pill">Level 1</span>
+              </div>
+
+              <!-- Health Bar -->
+              <div class="vital-group">
+                <div class="vital-label">
+                  <span>Health</span>
+                  <span id="hp-val">45 / 45</span>
+                </div>
+                <div class="meter-bar meter-hp">
+                  <div id="hp-fill" class="meter-fill" style="width: 100%;"></div>
+                </div>
+              </div>
+
+              <!-- Mana Bar -->
+              <div class="vital-group">
+                <div class="vital-label">
+                  <span>Mana</span>
+                  <span id="mana-val">25 / 25</span>
+                </div>
+                <div class="meter-bar meter-mana">
+                  <div id="mana-fill" class="meter-fill" style="width: 100%;"></div>
+                </div>
+              </div>
+
+              <!-- XP Bar -->
+              <div class="vital-group">
+                <div class="vital-label">
+                  <span>Experience</span>
+                  <span id="xp-val">0 / 100</span>
+                </div>
+                <div class="meter-bar meter-xp">
+                  <div id="xp-fill" class="meter-fill" style="width: 0%;"></div>
+                </div>
+              </div>
+
+              <!-- Stats Grid -->
+              <div class="stats-grid">
+                <div class="stat-cell" title="Health and melee damage">
+                  <span class="stat-name">Burliness</span>
+                  <span id="stat-burliness" class="stat-value">5</span>
+                </div>
+                <div class="stat-cell" title="Mana pool and magic power">
+                  <span class="stat-name">Sagacity</span>
+                  <span id="stat-sagacity" class="stat-value">4</span>
+                </div>
+                <div class="stat-cell" title="Dodge rate and stealth">
+                  <span class="stat-name">Nimbleness</span>
+                  <span id="stat-nimbleness" class="stat-value">4</span>
+                </div>
+                <div class="stat-cell" title="Critical strike & counter chance">
+                  <span class="stat-name">Caddishness</span>
+                  <span id="stat-caddishness" class="stat-value">3</span>
+                </div>
+                <div class="stat-cell" title="Armor absorption">
+                  <span class="stat-name">Armor</span>
+                  <span id="stat-armor" class="stat-value">2</span>
+                </div>
+                <div class="stat-cell" title="Wand burn & resistances">
+                  <span class="stat-name">Savvy</span>
+                  <span id="stat-savvy" class="stat-value">3</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Active Skills Ribbon in HUD -->
+            <section class="panel active-skills-panel">
+              <div class="panel-header">
+                <h3>Active Skills</h3>
+                <span class="ticker-badge">7 Loadout</span>
+              </div>
+              <div id="hud-skills-list" class="hud-skills-list"></div>
+            </section>
+
+            <!-- Iconic Dredmor Action Ticker Log -->
+            <section class="panel ticker-panel">
+              <div class="panel-header">
+                <h2>Action Log</h2>
+                <span class="ticker-badge">Combat Feed</span>
+              </div>
+              <div id="ticker-feed" class="ticker-feed"></div>
+            </section>
+          </aside>
+        </main>
+      </div>
+    </section>
+
+    <!-- 4. PAUSE MODAL -->
+    <div id="modal-pause" class="modal-overlay hidden">
+      <div class="modal-card">
+        <h2 class="modal-title">Game Paused</h2>
+        <div class="modal-actions">
+          <button id="btn-pause-resume" class="btn btn-primary">Resume Game (Esc)</button>
+          <button id="btn-pause-save" class="btn btn-secondary">💾 Save & Quit to Menu</button>
+          <button id="btn-pause-restart" class="btn btn-secondary">🔄 Restart Dungeon</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5. HIGH SCORES MODAL -->
+    <div id="modal-highscores" class="modal-overlay hidden">
+      <div class="modal-card modal-large">
+        <div class="modal-header">
+          <h2 class="modal-title">🏆 Hall of Fame</h2>
+          <button id="btn-close-highscores" class="btn btn-icon">✕</button>
+        </div>
+        <div class="scores-table-container">
+          <table class="scores-table">
+            <thead>
+              <tr>
+                <th>Rank</th>
+                <th>Hero Name</th>
+                <th>Level</th>
+                <th>Floor</th>
+                <th>Turns</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody id="scores-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. SETTINGS MODAL -->
+    <div id="modal-settings" class="modal-overlay hidden">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 class="modal-title">⚙️ Game Settings</h2>
+          <button id="btn-close-settings" class="btn btn-icon">✕</button>
+        </div>
+        <div class="settings-content">
+          <div class="setting-row">
+            <label for="check-crt">Retro CRT Scanlines</label>
+            <input type="checkbox" id="check-crt" />
+          </div>
+          <div class="setting-row">
+            <label for="range-volume">Master Volume</label>
+            <input type="range" id="range-volume" min="0" max="100" value="80" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. CREDITS MODAL -->
+    <div id="modal-credits" class="modal-overlay hidden">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 class="modal-title">📜 Credits & Lore</h2>
+          <button id="btn-close-credits" class="btn btn-icon">✕</button>
+        </div>
+        <div class="credits-text">
+          <p><strong>Original Game:</strong> Dungeons of Dredmor (Gaslamp Games, 2011)</p>
+          <p>Created by Nicholas Vining, Daniel Dunbar, and the Gaslamp Games team.</p>
+          <hr />
+          <p><strong>Reverse Engineering & Web Reimplementation:</strong></p>
+          <p>Extracted from the native unstripped 64-bit Linux ELF binary with complete RTTI inheritance, virtual method tables, and XML game databases.</p>
+        </div>
+      </div>
     </div>
 
     <script type="module" src="/src/main.ts"></script>
