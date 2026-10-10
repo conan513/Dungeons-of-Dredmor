@@ -1,0 +1,36 @@
+#!/bin/sh
+
+# this script is for Linux!
+
+FindPath()
+{
+    X=`which "$1"`
+    Y=`readlink -e "$X"`
+    dirname "$Y"
+}
+
+if [ "${DREDMOR_DATA_PATH}" = "" ]; then
+    DREDMOR_DATA_PATH="`FindPath "$0"`"
+fi
+
+echo "Dredmor: Installed in '$DREDMOR_DATA_PATH'."
+cd "$DREDMOR_DATA_PATH"
+
+# We only have Steamworks SDK for x86 at the moment, so if we were launched
+#  from the Steam Client, force 32-bit for now. We'll remove this when there's
+#  a 64-bit SDK available.
+if [ "$SteamGameId" != "" ]; then
+    DREDMOR_ARCH="x86"
+fi
+
+if [ "${DREDMOR_ARCH}" = "" ]; then
+    DREDMOR_ARCH=`uname -m`
+fi
+
+if [ "${DREDMOR_ARCH}" = "x86_64" ]; then
+    echo "Dredmor: Using amd64 version."
+    LD_LIBRARY_PATH=./amd64:$LD_LIBRARY_PATH exec ./Dredmor-amd64 "$@"
+else
+    echo "Dredmor: Using x86 version."
+    LD_LIBRARY_PATH=./x86:$LD_LIBRARY_PATH exec ./Dredmor-x86 "$@"
+fi

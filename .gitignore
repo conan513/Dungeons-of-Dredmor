@@ -1,0 +1,30 @@
+# Large game media and original binaries
+tunes/
+sfx/
+Dungeons of Dredmor.app/
+amd64/
+x86/
+playLogs/
+Dredmor-amd64
+Dredmor-x86
+
+# Media assets (keep repository lightweight and focused on code)
+*.png
+*.spr
+*.wav
+*.ogg
+*.mp3
+*.ttf
+
+
+# Build & temporary files
+build/
+bin/
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
+.cache/
+.vscode/
+.idea/
