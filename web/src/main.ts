@@ -19,9 +19,7 @@ class DredmorApp {
   private screenGame!: HTMLElement;
   private modalPause!: HTMLElement;
   private modalHighScores!: HTMLElement;
-  private modalSettings!: HTMLElement;
   private modalCredits!: HTMLElement;
-  private crtOverlay!: HTMLElement;
 
   // DOM Elements - Character Creation
   private charNameInput!: HTMLInputElement;
@@ -78,9 +76,7 @@ class DredmorApp {
     this.screenGame = document.getElementById('screen-game')!;
     this.modalPause = document.getElementById('modal-pause')!;
     this.modalHighScores = document.getElementById('modal-highscores')!;
-    this.modalSettings = document.getElementById('modal-settings')!;
     this.modalCredits = document.getElementById('modal-credits')!;
-    this.crtOverlay = document.getElementById('crt-overlay')!;
 
     // Creation
     this.charNameInput = document.getElementById('char-name-input') as HTMLInputElement;
@@ -349,59 +345,70 @@ class DredmorApp {
   }
 
   private setupMenuEventListeners(): void {
+    this.setupImageButtonHovers();
+    this.setupMusicToggle();
+
     // New Game
     document.getElementById('btn-menu-newgame')?.addEventListener('click', () => {
+      this.playClickSound();
       this.switchScreen('new-game');
     });
 
     // Continue
     document.getElementById('btn-menu-continue')?.addEventListener('click', () => {
+      this.playClickSound();
       this.continueGame();
+    });
+
+    // Tutorial
+    document.getElementById('btn-menu-tutorial')?.addEventListener('click', () => {
+      this.playClickSound();
+      alert('TUTORIAL ADVICE:\n1. Hit monsters before they hit you.\n2. Do not eat glowing yellow mushrooms unless you love danger.\n3. Diggles may look cute, but their beaks are razor sharp.\n4. Space to wait, Enter on stairs to descend.');
+    });
+
+    // Quit
+    document.getElementById('btn-menu-quit')?.addEventListener('click', () => {
+      this.playClickSound();
+      alert('You can never truly leave the Dungeons of Dredmor... (Close this browser tab to escape!)');
     });
 
     // Back to Menu
     document.getElementById('btn-back-to-main')?.addEventListener('click', () => {
+      this.playClickSound();
       this.switchScreen('menu');
     });
 
     // Hall of Fame
     document.getElementById('btn-menu-highscores')?.addEventListener('click', () => {
+      this.playClickSound();
       this.showHighScoresModal();
     });
     document.getElementById('btn-close-highscores')?.addEventListener('click', () => {
+      this.playClickSound();
       this.modalHighScores.classList.add('hidden');
-    });
-
-    // Settings
-    document.getElementById('btn-menu-settings')?.addEventListener('click', () => {
-      this.modalSettings.classList.remove('hidden');
-    });
-    document.getElementById('btn-close-settings')?.addEventListener('click', () => {
-      this.modalSettings.classList.add('hidden');
-    });
-
-    // CRT Toggle
-    const crtCheck = document.getElementById('check-crt') as HTMLInputElement;
-    crtCheck?.addEventListener('change', () => {
-      this.crtOverlay.classList.toggle('hidden', !crtCheck.checked);
     });
 
     // Credits
     document.getElementById('btn-menu-credits')?.addEventListener('click', () => {
+      this.playClickSound();
       this.modalCredits.classList.remove('hidden');
     });
     document.getElementById('btn-close-credits')?.addEventListener('click', () => {
+      this.playClickSound();
       this.modalCredits.classList.add('hidden');
     });
 
     // Pause Modal actions
     document.getElementById('btn-open-pause')?.addEventListener('click', () => {
+      this.playClickSound();
       this.togglePause(true);
     });
     document.getElementById('btn-pause-resume')?.addEventListener('click', () => {
+      this.playClickSound();
       this.togglePause(false);
     });
     document.getElementById('btn-pause-save')?.addEventListener('click', () => {
+      this.playClickSound();
       SaveSystem.saveGame(
         this.engine,
         this.creation.selectedSkills.map((s) => s.name),
@@ -412,9 +419,69 @@ class DredmorApp {
       this.switchScreen('menu');
     });
     document.getElementById('btn-pause-restart')?.addEventListener('click', () => {
+      this.playClickSound();
       this.togglePause(false);
       this.startNewGame();
     });
+  }
+
+  private setupImageButtonHovers(): void {
+    const imgBtns = document.querySelectorAll('button img[data-hover]');
+    imgBtns.forEach((imgEl) => {
+      const img = imgEl as HTMLImageElement;
+      const originalSrc = img.src;
+      const hoverSrc = img.dataset.hover;
+
+      if (!hoverSrc) return;
+
+      const parentBtn = img.closest('button');
+      if (!parentBtn) return;
+
+      parentBtn.addEventListener('mouseenter', () => {
+        if (!parentBtn.disabled) {
+          img.src = hoverSrc;
+        }
+      });
+
+      parentBtn.addEventListener('mouseleave', () => {
+        img.src = originalSrc;
+      });
+    });
+  }
+
+  private setupMusicToggle(): void {
+    const musicBtn = document.getElementById('btn-toggle-music');
+    const audio = document.getElementById('audio-title-theme') as HTMLAudioElement;
+    const statusText = document.getElementById('music-status');
+    const icon = document.getElementById('music-icon');
+
+    if (!musicBtn || !audio || !statusText || !icon) return;
+
+    audio.volume = 0.45;
+
+    musicBtn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play().then(() => {
+          statusText.textContent = 'Playing';
+          icon.textContent = '🔊';
+        }).catch(() => {
+          console.warn('Audio playback blocked by browser');
+        });
+      } else {
+        audio.pause();
+        statusText.textContent = 'Off';
+        icon.textContent = '🎵';
+      }
+    });
+  }
+
+  private playClickSound(): void {
+    const clickAudio = document.getElementById('audio-click') as HTMLAudioElement;
+    if (clickAudio) {
+      clickAudio.currentTime = 0;
+      clickAudio.volume = 0.5;
+      clickAudio.play().catch(() => {});
+    }
   }
 
   private showHighScoresModal(): void {

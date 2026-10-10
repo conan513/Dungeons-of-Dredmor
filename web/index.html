@@ -4,100 +4,122 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" href="/assets/hero.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Dungeons of Dredmor - Web Reimplementation & Reverse Engineering Engine" />
-    <title>Dungeons of Dredmor - Web Edition</title>
+    <meta name="description" content="Dungeons of Dredmor - Authentic Reverse-Engineered Web Edition" />
+    <title>Dungeons of Dredmor</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=MedievalSharp&family=Outfit:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <!-- CRT Scanline Overlay (Toggleable in Settings) -->
+    <!-- Audio Elements -->
+    <audio id="audio-title-theme" src="/assets/audio/finaltitle.ogg" loop preload="auto"></audio>
+    <audio id="audio-click" src="/assets/audio/click.wav" preload="auto"></audio>
+
+    <!-- CRT Scanline Overlay -->
     <div id="crt-overlay" class="crt-overlay hidden"></div>
 
-    <!-- 1. MAIN TITLE / START MENU SCREEN -->
+    <!-- ============================================================
+         1. AUTHENTIC DREDMOR MAIN MENU SCREEN
+         ============================================================ -->
     <section id="screen-main-menu" class="screen screen-main-menu">
-      <div class="menu-backdrop"></div>
-      <div class="menu-content-wrapper">
-        <div class="menu-branding">
-          <img src="/assets/ui/menus/main_titletext.png" alt="Dungeons of Dredmor" class="menu-logo-img" />
-          <p class="menu-tagline">Gaslamp Games Classic • Reverse-Engineered Web Edition</p>
+      <!-- Fullscreen artwork: ui/dredmor_main_big_org.png -->
+      <div class="menu-art-backdrop"></div>
+
+      <!-- Music Toggle Button -->
+      <button id="btn-toggle-music" class="music-toggle-btn" title="Toggle Title Theme">
+        <span id="music-icon">🎵</span> Music: <span id="music-status">Off</span>
+      </button>
+
+      <!-- Main Layout -->
+      <div class="main-menu-layout">
+        <!-- Center-Top Title Banner -->
+        <div class="main-title-container">
+          <img src="/assets/ui/menus/main_titletext.png" alt="Dungeons of Dredmor" class="main-title-logo" />
         </div>
 
-        <nav class="main-menu-nav">
-          <button id="btn-menu-newgame" class="menu-btn menu-btn-primary">
-            <span class="btn-glow"></span>
-            <span class="btn-text">⚔️ New Game</span>
-          </button>
-          <button id="btn-menu-continue" class="menu-btn menu-btn-secondary" disabled>
-            <span class="btn-text">📜 Continue Game</span>
-            <span id="save-summary-text" class="btn-subtext">No save file</span>
-          </button>
-          <button id="btn-menu-highscores" class="menu-btn">
-            <span class="btn-text">🏆 Hall of Fame</span>
-          </button>
-          <button id="btn-menu-settings" class="menu-btn">
-            <span class="btn-text">⚙️ Settings</span>
-          </button>
-          <button id="btn-menu-credits" class="menu-btn">
-            <span class="btn-text">📜 Credits</span>
-          </button>
-        </nav>
-
-        <footer class="menu-footer">
-          <span>v1.0.0 Web Reimplementation</span>
-          <span>•</span>
-          <span>Contains 52 Skills & 751 Items</span>
-        </footer>
+        <!-- Right-hand Carved Stone Slab Arch -->
+        <div class="main-menu-slab">
+          <div class="slab-button-list">
+            <button id="btn-menu-newgame" class="img-btn-menu">
+              <img src="/assets/ui/menus/main_newgame0.png" data-hover="/assets/ui/menus/main_newgame1.png" alt="New Game" />
+            </button>
+            <button id="btn-menu-continue" class="img-btn-menu" disabled>
+              <img src="/assets/ui/menus/main_loadgame0.png" data-hover="/assets/ui/menus/main_loadgame1.png" alt="Continue Game" />
+            </button>
+            <button id="btn-menu-tutorial" class="img-btn-menu">
+              <img src="/assets/ui/menus/main_tutorial0.png" data-hover="/assets/ui/menus/main_tutorial1.png" alt="Tutorial" />
+            </button>
+            <button id="btn-menu-highscores" class="img-btn-menu">
+              <img src="/assets/ui/menus/main_highscores0.png" data-hover="/assets/ui/menus/main_highscores1.png" alt="High Scores" />
+            </button>
+            <button id="btn-menu-credits" class="img-btn-menu">
+              <img src="/assets/ui/menus/main_credits0.png" data-hover="/assets/ui/menus/main_credits1.png" alt="Credits" />
+            </button>
+            <button id="btn-menu-quit" class="img-btn-menu">
+              <img src="/assets/ui/menus/main_quit0.png" data-hover="/assets/ui/menus/main_quit1.png" alt="Quit" />
+            </button>
+          </div>
+          <div id="save-summary-text" class="save-status-badge">No saved run</div>
+        </div>
       </div>
+
+      <footer class="menu-bottom-footer">
+        <span>© Gaslamp Games, Inc. • Reverse-Engineered Web Reimplementation</span>
+      </footer>
     </section>
 
-    <!-- 2. CHARACTER CREATION & SKILL SELECTION SCREEN -->
+    <!-- ============================================================
+         2. AUTHENTIC CHARACTER CREATION & SKILL SELECTION SCREEN
+         ============================================================ -->
     <section id="screen-new-game" class="screen screen-new-game hidden">
-      <div class="creation-container">
-        <header class="creation-header">
-          <div class="header-left">
-            <button id="btn-back-to-main" class="btn btn-secondary">◀ Back to Menu</button>
-            <h2 class="creation-title">Character & Skill Selection</h2>
-          </div>
-          <button id="btn-embark" class="btn btn-embark" disabled>
-            ⚔️ Embark into the Dungeon!
-          </button>
-        </header>
+      <div class="creation-backdrop"></div>
+      
+      <div class="char-creation-tablet">
+        <!-- Title Banner -->
+        <div class="creation-title-wrap">
+          <img src="/assets/ui/menus/title_chooseskills.png" alt="Choose Skills" class="title-banner-img" />
+        </div>
 
-        <!-- Top Configuration Bar (Name, Gender, Difficulty) -->
-        <div class="character-config-bar">
+        <!-- Top Character Bar (Name, Gender, Difficulty) -->
+        <div class="creation-top-bar">
           <!-- Name Input -->
-          <div class="config-group config-name">
-            <label for="char-name-input">Hero Name</label>
-            <div class="input-with-action">
+          <div class="char-field-group">
+            <label>Character Name</label>
+            <div class="name-input-row">
               <input type="text" id="char-name-input" maxlength="24" value="Lord Eyebrows" />
-              <button id="btn-random-name" class="btn btn-icon" title="Roll random humorous name">🎲</button>
+              <button id="btn-random-name" class="img-action-btn" title="Roll random humorous name">
+                <img src="/assets/ui/menus/random_name0.png" data-hover="/assets/ui/menus/random_name1.png" alt="Random Name" />
+              </button>
             </div>
           </div>
 
-          <!-- Gender / Sprite Selection -->
-          <div class="config-group">
+          <!-- Hero Gender -->
+          <div class="char-field-group">
             <label>Hero Sprite</label>
-            <div class="radio-pill-group">
-              <button id="btn-gender-male" class="pill-btn active">🧔 Lord</button>
-              <button id="btn-gender-female" class="pill-btn">👩 Lady</button>
+            <div class="gender-toggle-row">
+              <button id="btn-gender-male" class="gender-btn active">
+                <img src="/assets/hero.png" alt="Lord" class="gender-icon" /> Lord
+              </button>
+              <button id="btn-gender-female" class="gender-btn">
+                <img src="/assets/hero.png" alt="Lady" class="gender-icon" /> Lady
+              </button>
             </div>
           </div>
 
-          <!-- Difficulty Selection -->
-          <div class="config-group">
+          <!-- Difficulty -->
+          <div class="char-field-group">
             <label for="select-difficulty">Difficulty</label>
-            <select id="select-difficulty" class="custom-select">
+            <select id="select-difficulty" class="dredmor-select">
               <option value="Elvishly Easy">🧝 Elvishly Easy</option>
               <option value="Dwarvish Moderation" selected>⚔️ Dwarvish Moderation</option>
               <option value="Going Rogue">💀 Going Rogue</option>
             </select>
           </div>
 
-          <!-- Permadeath Toggle -->
-          <div class="config-group config-checkbox">
-            <label class="checkbox-label">
+          <!-- Permadeath -->
+          <div class="char-field-group permadeath-group">
+            <label class="permadeath-label">
               <input type="checkbox" id="check-permadeath" checked />
               <span>Permadeath Mode</span>
             </label>
@@ -105,35 +127,49 @@
         </div>
 
         <!-- Selected Skills Ribbon (7 Slots) -->
-        <div class="selected-skills-section">
-          <div class="section-title-row">
-            <h3>Selected Skill Trees (<span id="selected-skills-count">0</span> / 7)</h3>
-            <div class="skill-actions">
-              <button id="btn-random-skills" class="btn btn-small">🎲 Roll Random 7 Skills</button>
-              <button id="btn-clear-skills" class="btn btn-small btn-secondary">Clear</button>
+        <div class="selected-skills-ribbon">
+          <div class="ribbon-header">
+            <span class="ribbon-title">Selected Skills (<span id="selected-skills-count">0</span> / 7)</span>
+            <div class="ribbon-buttons">
+              <button id="btn-random-skills" class="img-square-btn" title="Roll 7 Random Skills">
+                <img src="/assets/ui/menus/skills_random0.png" data-hover="/assets/ui/menus/skills_random1.png" alt="Random Skills" />
+              </button>
+              <button id="btn-clear-skills" class="text-tag-btn">Clear All</button>
             </div>
           </div>
-          <div id="selected-skills-slots" class="selected-skills-slots">
+          <div id="selected-skills-slots" class="seven-slots-row">
             <!-- 7 slots dynamically rendered -->
           </div>
         </div>
 
-        <!-- Skill Pool Browser -->
-        <div class="skill-browser-section">
-          <div class="skill-filter-tabs">
-            <button class="tab-btn active" data-type="all">All Skills (52)</button>
-            <button class="tab-btn" data-type="warrior">⚔️ Warrior</button>
-            <button class="tab-btn" data-type="rogue">🗡️ Rogue</button>
-            <button class="tab-btn" data-type="wizard">🧙 Wizard</button>
+        <!-- Skill Browser -->
+        <div class="skills-browser-area">
+          <div class="archetype-tabs">
+            <button class="arch-tab active" data-type="all">All Skills (52)</button>
+            <button class="arch-tab tab-warrior" data-type="warrior">⚔️ Warrior (14)</button>
+            <button class="arch-tab tab-rogue" data-type="rogue">🗡️ Rogue (12)</button>
+            <button class="arch-tab tab-wizard" data-type="wizard">🧙 Wizard (16)</button>
           </div>
-          <div id="skill-grid" class="skill-grid">
+          <div id="skill-grid" class="dredmor-skill-grid">
             <!-- Dynamically populated skill cards -->
           </div>
+        </div>
+
+        <!-- Bottom Actions Bar: Done and Back -->
+        <div class="creation-bottom-bar">
+          <button id="btn-back-to-main" class="img-nav-btn">
+            <img src="/assets/ui/skillselect_back0.png" data-hover="/assets/ui/skillselect_back1.png" alt="Back" />
+          </button>
+          <button id="btn-embark" class="img-nav-btn" disabled>
+            <img src="/assets/ui/skillselect_done0.png" data-hover="/assets/ui/skillselect_done1.png" alt="Start Game" />
+          </button>
         </div>
       </div>
     </section>
 
-    <!-- 3. MAIN GAME SCREEN -->
+    <!-- ============================================================
+         3. MAIN GAME SCREEN
+         ============================================================ -->
     <section id="screen-game" class="screen screen-game hidden">
       <div id="app" class="game-container">
         <!-- Top Header Navigation -->
@@ -279,7 +315,10 @@
       </div>
     </section>
 
-    <!-- 4. PAUSE MODAL -->
+    <!-- ============================================================
+         4. MODALS (PAUSE, HIGH SCORES, CREDITS)
+         ============================================================ -->
+    <!-- Pause Modal -->
     <div id="modal-pause" class="modal-overlay hidden">
       <div class="modal-card">
         <h2 class="modal-title">Game Paused</h2>
@@ -291,7 +330,7 @@
       </div>
     </div>
 
-    <!-- 5. HIGH SCORES MODAL -->
+    <!-- High Scores Modal -->
     <div id="modal-highscores" class="modal-overlay hidden">
       <div class="modal-card modal-large">
         <div class="modal-header">
@@ -316,27 +355,7 @@
       </div>
     </div>
 
-    <!-- 6. SETTINGS MODAL -->
-    <div id="modal-settings" class="modal-overlay hidden">
-      <div class="modal-card">
-        <div class="modal-header">
-          <h2 class="modal-title">⚙️ Game Settings</h2>
-          <button id="btn-close-settings" class="btn btn-icon">✕</button>
-        </div>
-        <div class="settings-content">
-          <div class="setting-row">
-            <label for="check-crt">Retro CRT Scanlines</label>
-            <input type="checkbox" id="check-crt" />
-          </div>
-          <div class="setting-row">
-            <label for="range-volume">Master Volume</label>
-            <input type="range" id="range-volume" min="0" max="100" value="80" />
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- 7. CREDITS MODAL -->
+    <!-- Credits Modal -->
     <div id="modal-credits" class="modal-overlay hidden">
       <div class="modal-card">
         <div class="modal-header">
@@ -346,6 +365,7 @@
         <div class="credits-text">
           <p><strong>Original Game:</strong> Dungeons of Dredmor (Gaslamp Games, 2011)</p>
           <p>Created by Nicholas Vining, Daniel Dunbar, and the Gaslamp Games team.</p>
+          <p>Music by Matthew Steele (including the title theme: <em>finaltitle.ogg</em>).</p>
           <hr />
           <p><strong>Reverse Engineering & Web Reimplementation:</strong></p>
           <p>Extracted from the native unstripped 64-bit Linux ELF binary with complete RTTI inheritance, virtual method tables, and XML game databases.</p>
