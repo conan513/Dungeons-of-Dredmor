@@ -2,7 +2,20 @@ import './style.css';
 import { GameEngine } from './core/GameEngine';
 import { CanvasRenderer } from './renderer/CanvasRenderer';
 import { CharacterCreation } from './menu/CharacterCreation';
+import type { SkillData } from './menu/CharacterCreation';
 import { SaveSystem } from './core/SaveSystem';
+
+type ScreenName =
+  | 'main-menu'
+  | 'name-menu'
+  | 'diff-menu'
+  | 'skills-menu'
+  | 'load-menu'
+  | 'tutorial-menu'
+  | 'scores-menu'
+  | 'achievements-menu'
+  | 'credits-menu'
+  | 'game';
 
 class DredmorApp {
   private engine!: GameEngine;
@@ -10,30 +23,26 @@ class DredmorApp {
   private creation: CharacterCreation;
   private lastTime = 0;
   private isPaused = false;
-  private currentScreen: 'menu' | 'new-game' | 'game' = 'menu';
+  private currentScreen: ScreenName = 'main-menu';
   private activeTab: 'all' | 'warrior' | 'rogue' | 'wizard' = 'all';
 
-  // DOM Elements - Screens & Modals
-  private screenMainMenu!: HTMLElement;
-  private screenNewGame!: HTMLElement;
-  private screenGame!: HTMLElement;
+  // Screen Elements
+  private screens: { [key in ScreenName]?: HTMLElement } = {};
   private modalPause!: HTMLElement;
-  private modalHighScores!: HTMLElement;
-  private modalCredits!: HTMLElement;
+  private modalQuit!: HTMLElement;
 
-  // DOM Elements - Character Creation
+  // Character Creation DOM Elements
   private charNameInput!: HTMLInputElement;
-  private btnRandomName!: HTMLButtonElement;
-  private btnGenderMale!: HTMLButtonElement;
-  private btnGenderFemale!: HTMLButtonElement;
-  private selectDifficulty!: HTMLSelectElement;
-  private checkPermadeath!: HTMLInputElement;
   private selectedSkillsSlotsEl!: HTMLElement;
   private selectedSkillsCountEl!: HTMLElement;
   private skillGridEl!: HTMLElement;
   private btnEmbark!: HTMLButtonElement;
+  private infoSkillIcon!: HTMLImageElement;
+  private infoSkillName!: HTMLElement;
+  private infoSkillType!: HTMLElement;
+  private infoSkillDesc!: HTMLElement;
 
-  // DOM Elements - Game HUD
+  // HUD Elements
   private statFloorEl!: HTMLElement;
   private statTurnEl!: HTMLElement;
   private statGoldEl!: HTMLElement;
@@ -58,39 +67,38 @@ class DredmorApp {
 
   constructor() {
     this.creation = new CharacterCreation();
-    this.bindElements();
-    this.setupMenuEventListeners();
-    this.setupGameInputListeners();
-    this.checkSavedGame();
 
-    // Start in Main Menu
-    this.switchScreen('menu');
+    this.bindScreens();
+    this.bindHUDElements();
+    this.setupAudioAndHovers();
+    this.setupNavigation();
+    this.setupCharacterCreationWizard();
+    this.setupInGameControls();
 
-    // Load skills into character creation
-    this.initCreationUI();
+    // Check saved state
+    this.refreshSaveSummary();
+
+    // Start on Main Menu
+    this.switchScreen('main-menu');
   }
 
-  private bindElements(): void {
-    this.screenMainMenu = document.getElementById('screen-main-menu')!;
-    this.screenNewGame = document.getElementById('screen-new-game')!;
-    this.screenGame = document.getElementById('screen-game')!;
+  private bindScreens(): void {
+    this.screens['main-menu'] = document.getElementById('screen-main-menu')!;
+    this.screens['name-menu'] = document.getElementById('screen-name-menu')!;
+    this.screens['diff-menu'] = document.getElementById('screen-diff-menu')!;
+    this.screens['skills-menu'] = document.getElementById('screen-skills-menu')!;
+    this.screens['load-menu'] = document.getElementById('screen-load-menu')!;
+    this.screens['tutorial-menu'] = document.getElementById('screen-tutorial-menu')!;
+    this.screens['scores-menu'] = document.getElementById('screen-scores-menu')!;
+    this.screens['achievements-menu'] = document.getElementById('screen-achievements-menu')!;
+    this.screens['credits-menu'] = document.getElementById('screen-credits-menu')!;
+    this.screens['game'] = document.getElementById('screen-game')!;
+
     this.modalPause = document.getElementById('modal-pause')!;
-    this.modalHighScores = document.getElementById('modal-highscores')!;
-    this.modalCredits = document.getElementById('modal-credits')!;
+    this.modalQuit = document.getElementById('modal-quit')!;
+  }
 
-    // Creation
-    this.charNameInput = document.getElementById('char-name-input') as HTMLInputElement;
-    this.btnRandomName = document.getElementById('btn-random-name') as HTMLButtonElement;
-    this.btnGenderMale = document.getElementById('btn-gender-male') as HTMLButtonElement;
-    this.btnGenderFemale = document.getElementById('btn-gender-female') as HTMLButtonElement;
-    this.selectDifficulty = document.getElementById('select-difficulty') as HTMLSelectElement;
-    this.checkPermadeath = document.getElementById('check-permadeath') as HTMLInputElement;
-    this.selectedSkillsSlotsEl = document.getElementById('selected-skills-slots')!;
-    this.selectedSkillsCountEl = document.getElementById('selected-skills-count')!;
-    this.skillGridEl = document.getElementById('skill-grid')!;
-    this.btnEmbark = document.getElementById('btn-embark') as HTMLButtonElement;
-
-    // HUD
+  private bindHUDElements(): void {
     this.statFloorEl = document.getElementById('stat-floor')!;
     this.statTurnEl = document.getElementById('stat-turn')!;
     this.statGoldEl = document.getElementById('stat-gold')!;
@@ -114,40 +122,173 @@ class DredmorApp {
     this.gameCharSummaryEl = document.getElementById('game-char-summary')!;
   }
 
-  private switchScreen(screen: 'menu' | 'new-game' | 'game'): void {
+  public switchScreen(screen: ScreenName): void {
     this.currentScreen = screen;
-    this.screenMainMenu.classList.toggle('hidden', screen !== 'menu');
-    this.screenNewGame.classList.toggle('hidden', screen !== 'new-game');
-    this.screenGame.classList.toggle('hidden', screen !== 'game');
+    Object.keys(this.screens).forEach((key) => {
+      const el = this.screens[key as ScreenName];
+      if (el) {
+        el.classList.toggle('hidden', key !== screen);
+      }
+    });
 
-    if (screen === 'menu') {
-      this.checkSavedGame();
+    if (screen === 'main-menu') {
+      this.refreshSaveSummary();
+    } else if (screen === 'load-menu') {
+      this.populateLoadGameScreen();
+    } else if (screen === 'scores-menu') {
+      this.populateHighScoresScreen();
+    } else if (screen === 'achievements-menu') {
+      this.populateAchievementsScreen();
     }
   }
 
-  private checkSavedGame(): void {
-    const continueBtn = document.getElementById('btn-menu-continue') as HTMLButtonElement;
-    const summaryText = document.getElementById('save-summary-text')!;
+  private refreshSaveSummary(): void {
     const summary = SaveSystem.getSaveSummary();
+    const saveTxt = document.getElementById('save-summary-text')!;
+    const continueBtn = document.getElementById('btn-menu-loadgame') as HTMLButtonElement;
 
     if (summary) {
+      saveTxt.textContent = `${summary.name} • Lvl ${summary.level} • Floor ${summary.depth}`;
       continueBtn.disabled = false;
-      summaryText.textContent = `${summary.name} • Lvl ${summary.level} • Floor ${summary.depth}`;
     } else {
+      saveTxt.textContent = 'No save file';
       continueBtn.disabled = true;
-      summaryText.textContent = 'No save file';
     }
   }
 
-  private async initCreationUI(): Promise<void> {
+  private setupAudioAndHovers(): void {
+    // 1. Music Toggle
+    const musicBtn = document.getElementById('btn-toggle-music');
+    const audio = document.getElementById('audio-title-theme') as HTMLAudioElement;
+    const statusText = document.getElementById('music-status');
+    const icon = document.getElementById('music-icon');
+
+    if (musicBtn && audio && statusText && icon) {
+      audio.volume = 0.45;
+      musicBtn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play().then(() => {
+            statusText.textContent = 'Playing';
+            icon.textContent = '🔊';
+          }).catch(() => {});
+        } else {
+          audio.pause();
+          statusText.textContent = 'Off';
+          icon.textContent = '🎵';
+        }
+      });
+    }
+
+    // 2. Button Image Hovers & Click Sound
+    const imgBtns = document.querySelectorAll('button img[data-hover]');
+    imgBtns.forEach((imgEl) => {
+      const img = imgEl as HTMLImageElement;
+      const originalSrc = img.src;
+      const hoverSrc = img.dataset.hover;
+
+      if (!hoverSrc) return;
+
+      const parentBtn = img.closest('button');
+      if (!parentBtn) return;
+
+      parentBtn.addEventListener('mouseenter', () => {
+        if (!parentBtn.disabled) {
+          img.src = hoverSrc;
+        }
+      });
+
+      parentBtn.addEventListener('mouseleave', () => {
+        img.src = originalSrc;
+      });
+
+      parentBtn.addEventListener('click', () => {
+        this.playClickSound();
+      });
+    });
+  }
+
+  private playClickSound(): void {
+    const clickAudio = document.getElementById('audio-click') as HTMLAudioElement;
+    if (clickAudio) {
+      clickAudio.currentTime = 0;
+      clickAudio.volume = 0.5;
+      clickAudio.play().catch(() => {});
+    }
+  }
+
+  private setupNavigation(): void {
+    // Main Menu Buttons
+    document.getElementById('btn-menu-newgame')?.addEventListener('click', () => {
+      this.switchScreen('name-menu');
+    });
+
+    document.getElementById('btn-menu-loadgame')?.addEventListener('click', () => {
+      this.switchScreen('load-menu');
+    });
+
+    document.getElementById('btn-menu-tutorial')?.addEventListener('click', () => {
+      this.switchScreen('tutorial-menu');
+    });
+
+    document.getElementById('btn-menu-highscores')?.addEventListener('click', () => {
+      this.switchScreen('scores-menu');
+    });
+
+    document.getElementById('btn-menu-achievements')?.addEventListener('click', () => {
+      this.switchScreen('achievements-menu');
+    });
+
+    document.getElementById('btn-menu-credits')?.addEventListener('click', () => {
+      this.switchScreen('credits-menu');
+    });
+
+    document.getElementById('btn-menu-quit')?.addEventListener('click', () => {
+      this.modalQuit.classList.remove('hidden');
+    });
+
+    // Quit Dialog
+    document.getElementById('btn-quit-cancel')?.addEventListener('click', () => {
+      this.modalQuit.classList.add('hidden');
+    });
+
+    document.getElementById('btn-quit-confirm')?.addEventListener('click', () => {
+      this.modalQuit.classList.add('hidden');
+      alert('You can never truly leave Lord Dredmor... Close this browser tab to escape!');
+    });
+
+    // Sub-menu Back Buttons
+    document.getElementById('btn-name-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+    document.getElementById('btn-diff-back')?.addEventListener('click', () => this.switchScreen('name-menu'));
+    document.getElementById('btn-skills-back')?.addEventListener('click', () => this.switchScreen('diff-menu'));
+    document.getElementById('btn-load-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+    document.getElementById('btn-tutorial-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+    document.getElementById('btn-scores-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+    document.getElementById('btn-achievements-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+    document.getElementById('btn-credits-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
+
+    // Step Forward Navigation
+    document.getElementById('btn-name-next')?.addEventListener('click', () => this.switchScreen('diff-menu'));
+    document.getElementById('btn-diff-next')?.addEventListener('click', () => this.switchScreen('skills-menu'));
+  }
+
+  private async setupCharacterCreationWizard(): Promise<void> {
+    // Elements
+    this.charNameInput = document.getElementById('char-name-input') as HTMLInputElement;
+    this.selectedSkillsSlotsEl = document.getElementById('selected-skills-slots')!;
+    this.selectedSkillsCountEl = document.getElementById('selected-skills-count')!;
+    this.skillGridEl = document.getElementById('skill-grid')!;
+    this.btnEmbark = document.getElementById('btn-embark') as HTMLButtonElement;
+
+    this.infoSkillIcon = document.getElementById('info-skill-icon') as HTMLImageElement;
+    this.infoSkillName = document.getElementById('info-skill-name')!;
+    this.infoSkillType = document.getElementById('info-skill-type')!;
+    this.infoSkillDesc = document.getElementById('info-skill-desc')!;
+
     await this.creation.loadSkills();
     this.charNameInput.value = this.creation.playerName;
 
-    this.renderSelectedSkillSlots();
-    this.renderSkillGrid();
-
-    // Random Name button
-    this.btnRandomName.addEventListener('click', () => {
+    // Random Name Button
+    document.getElementById('btn-random-name')?.addEventListener('click', () => {
       this.creation.playerName = this.creation.getRandomName();
       this.charNameInput.value = this.creation.playerName;
     });
@@ -156,46 +297,60 @@ class DredmorApp {
       this.creation.playerName = this.charNameInput.value || 'Adventurer';
     });
 
-    // Gender toggles
-    this.btnGenderMale.addEventListener('click', () => {
+    // Hero Gender Radios
+    const maleCard = document.getElementById('card-hero-male')!;
+    const femaleCard = document.getElementById('card-hero-female')!;
+
+    maleCard.addEventListener('click', () => {
       this.creation.gender = 'hero';
-      this.btnGenderMale.classList.add('active');
-      this.btnGenderFemale.classList.remove('active');
+      maleCard.classList.add('active');
+      femaleCard.classList.remove('active');
     });
 
-    this.btnGenderFemale.addEventListener('click', () => {
+    femaleCard.addEventListener('click', () => {
       this.creation.gender = 'fhero';
-      this.btnGenderFemale.classList.add('active');
-      this.btnGenderMale.classList.remove('active');
+      femaleCard.classList.add('active');
+      maleCard.classList.remove('active');
     });
 
-    // Difficulty and Permadeath
-    this.selectDifficulty.addEventListener('change', () => {
-      this.creation.difficulty = this.selectDifficulty.value;
+    // Difficulty Radios
+    const diffItems = document.querySelectorAll('.diff-radio-item');
+    diffItems.forEach((item) => {
+      item.addEventListener('click', () => {
+        diffItems.forEach((d) => d.classList.remove('active'));
+        item.classList.add('active');
+        const radio = item.querySelector('input') as HTMLInputElement;
+        if (radio) {
+          radio.checked = true;
+          this.creation.difficulty = radio.value;
+        }
+      });
     });
 
-    this.checkPermadeath.addEventListener('change', () => {
-      this.creation.permadeath = this.checkPermadeath.checked;
+    // Permadeath Checkbox
+    const permadeathCheck = document.getElementById('check-permadeath') as HTMLInputElement;
+    permadeathCheck?.addEventListener('change', () => {
+      this.creation.permadeath = permadeathCheck.checked;
     });
 
-    // Roll Random Skills
+    // Random Skills Button
     document.getElementById('btn-random-skills')?.addEventListener('click', () => {
       this.creation.selectRandomSkills();
       this.renderSelectedSkillSlots();
       this.renderSkillGrid();
     });
 
-    // Clear Skills
+    // Clear Skills Button
     document.getElementById('btn-clear-skills')?.addEventListener('click', () => {
       this.creation.clearSkills();
       this.renderSelectedSkillSlots();
       this.renderSkillGrid();
     });
 
-    // Filter Tabs
-    document.querySelectorAll('.tab-btn').forEach((tab) => {
+    // Archetype Filter Tabs
+    document.querySelectorAll('.arch-tab-btn').forEach((tab) => {
       tab.addEventListener('click', (e) => {
-        document.querySelectorAll('.tab-btn').forEach((t) => t.classList.remove('active'));
+        document.querySelectorAll('.arch-tab-btn').forEach((t) => t.classList.remove('active'));
         const target = e.currentTarget as HTMLElement;
         target.classList.add('active');
         this.activeTab = (target.dataset.type as any) || 'all';
@@ -209,6 +364,10 @@ class DredmorApp {
         this.startNewGame();
       }
     });
+
+    // Render initial lists
+    this.renderSelectedSkillSlots();
+    this.renderSkillGrid();
   }
 
   private renderSelectedSkillSlots(): void {
@@ -232,6 +391,8 @@ class DredmorApp {
           <button class="slot-remove-btn" title="Remove skill">✕</button>
         `;
 
+        slotEl.addEventListener('mouseenter', () => this.updateSkillInfoCard(s));
+
         slotEl.querySelector('.slot-remove-btn')?.addEventListener('click', (e) => {
           e.stopPropagation();
           this.creation.toggleSkill(s);
@@ -239,7 +400,7 @@ class DredmorApp {
           this.renderSkillGrid();
         });
       } else {
-        slotEl.innerHTML = `<span style="font-size: 0.75rem; color: #47506d;">Slot ${i + 1}</span>`;
+        slotEl.innerHTML = `<span style="font-size: 0.72rem; color: #47506d;">Slot ${i + 1}</span>`;
       }
 
       slots.appendChild(slotEl);
@@ -257,41 +418,122 @@ class DredmorApp {
 
     filtered.forEach((skill) => {
       const isSelected = this.creation.isSkillSelected(skill.id);
-      const card = document.createElement('div');
-      card.className = `skill-card ${isSelected ? 'selected' : ''}`;
+      const item = document.createElement('div');
+      item.className = `dredmor-skill-item ${isSelected ? 'selected' : ''}`;
       const iconPath = skill.art?.[0]?.icon ? `/assets/${skill.art[0].icon}` : '/assets/skills/skill_sword.png';
 
-      card.innerHTML = `
-        <div class="skill-icon-wrap">
-          <img src="${iconPath}" alt="${skill.name}" class="skill-card-img" onerror="this.src='/assets/hero.png'" />
-        </div>
-        <div class="skill-card-body">
-          <div class="skill-card-title-row">
-            <span class="skill-card-name">${skill.name}</span>
-            <span class="badge-skill-type type-${skill.type}">${skill.type}</span>
-          </div>
-          <p class="skill-card-desc">${skill.description || 'No description.'}</p>
-        </div>
+      item.innerHTML = `
+        <img src="${iconPath}" alt="${skill.name}" class="dredmor-skill-icon" onerror="this.src='/assets/hero.png'" />
+        <span class="dredmor-skill-title">${skill.name}</span>
       `;
 
-      card.addEventListener('click', () => {
+      item.addEventListener('mouseenter', () => this.updateSkillInfoCard(skill));
+
+      item.addEventListener('click', () => {
         this.creation.toggleSkill(skill);
         this.renderSelectedSkillSlots();
         this.renderSkillGrid();
       });
 
-      this.skillGridEl.appendChild(card);
+      this.skillGridEl.appendChild(item);
     });
+  }
+
+  private updateSkillInfoCard(skill: SkillData): void {
+    this.infoSkillName.textContent = skill.name;
+    this.infoSkillType.textContent = skill.type.toUpperCase();
+    this.infoSkillType.className = `badge-skill-type type-${skill.type}`;
+    this.infoSkillDesc.textContent = skill.description || 'No description available.';
+    const iconPath = skill.art?.[0]?.icon ? `/assets/${skill.art[0].icon}` : '/assets/skills/skill_sword.png';
+    this.infoSkillIcon.src = iconPath;
+  }
+
+  private populateLoadGameScreen(): void {
+    const card = document.getElementById('load-save-slot-card')!;
+    const confirmBtn = document.getElementById('btn-load-confirm') as HTMLButtonElement;
+    const summary = SaveSystem.getSaveSummary();
+
+    if (summary) {
+      card.innerHTML = `
+        <div class="slot-info">
+          <h4>${summary.name}</h4>
+          <p>Level ${summary.level} • Floor ${summary.depth} • Saved: ${summary.date}</p>
+        </div>
+        <button id="btn-delete-save" class="img-nav-btn" style="width: auto;" title="Delete this save">
+          <img src="/assets/ui/menus/loadgame_delete0.png" data-hover="/assets/ui/menus/loadgame_delete1.png" alt="Delete Save" style="width: 110px; height: 32px;" />
+        </button>
+      `;
+
+      confirmBtn.disabled = false;
+      confirmBtn.onclick = () => {
+        this.continueGame();
+      };
+
+      document.getElementById('btn-delete-save')?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (confirm(`Are you sure you want to delete ${summary.name}'s save?`)) {
+          SaveSystem.deleteSave();
+          this.populateLoadGameScreen();
+          this.refreshSaveSummary();
+        }
+      });
+    } else {
+      card.innerHTML = `<p style="color: #636b83; text-align: center; width: 100%;">No saved games found. Start a New Game!</p>`;
+      confirmBtn.disabled = true;
+    }
+  }
+
+  private populateHighScoresScreen(): void {
+    const scores = SaveSystem.getHighScores();
+    const tbody = document.getElementById('scores-table-body')!;
+    tbody.innerHTML = scores
+      .map(
+        (s, idx) => `
+        <tr>
+          <td><strong style="color: #c5a059;">#${idx + 1}</strong></td>
+          <td><strong>${s.name}</strong></td>
+          <td>Lvl ${s.level}</td>
+          <td>Floor ${s.depth}</td>
+          <td>${s.turn}</td>
+          <td><strong style="color: #facc15;">${s.score.toLocaleString()}</strong></td>
+        </tr>
+      `
+      )
+      .join('');
+  }
+
+  private populateAchievementsScreen(): void {
+    const list = document.getElementById('achievements-list')!;
+    const dredmorAchievements = [
+      { name: 'Taste of Adventure', desc: 'Step into the first floor of the dungeons.' },
+      { name: 'Mushroom Connoisseur', desc: 'Sample the bizarre local flora.' },
+      { name: 'Diggle Smasher', desc: 'Defeat your first Diggle in melee combat.' },
+      { name: 'Lord of Meat', desc: 'Craft your first barbecue or meat recipe.' },
+      { name: 'Going Rogue Hero', desc: 'Survive on Going Rogue difficulty.' },
+      { name: 'Kill Lord Dredmor', desc: 'Defeat the terrifying Lord Dredmor once and for all!' },
+    ];
+
+    list.innerHTML = dredmorAchievements
+      .map(
+        (a) => `
+        <div style="display: flex; gap: 12px; padding: 10px; border-bottom: 1px solid #2e3448; align-items: center;">
+          <img src="/assets/ui/menus/achievement_widget.png" alt="Achievement" style="width: 38px; height: 38px;" />
+          <div>
+            <strong style="color: #e5c378; font-size: 0.95rem;">${a.name}</strong>
+            <p style="color: #9aa2ba; font-size: 0.78rem; margin-top: 2px;">${a.desc}</p>
+          </div>
+        </div>
+      `
+      )
+      .join('');
   }
 
   private startNewGame(): void {
     this.engine = new GameEngine();
-
-    // Set player character
     this.engine.player.name = this.creation.playerName;
     this.engine.player.sprite = this.creation.gender;
 
-    // Apply skill loadout bonuses
+    // Apply skill archetype bonuses
     let warriorCount = 0;
     let rogueCount = 0;
     let wizardCount = 0;
@@ -344,172 +586,7 @@ class DredmorApp {
     requestAnimationFrame((t) => this.gameLoop(t));
   }
 
-  private setupMenuEventListeners(): void {
-    this.setupImageButtonHovers();
-    this.setupMusicToggle();
-
-    // New Game
-    document.getElementById('btn-menu-newgame')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.switchScreen('new-game');
-    });
-
-    // Continue
-    document.getElementById('btn-menu-continue')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.continueGame();
-    });
-
-    // Tutorial
-    document.getElementById('btn-menu-tutorial')?.addEventListener('click', () => {
-      this.playClickSound();
-      alert('TUTORIAL ADVICE:\n1. Hit monsters before they hit you.\n2. Do not eat glowing yellow mushrooms unless you love danger.\n3. Diggles may look cute, but their beaks are razor sharp.\n4. Space to wait, Enter on stairs to descend.');
-    });
-
-    // Quit
-    document.getElementById('btn-menu-quit')?.addEventListener('click', () => {
-      this.playClickSound();
-      alert('You can never truly leave the Dungeons of Dredmor... (Close this browser tab to escape!)');
-    });
-
-    // Back to Menu
-    document.getElementById('btn-back-to-main')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.switchScreen('menu');
-    });
-
-    // Hall of Fame
-    document.getElementById('btn-menu-highscores')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.showHighScoresModal();
-    });
-    document.getElementById('btn-close-highscores')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.modalHighScores.classList.add('hidden');
-    });
-
-    // Credits
-    document.getElementById('btn-menu-credits')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.modalCredits.classList.remove('hidden');
-    });
-    document.getElementById('btn-close-credits')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.modalCredits.classList.add('hidden');
-    });
-
-    // Pause Modal actions
-    document.getElementById('btn-open-pause')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.togglePause(true);
-    });
-    document.getElementById('btn-pause-resume')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.togglePause(false);
-    });
-    document.getElementById('btn-pause-save')?.addEventListener('click', () => {
-      this.playClickSound();
-      SaveSystem.saveGame(
-        this.engine,
-        this.creation.selectedSkills.map((s) => s.name),
-        this.creation.difficulty,
-        this.creation.permadeath
-      );
-      this.togglePause(false);
-      this.switchScreen('menu');
-    });
-    document.getElementById('btn-pause-restart')?.addEventListener('click', () => {
-      this.playClickSound();
-      this.togglePause(false);
-      this.startNewGame();
-    });
-  }
-
-  private setupImageButtonHovers(): void {
-    const imgBtns = document.querySelectorAll('button img[data-hover]');
-    imgBtns.forEach((imgEl) => {
-      const img = imgEl as HTMLImageElement;
-      const originalSrc = img.src;
-      const hoverSrc = img.dataset.hover;
-
-      if (!hoverSrc) return;
-
-      const parentBtn = img.closest('button');
-      if (!parentBtn) return;
-
-      parentBtn.addEventListener('mouseenter', () => {
-        if (!parentBtn.disabled) {
-          img.src = hoverSrc;
-        }
-      });
-
-      parentBtn.addEventListener('mouseleave', () => {
-        img.src = originalSrc;
-      });
-    });
-  }
-
-  private setupMusicToggle(): void {
-    const musicBtn = document.getElementById('btn-toggle-music');
-    const audio = document.getElementById('audio-title-theme') as HTMLAudioElement;
-    const statusText = document.getElementById('music-status');
-    const icon = document.getElementById('music-icon');
-
-    if (!musicBtn || !audio || !statusText || !icon) return;
-
-    audio.volume = 0.45;
-
-    musicBtn.addEventListener('click', () => {
-      if (audio.paused) {
-        audio.play().then(() => {
-          statusText.textContent = 'Playing';
-          icon.textContent = '🔊';
-        }).catch(() => {
-          console.warn('Audio playback blocked by browser');
-        });
-      } else {
-        audio.pause();
-        statusText.textContent = 'Off';
-        icon.textContent = '🎵';
-      }
-    });
-  }
-
-  private playClickSound(): void {
-    const clickAudio = document.getElementById('audio-click') as HTMLAudioElement;
-    if (clickAudio) {
-      clickAudio.currentTime = 0;
-      clickAudio.volume = 0.5;
-      clickAudio.play().catch(() => {});
-    }
-  }
-
-  private showHighScoresModal(): void {
-    const scores = SaveSystem.getHighScores();
-    const tbody = document.getElementById('scores-table-body')!;
-    tbody.innerHTML = scores
-      .map(
-        (s, idx) => `
-        <tr>
-          <td><strong>#${idx + 1}</strong></td>
-          <td>${s.name}</td>
-          <td>Lvl ${s.level}</td>
-          <td>Floor ${s.depth}</td>
-          <td>${s.turn}</td>
-          <td><strong style="color: #facc15;">${s.score.toLocaleString()}</strong></td>
-        </tr>
-      `
-      )
-      .join('');
-    this.modalHighScores.classList.remove('hidden');
-  }
-
-  private togglePause(pause: boolean): void {
-    this.isPaused = pause;
-    this.modalPause.classList.toggle('hidden', !pause);
-  }
-
-  private setupGameInputListeners(): void {
+  private setupInGameControls(): void {
     window.addEventListener('keydown', (e: KeyboardEvent) => {
       if (this.currentScreen !== 'game') return;
 
@@ -586,6 +663,35 @@ class DredmorApp {
         this.updateUI();
       }
     });
+
+    document.getElementById('btn-open-pause')?.addEventListener('click', () => {
+      this.togglePause(true);
+    });
+
+    document.getElementById('btn-pause-resume')?.addEventListener('click', () => {
+      this.togglePause(false);
+    });
+
+    document.getElementById('btn-pause-save')?.addEventListener('click', () => {
+      SaveSystem.saveGame(
+        this.engine,
+        this.creation.selectedSkills.map((s) => s.name),
+        this.creation.difficulty,
+        this.creation.permadeath
+      );
+      this.togglePause(false);
+      this.switchScreen('main-menu');
+    });
+
+    document.getElementById('btn-pause-restart')?.addEventListener('click', () => {
+      this.togglePause(false);
+      this.startNewGame();
+    });
+  }
+
+  private togglePause(pause: boolean): void {
+    this.isPaused = pause;
+    this.modalPause.classList.toggle('hidden', !pause);
   }
 
   private updateUI(): void {
