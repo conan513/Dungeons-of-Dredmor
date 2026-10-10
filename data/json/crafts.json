@@ -1,0 +1,11278 @@
+[
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Wand of Bling",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Arcane Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Zinc Ingot"
+      },
+      {
+        "name": "Aquamarine"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Coral Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Lutefisk"
+      },
+      {
+        "name": "Salt"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Fiery Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Carnelian"
+      },
+      {
+        "name": "Brimstone"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Zodiacal Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Powdered Aluminum"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Rock Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Cassiterite"
+      },
+      {
+        "name": "Zincblende"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Tentacular Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Offal"
+      },
+      {
+        "name": "Bolt of Squid"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rust",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Tube"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Aqua Fortis",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Aqua Fortis",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Aqua Fortis",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Salt"
+      },
+      {
+        "name": "Oil of Vitriol"
+      },
+      {
+        "name": "Chalk"
+      },
+      {
+        "name": "Bituminous Coal"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Oil of Vitriol",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Oil of Vitriol",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Oil of Vitriol",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Saltpetre"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Acidum Salis",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Acidum Salis",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Acidum Salis",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Salt"
+      },
+      {
+        "name": "Oil of Vitriol"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Aqua Regia",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Aqua Regia",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Aqua Regia",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Acidum Salis"
+      },
+      {
+        "name": "Aqua Fortis"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Solution of Gold",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Solution of Gold",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aqua Regia"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Black Powder",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Black Powder",
+        "amount": "2"
+      },
+      {
+        "skill": "2",
+        "name": "Black Powder",
+        "amount": "3"
+      },
+      {
+        "skill": "3",
+        "name": "Black Powder",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Saltpetre"
+      },
+      {
+        "name": "Bituminous Coal"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Potion of Healing",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Potion of Healing",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rust"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Verdant Poison",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Verdant Poison",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Verdant Poison",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Mud Wen"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Potion of Mana",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Potion of Mana",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Powdered Aluminum"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Radiance",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Potion of Radiance",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Powdered Aluminum"
+      },
+      {
+        "name": "Aqua Fortis"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Clear Vision",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Potion of Clear Vision",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aquamarine"
+      },
+      {
+        "name": "Powdered Aluminum"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Potion of Replenishment",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Replenishment",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Acidum Salis"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Steeling",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Potion of Steeling",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Potion of Steeling",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pyrite Sun"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Potion of Invisibility",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Invisibility",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bituminous Coal"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Midas",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Midas",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Potion of Midas",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Amber"
+      },
+      {
+        "name": "Oil of Vitriol"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Potion of Lively Regeneration",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Lively Regeneration",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Potion of Lively Regeneration",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rust"
+      },
+      {
+        "name": "Saltpetre"
+      },
+      {
+        "name": "Oil of Vitriol"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Dire Empowerment",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Dire Empowerment",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Potion of Dire Empowerment",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Mana"
+      },
+      {
+        "name": "Verdant Poison"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Potion of Purity",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Potion of Purity",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Potion of Purity",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Healing"
+      },
+      {
+        "name": "Potion of Clear Vision"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Infernal Potion",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Infernal Potion",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Infernal Potion",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Mana"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hyperborean Potion",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Hyperborean Potion",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Hyperborean Potion",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Mana"
+      },
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Voltaic Potion",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Voltaic Potion",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Voltaic Potion",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Mana"
+      },
+      {
+        "name": "Amber"
+      },
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Spatial Instability Infusion",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Spatial Instability Infusion",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Spatial Instability Infusion",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Zinc Ingot"
+      },
+      {
+        "name": "Acidum Salis"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Steeled Robe",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Robe"
+      },
+      {
+        "name": "Potion of Steeling"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hard Cider",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Apple"
+      },
+      {
+        "name": "Apple"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Applejack",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hard Cider"
+      },
+      {
+        "name": "Hard Cider"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Pear Wine",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pear"
+      },
+      {
+        "name": "Pear"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Pear Brandy",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pear Wine"
+      },
+      {
+        "name": "Pear Wine"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Brandy",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Merlot"
+      },
+      {
+        "name": "Merlot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Brandy",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pinot Noir"
+      },
+      {
+        "name": "Pinot Noir"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Slivovitz",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plum"
+      },
+      {
+        "name": "Plum"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Dwarven Gut Rot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Sewer Brew"
+      },
+      {
+        "name": "Sewer Brew"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Slivovitz"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pear Brandy"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Applejack"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brandy"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Dwarven Gut Rot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Absinthe"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Colonel Miz Stizzix's Old-Time Country-style Bourbon"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aqua Vitae",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Aqua Vitae",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Night Cap"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Diggle Nog",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Grog"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Copper Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Copper Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Malachite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Tin Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Tin Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cassiterite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Zinc Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Zinc Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Zincblende"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Gold Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Gold Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Native Gold"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Silver Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Silver Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Argentite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Platinum Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Platinum Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Native Platinum"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Plastic Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Plastic Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ore"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Iron Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Iron Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hematite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Aluminum Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Aluminum Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bauxite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Brass Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Brass Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Zinc Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Electrum Ingot",
+        "amount": "2"
+      },
+      {
+        "skill": "1",
+        "name": "Electrum Ingot",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Bronze Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Bronze Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Tin Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Steel Ingot",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Steel Ingot",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Bituminous Coal"
+      },
+      {
+        "name": "Chalk"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Copper Plate Boots"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Plate Boots"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Winged Aluminum Boots"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Hjalmr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Hjalmr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Hjalmr"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Runed Iron Hjalmr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Hjalmr"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Rough Bronze Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Bronze Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Bronze Cuirass"
+      },
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Bronze Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Cuirass"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bronze Greaves"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Fine Bronze Greaves"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Greaves"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Rough Bronze Aspis"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Bronze Aspis"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Bronze Aspis"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Heroic Bronze Aspis"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Aspis"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Steel Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Aluminum Cuirass"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Skjoldr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Skjoldr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Skjoldr"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Runed Iron Skjoldr"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Skjoldr"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Aluminum Helm"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Sword"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Iron Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Sword"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Steel Sword"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Sword"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Axe"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Iron Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Axe"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Steel Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Steel Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Steel Axe"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Steel Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Axe"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Iron Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Mace"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Iron Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Mace"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Steel Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Steel Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Steel Mace"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Fine Steel Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Mace"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Plastic Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Plastic Shoes"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Pleather Armour"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Plastic Platemail"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pleather Armour"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Brutal Club"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gnarled Club"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Fancy Hatchet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Hatchet"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Macuahuitl"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Wooden Sword"
+      },
+      {
+        "name": "Crude Stone Axe"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Omnipotent Pork Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Sword"
+      },
+      {
+        "name": "Cube of Flesh"
+      },
+      {
+        "name": "Cube of Flesh"
+      },
+      {
+        "name": "Cube of Flesh"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Copper Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Iron Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Silver Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Gold Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Emerald Set Gold Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Emerald"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Emerald Encrusted Gold Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Emerald"
+      },
+      {
+        "name": "Emerald"
+      },
+      {
+        "name": "Emerald"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Aluminum Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Chalcoelectronic Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ring"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Voltaic Cell"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Ring of Iron Thorns"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ring"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Pyrite Sun"
+      },
+      {
+        "name": "Potion of Steeling"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "The Mana Torus"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Silver Ring"
+      },
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Potion of Mana"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aluminum Tube",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Copper Wire",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Copper Wire",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Copper Wire",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Copper Wire",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Brass Piping",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Brass Piping",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Brass Piping",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Brass Mechanisms",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Brass Mechanisms",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Brass Mechanisms",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Pressure Plate",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Pressure Plate",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Pressure Plate",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Pressure Plate",
+        "amount": "4"
+      },
+      {
+        "skill": "5",
+        "name": "Pressure Plate",
+        "amount": "5"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Voltaic Cell",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Voltaic Cell",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Voltaic Cell",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Voltaic Cell",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Oil of Vitriol"
+      },
+      {
+        "name": "Zinc Ingot"
+      },
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Spring-loaded Power Core",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Spring-loaded Power Core",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Spring-loaded Power Core",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Spring-loaded Power Core",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Crude Iron Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Simple Iron Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Crude Iron Crossbow"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Iron Lever Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Iron Crossbow"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Iron Ratchet Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Lever Crossbow"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Crude Steel Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Simple Steel Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Crude Steel Crossbow"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Steel Lever Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Steel Crossbow"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Steel Ratchet Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Lever Crossbow"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Plastic Bolt",
+        "amount": "5"
+      },
+      {
+        "skill": "1",
+        "name": "Plastic Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "2",
+        "name": "Plastic Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "3",
+        "name": "Plastic Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "4",
+        "name": "Cruelly Barbed Plastic Bolt",
+        "amount": "9"
+      },
+      {
+        "skill": "5",
+        "name": "Cruelly Barbed Plastic Bolt",
+        "amount": "10"
+      },
+      {
+        "skill": "6",
+        "name": "Ingeniously Scythed Plastic Bolt",
+        "amount": "11"
+      },
+      {
+        "skill": "7",
+        "name": "Ingeniously Scythed Plastic Bolt",
+        "amount": "12"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Copper Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "1",
+        "name": "Copper Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "2",
+        "name": "Barbed Copper Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "3",
+        "name": "Barbed Copper Bolt",
+        "amount": "9"
+      },
+      {
+        "skill": "4",
+        "name": "Cruelly Barbed Copper Bolt",
+        "amount": "10"
+      },
+      {
+        "skill": "5",
+        "name": "Cruelly Barbed Copper Bolt",
+        "amount": "11"
+      },
+      {
+        "skill": "6",
+        "name": "Ingeniously Scythed Copper Bolt",
+        "amount": "12"
+      },
+      {
+        "skill": "7",
+        "name": "Ingeniously Scythed Copper Bolt",
+        "amount": "13"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Bronze Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "1",
+        "name": "Bronze Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "2",
+        "name": "Barbed Bronze Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "3",
+        "name": "Barbed Bronze Bolt",
+        "amount": "9"
+      },
+      {
+        "skill": "4",
+        "name": "Cruelly Barbed Bronze Bolt",
+        "amount": "10"
+      },
+      {
+        "skill": "5",
+        "name": "Cruelly Barbed Bronze Bolt",
+        "amount": "11"
+      },
+      {
+        "skill": "6",
+        "name": "Ingeniously Scythed Bronze Bolt",
+        "amount": "12"
+      },
+      {
+        "skill": "7",
+        "name": "Ingeniously Scythed Bronze Bolt",
+        "amount": "13"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Iron Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "1",
+        "name": "Iron Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "2",
+        "name": "Barbed Iron Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "3",
+        "name": "Barbed Iron Bolt",
+        "amount": "9"
+      },
+      {
+        "skill": "4",
+        "name": "Cruelly Barbed Iron Bolt",
+        "amount": "10"
+      },
+      {
+        "skill": "5",
+        "name": "Cruelly Barbed Iron Bolt",
+        "amount": "11"
+      },
+      {
+        "skill": "6",
+        "name": "Ingeniously Scythed Iron Bolt",
+        "amount": "12"
+      },
+      {
+        "skill": "7",
+        "name": "Ingeniously Scythed Iron Bolt",
+        "amount": "13"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Steel Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "1",
+        "name": "Steel Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "2",
+        "name": "Barbed Steel Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "3",
+        "name": "Barbed Steel Bolt",
+        "amount": "9"
+      },
+      {
+        "skill": "4",
+        "name": "Cruelly Barbed Steel Bolt",
+        "amount": "10"
+      },
+      {
+        "skill": "5",
+        "name": "Cruelly Barbed Steel Bolt",
+        "amount": "11"
+      },
+      {
+        "skill": "6",
+        "name": "Ingeniously Scythed Steel Bolt",
+        "amount": "12"
+      },
+      {
+        "skill": "7",
+        "name": "Ingeniously Scythed Steel Bolt",
+        "amount": "13"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Clockwork Drill Bolt",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Clockwork Drill Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Clockwork Drill Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Clockwork Drill Bolt",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Tesla's Bolt",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Tesla's Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Tesla's Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Tesla's Bolt",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Voltaic Cell"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Bolt of Mass Destruction"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fiery Wand"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Iron Bomb"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Spectacles"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Makeshift Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Makeshift Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "2",
+        "name": "Makeshift Bomb",
+        "amount": "3"
+      },
+      {
+        "skill": "3",
+        "name": "Makeshift Bomb",
+        "amount": "4"
+      },
+      {
+        "skill": "4",
+        "name": "Makeshift Bomb",
+        "amount": "5"
+      },
+      {
+        "skill": "5",
+        "name": "Makeshift Bomb",
+        "amount": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Black Powder"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Concussion Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Concussion Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Concussion Bomb",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Makeshift Bomb"
+      },
+      {
+        "name": "Makeshift Bomb"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Iron Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Iron Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Iron Bomb",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Makeshift Bomb"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Frag Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Frag Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Frag Bomb",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Makeshift Bomb"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hand Grenade",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Hand Grenade",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Hand Grenade",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Bomb"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Thermite Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Thermite Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Thermite Bomb",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Powdered Aluminum"
+      },
+      {
+        "name": "Rust"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Shoddy Dwarven IED",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Shoddy Dwarven IED",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Shoddy Dwarven IED",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Shoddy Dwarven IED",
+        "amount": "4"
+      },
+      {
+        "skill": "5",
+        "name": "Shoddy Dwarven IED",
+        "amount": "5"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Black Powder"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Toxic Gas Sprayer Mine",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Toxic Gas Sprayer Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Toxic Gas Sprayer Mine",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Toxic Gas Sprayer Mine",
+        "amount": "4"
+      },
+      {
+        "skill": "5",
+        "name": "Toxic Gas Sprayer Mine",
+        "amount": "5"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Verdant Poison"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Tesla Mine",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Tesla Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Tesla Mine",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Tesla Mine",
+        "amount": "4"
+      },
+      {
+        "skill": "5",
+        "name": "Tesla Mine",
+        "amount": "5"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Firespout Mine",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Firespout Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Firespout Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Firespout Mine",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Firespout Mine",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Makeshift Bomb"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Acid Sprayer Mine",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Acid Sprayer Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Acid Sprayer Mine",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Acid Sprayer Mine",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Acid Sprayer Mine",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aqua Regia"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Thaumite Nest",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Thaumite Nest",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Thaumite Nest",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Thaumite Nest",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Thaumite Nest",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Potion of Mana"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Acidic Rhizome Trap",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Acidic Rhizome Trap",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Acidic Rhizome Trap",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Acidic Rhizome Trap",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Acidic Rhizome Trap",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Odious Puffball"
+      },
+      {
+        "name": "Aqua Regia"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Dwarven Landmine",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Dwarven Landmine",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Dwarven Landmine",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Dwarven Landmine",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Dwarven Landmine",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Bomb"
+      },
+      {
+        "name": "Black Powder"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Blade Trap",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Crude Blade Trap",
+        "amount": "2"
+      },
+      {
+        "skill": "2",
+        "name": "Rough Blade Trap",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Rough Blade Trap",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Blade Trap",
+        "amount": "3"
+      },
+      {
+        "skill": "5",
+        "name": "Blade Trap",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Pressure Plate"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Clockwork Power-limb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rust",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rusty Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rust",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rusty Metal Buckler"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rust",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rusty Old Helm"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Knife"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Iron Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Iron Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Crude Iron Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Rough Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Crude Steel Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Iron Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Crude Steel Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bronze Dagger"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Gladius"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Dagger"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Simple Hatchet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Fancy Hatchet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Simple Hatchet"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Spear"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Trident"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Spear"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Woodsman's Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Gnarled Club"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Woodsman's Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Hefty Stick"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bo Staff"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Interdimensional Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Axe"
+      },
+      {
+        "name": "Spatial Instability Infusion"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bent Staff"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Spatial Instability Infusion"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Flail"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Rough Iron Mace"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Dao"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Samurai Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Axe"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Slinky Flail"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Flail"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Knobbly Staff"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bent Staff"
+      },
+      {
+        "name": "Aqua Fortis"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Falx"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Sword"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Blue Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Steel Sword"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Blue Steel Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Voltaic Potion"
+      },
+      {
+        "name": "Steel Sword"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Double-Bladed Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Axe"
+      },
+      {
+        "name": "Iron Axe"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Metal Orby Staff"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Knobbly Staff"
+      },
+      {
+        "name": "Potion of Steeling"
+      },
+      {
+        "name": "Black Pearl"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Knightly Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Fine Iron Sword"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Katana"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Fine Steel Sword"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Die Kohlaxt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Fine Iron Axe"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Bearded Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Fine Steel Axe"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Broader Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Fine Steel Axe"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Staff of Immaculate Conceptualization"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Metal Orby Staff"
+      },
+      {
+        "name": "Potion of Clear Vision"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Fruitful Staff"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Knobbly Staff"
+      },
+      {
+        "name": "Apple"
+      },
+      {
+        "name": "Pear"
+      },
+      {
+        "name": "Plum"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Jingly Jangly Staff of Crystals"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Metal Orby Staff"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Emerald"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Great Warhammer"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Warhammer"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Triple Flail"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Slinky Flail"
+      },
+      {
+        "name": "Slinky Flail"
+      },
+      {
+        "name": "Slinky Flail"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "The Royal Beatdown"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Steeling"
+      },
+      {
+        "name": "Wand of Bling"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Fine Steel Mace"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Golden Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Axe"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Potion of Midas"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Bony Axe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Bone Club"
+      },
+      {
+        "name": "Potion of Dire Empowerment"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Magma Mace"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Iron Mace"
+      },
+      {
+        "name": "Infernal Potion"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Flail of Pleiades"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Triple Flail"
+      },
+      {
+        "name": "Zodiacal Wand"
+      },
+      {
+        "name": "Pyrite Sun"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Bucket"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Tin Ingot"
+      },
+      {
+        "name": "Tin Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Traffic Cone"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Historically Inaccurate Viking Helm"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Iron Hjalmr"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Knight's Helmet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Bucket"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Tinkerer's Goggles"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Cap"
+      },
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Steel Reinforced Boots"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Leather Boots"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Magic Sandals"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Flippy Floppies"
+      },
+      {
+        "name": "Fairywodger"
+      },
+      {
+        "name": "Grunge Ear"
+      },
+      {
+        "name": "The Prince"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Brigandine"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Studded Leather Coat"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Scaled Armour"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Cuirass"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Full Plate Armour"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Cuirass"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Embossed Serpentine Platemail"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Full Plate Armour"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Enjeweled Wooden Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Wooden Shield"
+      },
+      {
+        "name": "Emerald"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Mossy Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Wooden Shield"
+      },
+      {
+        "name": "Potion of Lively Regeneration"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Battered Kite Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Kite Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Battered Kite Shield"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Heater Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Kite Shield"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Cracked Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Naturey Orb"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Cracked Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Dark Orb"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Cracked Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Starry Orb"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Cracked Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Molten Orb"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Naturey Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Amber"
+      },
+      {
+        "name": "Potion of Healing"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Dark Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Black Pearl"
+      },
+      {
+        "name": "Potion of Dire Empowerment"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Starry Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Pyrite Sun"
+      },
+      {
+        "name": "Potion of Clear Vision"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Molten Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Infernal Potion"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Emerald Amulet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Emerald"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Cybertronic Amulet"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Voltaic Cell"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Noxious Brimstone Flask",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Noxious Brimstone Flask",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Empty Flask"
+      },
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Brimstone"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Poison Flask",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Poison Flask",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Poison Flask",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Empty Flask"
+      },
+      {
+        "name": "Verdant Poison"
+      },
+      {
+        "name": "Verdant Poison"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Acid Flask",
+        "amount": "1"
+      },
+      {
+        "skill": "3",
+        "name": "Acid Flask",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Acid Flask",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Empty Flask"
+      },
+      {
+        "name": "Aqua Regia"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Clockwork Chainaxe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Axe"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Grog",
+        "amount": "2"
+      },
+      {
+        "skill": "2",
+        "name": "Grog",
+        "amount": "3"
+      },
+      {
+        "skill": "3",
+        "name": "Grog",
+        "amount": "4"
+      },
+      {
+        "skill": "4",
+        "name": "Grog",
+        "amount": "6"
+      },
+      {
+        "skill": "5",
+        "name": "Grog",
+        "amount": "7"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Acid Flask"
+      },
+      {
+        "name": "Mud Wen"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Aluminum Helm"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Winged Aluminum Boots"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Aluminum Cuirass"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Powdered Aluminum",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Ring"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Chalk",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Black Pearl"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bolas",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Softball"
+      },
+      {
+        "name": "Softball"
+      },
+      {
+        "name": "Softball"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Throwing Knife",
+        "amount": "3"
+      },
+      {
+        "skill": "2",
+        "name": "Throwing Knife",
+        "amount": "4"
+      },
+      {
+        "skill": "3",
+        "name": "Throwing Knife",
+        "amount": "5"
+      },
+      {
+        "skill": "4",
+        "name": "Kunai",
+        "amount": "5"
+      },
+      {
+        "skill": "5",
+        "name": "Kunai",
+        "amount": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Dart",
+        "amount": "4"
+      },
+      {
+        "skill": "2",
+        "name": "Dart",
+        "amount": "5"
+      },
+      {
+        "skill": "3",
+        "name": "Dart",
+        "amount": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Throwing Star",
+        "amount": "5"
+      },
+      {
+        "skill": "3",
+        "name": "Throwing Star",
+        "amount": "6"
+      },
+      {
+        "skill": "4",
+        "name": "Throwing Star",
+        "amount": "7"
+      },
+      {
+        "skill": "5",
+        "name": "Throwing Star",
+        "amount": "8"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Throwing Axe",
+        "amount": "3"
+      },
+      {
+        "skill": "2",
+        "name": "Throwing Axe",
+        "amount": "4"
+      },
+      {
+        "skill": "3",
+        "name": "Throwing Axe",
+        "amount": "5"
+      },
+      {
+        "skill": "4",
+        "name": "Nzappa Zap",
+        "amount": "5"
+      },
+      {
+        "skill": "5",
+        "name": "Nzappa Zap",
+        "amount": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Crude Iron Axe"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Javelin",
+        "amount": "4"
+      },
+      {
+        "skill": "3",
+        "name": "Javelin",
+        "amount": "5"
+      },
+      {
+        "skill": "4",
+        "name": "Javelin",
+        "amount": "6"
+      },
+      {
+        "skill": "5",
+        "name": "Javelin",
+        "amount": "7"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Dart"
+      },
+      {
+        "name": "Hefty Stick"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bo Staff"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Nailboard(tm)"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Gnarled Club"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Nailboard(tm)"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Hefty Stick"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Nailboard (TM) Mark II prototype"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Nailboard(tm)"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Enormous Wrench",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Overclockedwork Power-limb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Clockwork Power-limb"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Copper Wire"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Cranky Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Iron Crossbow"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Wind-up Doubleplus Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Steel Crossbow"
+      },
+      {
+        "name": "Simple Steel Crossbow"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Sneaky Assassin's Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Simple Iron Crossbow"
+      },
+      {
+        "name": "Bituminous Coal"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Gem-encrusted Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Lever Crossbow"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Gem-encrusted Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Lever Crossbow"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Steel Recurve Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ratchet Crossbow"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Clockwork Bolt-thrower"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Recurve Crossbow"
+      },
+      {
+        "name": "Aluminum Tube"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Voltaic Cell"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Poison Ampoule Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "2",
+        "name": "Poison Ampoule Bolt",
+        "amount": "4"
+      },
+      {
+        "skill": "3",
+        "name": "Poison Bottle Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Poison Bottle Bolt",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Poison Flask"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Acid Ampoule Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "2",
+        "name": "Acid Ampoule Bolt",
+        "amount": "4"
+      },
+      {
+        "skill": "3",
+        "name": "Acid Bottle Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "4",
+        "name": "Acid Bottle Bolt",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Acid Flask"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Fire Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "2",
+        "name": "Fire Bolt",
+        "amount": "5"
+      },
+      {
+        "skill": "3",
+        "name": "Fire Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "4",
+        "name": "Fire Bolt",
+        "amount": "8"
+      },
+      {
+        "skill": "5",
+        "name": "Fire Bolt",
+        "amount": "10"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Brass Piping"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Timberbane the All-Natural Blade"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Wooden Sword"
+      },
+      {
+        "name": "Naturey Orb"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Three-Pronged Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Sword"
+      },
+      {
+        "name": "Iron Sword"
+      },
+      {
+        "name": "Iron Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Guan Dao"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bo Staff"
+      },
+      {
+        "name": "Dao"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Maple Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Wooden Shield"
+      },
+      {
+        "name": "Toque of Kanada"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "The Ugly Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Spiky Mace"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Verdant Poison"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Black Powder",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Black Powder",
+        "amount": "2"
+      },
+      {
+        "skill": "2",
+        "name": "Black Powder",
+        "amount": "3"
+      },
+      {
+        "skill": "3",
+        "name": "Black Powder",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Saltpetre"
+      },
+      {
+        "name": "Bituminous Coal"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Magical Badass Jacket",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "The Wizard's Sleeve"
+      },
+      {
+        "name": "One-armed Leather Jacket"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Mosolov Cocktail",
+        "amount": "2"
+      },
+      {
+        "skill": "1",
+        "name": "Mosolov Cocktail",
+        "amount": "3"
+      },
+      {
+        "skill": "3",
+        "name": "Mosolov Cocktail",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Empty Flask"
+      },
+      {
+        "name": "Aqua Vitae"
+      },
+      {
+        "name": "Brimstone"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Empty Flask",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Empty Flask",
+        "amount": "2"
+      },
+      {
+        "skill": "5",
+        "name": "Empty Flask",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Plastic Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Axetar"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Iron Axe"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Copper Wire"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "The Axekeytar"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Axe"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Electrum Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Electrum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Brass Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brass Ingot"
+      },
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Bronze Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Brimstone",
+        "amount": "1"
+      },
+      {
+        "skill": "1",
+        "name": "Brimstone",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Diggle Egg"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Deep Omelette",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Diggle Egg"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "0",
+        "name": "Cheesy Omelette",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Diggle Egg"
+      },
+      {
+        "name": "Grated Cheese"
+      },
+      {
+        "name": "Grated Cheese"
+      },
+      {
+        "name": "Grated Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grilled Cheese Sandwich",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cheese"
+      },
+      {
+        "name": "Sliced Bread"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fresh Steak"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steak"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aged Steak"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Offal"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cube of Flesh"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Ground Meat",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Grilled Steak"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "2"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aged Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aged Blue Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cheese Round"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brie Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Parmigiano Reggiano Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "5"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Smoked Applewood Cheddar Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Mini Gouda Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Chevre Log Cheese"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Grated Cheese",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Havarti"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Handy Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Zinc Ingot"
+      },
+      {
+        "name": "Amethyst"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Bony Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Bone Club"
+      },
+      {
+        "name": "Sewer Brew"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Stony Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Salt"
+      },
+      {
+        "name": "Hematite"
+      },
+      {
+        "name": "Malachite"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Wand of Tesla"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Amber"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Warhammer"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Broadsword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Sword"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Swashbuckling Belt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Grog"
+      },
+      {
+        "name": "Leather Belt"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Leather Girdle"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Leather Belt"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Belt of Champions"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Belt of Iron Plates"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Girdle of Shiny Steel Plates"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Girdle"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Trapper's Toolbelt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Tinkerer Parts"
+      },
+      {
+        "name": "Leather Girdle"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Thick Leather Work Gloves"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Gloves"
+      },
+      {
+        "name": "Adventuring Gloves"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Supple Leather Gloves"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Gloves"
+      },
+      {
+        "name": "Aqua Fortis"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Thieving Gloves"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Supple Leather Gloves"
+      },
+      {
+        "name": "Bituminous Coal"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Platemail Gauntlets"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Thick Leather Work Gloves"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Pyromancer's Gauntlets"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Supple Leather Gloves"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Cutoffs"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Pants"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Lederhosen"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Pants"
+      },
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Leather Belt"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Pirate Training Breeches"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Pants"
+      },
+      {
+        "name": "Grog"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Rubber Pants"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Adventuring Pants"
+      },
+      {
+        "name": "Plastic Ingot"
+      },
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Bituminous Coal"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Pants of Shiny Steel Plates"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Armored Mage's Robe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Magician's Robe"
+      },
+      {
+        "name": "Steel Breastplate"
+      },
+      {
+        "name": "Potion of Mana"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Armored Archmage's Robe"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Armored Mage's Robe"
+      },
+      {
+        "name": "Aluminum Ingot"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Potion of Steeling"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Iron Breastplate"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Steel Breastplate"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Mail Hauberk"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ring"
+      },
+      {
+        "name": "Iron Ring"
+      },
+      {
+        "name": "Iron Ring"
+      },
+      {
+        "name": "Iron Ring"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Cybernetic Orb"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Copper Wire"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Potion of Alchemical Inspiration",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potion of Replenishment"
+      },
+      {
+        "name": "Potion of Purity"
+      },
+      {
+        "name": "Potion of Clear Vision"
+      },
+      {
+        "name": "Spatial Instability Infusion"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Aetheric Power Cylinder"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Aqua Regia"
+      },
+      {
+        "name": "Diamond"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Slotted Bronze Discs"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Self-sealing Stem Bolt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Tube"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Brass Piping"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Shiv"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Tube"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Iron Dirk"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Spear"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Very Long Morningstar"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Rough Iron Mace"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Trident"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Bronze Ingot"
+      },
+      {
+        "name": "Bronze Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Naginata"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Katana"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Partizan"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Steel Axe"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Halberd"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Fine Steel Axe"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Guan Dao"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Fine Steel Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Spear"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Very Long Morningstar"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Trident"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Naginata"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Partizan"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Halberd"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Hefty Stick"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Guan Dao"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rust",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "grinder"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rusty Bardiche"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Studded Leather Coat"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Cuirass"
+      },
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Sabatons"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Thermite Lance"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Powdered Aluminum"
+      },
+      {
+        "name": "Rust"
+      },
+      {
+        "name": "Molten Orb"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Acidspitter"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Acidic Rhizome Trap"
+      },
+      {
+        "name": "Acidic Rhizome Trap"
+      },
+      {
+        "name": "Acidum Salis"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Clockwork Piezoblade"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Whirling Hunter's Dagger"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Wand of Laser"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Ruby"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Icicly Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Aquamarine"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Gelatinous Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Acidum Salis"
+      },
+      {
+        "name": "Aqua Fortis"
+      },
+      {
+        "name": "Oil of Vitriol"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Deciduous Wand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Emerald"
+      },
+      {
+        "name": "Apple"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "The Meatwand"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Salt"
+      },
+      {
+        "name": "Offal"
+      },
+      {
+        "name": "Cube of Flesh"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Tin Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Tin Ingot"
+      },
+      {
+        "name": "Tin Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Zinc Ring"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Zinc Ingot"
+      },
+      {
+        "name": "Zinc Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Spiked Leather Collar"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Steel Plate Gorget"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Torc"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "The Window of Elements"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Ruby"
+      },
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Emerald"
+      },
+      {
+        "name": "Citrine"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Double Razor Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Razor Sword"
+      },
+      {
+        "name": "Razor Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Double Razor Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Razor Sword For Her"
+      },
+      {
+        "name": "Razor Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Double Razor Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Razor Sword For Her"
+      },
+      {
+        "name": "Razor Sword For Her"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Quadruple Razor Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Double Razor Sword"
+      },
+      {
+        "name": "Double Razor Sword"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Vibrating Quadruple Razor Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Quadruple Razor Sword"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Dwarven Army Sword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Sword"
+      },
+      {
+        "name": "Fine Steel Axe"
+      },
+      {
+        "name": "Fine Steel Mace"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "The Hexaxe of the Magic Axe Lords"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Double-Bladed Axe"
+      },
+      {
+        "name": "Double-Bladed Axe"
+      },
+      {
+        "name": "Double-Bladed Axe"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Mace of Windu"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      },
+      {
+        "name": "Amethyst"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Flashy Staff of Godewijn"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hefty Stick"
+      },
+      {
+        "name": "Wand of Tesla"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Bolt Eruptor"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Recurve Crossbow"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Brimstone"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Bullet Belt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Leather Belt"
+      },
+      {
+        "name": "Black Powder"
+      },
+      {
+        "name": "Brass Piping"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Coat of Denim with Rhinestones"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Coat of Denim"
+      },
+      {
+        "name": "Diamond"
+      },
+      {
+        "name": "Diamond"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Scaly Hauberk of the Fish"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Scaled Armour"
+      },
+      {
+        "name": "Horadric Lutefisk Cube"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Imperial Boilerplate"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Full Plate Armour"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Imperial Boilerplate"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Embossed Serpentine Platemail"
+      },
+      {
+        "name": "Brass Piping"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Pants of Serpentine Plates"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pants of Shiny Steel Plates"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Serpentine Sabatons"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Sabatons"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Embossed Serpentine Gauntlets"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Platemail Gauntlets"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Clockwork Gauntlets"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Thick Leather Work Gloves"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Rough Silver Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Circinated Silver Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Rough Silver Shield"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "4",
+        "name": "Filigreed Silver Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Circinated Silver Shield"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "5",
+        "name": "Mirror Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Filigreed Silver Shield"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Silver Ingot"
+      },
+      {
+        "name": "Aqua Fortis"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "2",
+        "name": "Blink Dust",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Blink Dust",
+        "amount": "2"
+      },
+      {
+        "skill": "6",
+        "name": "Blink Dust",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Salt"
+      },
+      {
+        "name": "Rust"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "3",
+        "name": "Bonzai Bomb",
+        "amount": "1"
+      },
+      {
+        "skill": "5",
+        "name": "Bonzai Bomb",
+        "amount": "2"
+      },
+      {
+        "skill": "6",
+        "name": "Bonzai Bomb",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Empty Flask"
+      },
+      {
+        "name": "Apple"
+      },
+      {
+        "name": "Plum"
+      },
+      {
+        "name": "Pear"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Powder of Ibn Ghazi",
+        "amount": "1"
+      },
+      {
+        "skill": "6",
+        "name": "Powder of Ibn Ghazi",
+        "amount": "2"
+      },
+      {
+        "skill": "7",
+        "name": "Powder of Ibn Ghazi",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Brimstone"
+      },
+      {
+        "name": "Powdered Aluminum"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Magnetronic Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Heater Shield"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Magnetronic Plate Armour"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Full Plate Armour"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Iron Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "A Mirror Darkly Shield"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Mirror Shield"
+      },
+      {
+        "name": "Bituminous Coal"
+      },
+      {
+        "name": "Black Pearl"
+      },
+      {
+        "name": "Potion of Invisibility"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Imperial Boilerplate Helm"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Great Helm"
+      },
+      {
+        "name": "Tinkerer's Goggles"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Eldritch Crossbow"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Recurve Crossbow"
+      },
+      {
+        "name": "Root of T'Char"
+      },
+      {
+        "name": "Powder of Ibn Ghazi"
+      },
+      {
+        "name": "Potion of Dire Empowerment"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Spear of Holy Sacrifice"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Lirpa"
+      },
+      {
+        "name": "Potion of Radiance"
+      },
+      {
+        "name": "Gold Ingot"
+      },
+      {
+        "name": "Gold Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Asgaardian Stormhammer"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Warhammer"
+      },
+      {
+        "name": "Voltaic Potion"
+      },
+      {
+        "name": "Platinum Ingot"
+      },
+      {
+        "name": "Platinum Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Sword of Necropoking"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Sword"
+      },
+      {
+        "name": "Root of T'Char"
+      },
+      {
+        "name": "Powder of Ibn Ghazi"
+      },
+      {
+        "name": "Potion of Dire Empowerment"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Sonic Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Brass Ingot"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Pearlescent Wand",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Electrum Ingot"
+      },
+      {
+        "name": "Black Pearl"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "6",
+        "name": "Wand of Transmogrification",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Burnt Out Wand"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Turquoise"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Clockwork Ravager"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Clockwork Chainaxe"
+      },
+      {
+        "name": "Clockwork Chainaxe"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Clockwork Rail Launcher"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Clockwork Bolt-thrower"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Clockwork Thunderclap"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Great Warhammer"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "2",
+        "name": "Steam Rocket Bolt",
+        "amount": "1"
+      },
+      {
+        "skill": "4",
+        "name": "Steam Rocket Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "6",
+        "name": "Steam Rocket Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "8",
+        "name": "Steam Rocket Bolt",
+        "amount": "4"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Black Powder"
+      },
+      {
+        "name": "Steel Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "1"
+      },
+      {
+        "skill": "2",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "2"
+      },
+      {
+        "skill": "3",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "3"
+      },
+      {
+        "skill": "4",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "4"
+      },
+      {
+        "skill": "5",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "5"
+      },
+      {
+        "skill": "6",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "6"
+      },
+      {
+        "skill": "7",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "7"
+      },
+      {
+        "skill": "8",
+        "name": "Clockwork Grappling Bolt",
+        "amount": "8"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Clockwork Sawblade",
+        "amount": "1"
+      },
+      {
+        "skill": "5",
+        "name": "Clockwork Sawblade",
+        "amount": "2"
+      },
+      {
+        "skill": "7",
+        "name": "Clockwork Sawblade",
+        "amount": "3"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Steel Ingot"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Clockwork Drill Bomb",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Clockwork Drill Bolt"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Iron Bomb"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Clockwork Deflector"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Heater Shield"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Clockwork Drill Lance"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Naginata"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Clockwork Tesla Rod"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Mace"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Copper Wire"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "5",
+        "name": "Clockwork Chainsword"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Fine Steel Sword"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "name": "Clockwork Actuators",
+        "skill": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Pants of Shiny Steel Plates"
+      },
+      {
+        "name": "Spring-loaded Power Core"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "name": "Clockwork Regulator Belt",
+        "skill": "6"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Girdle of Shiny Steel Plates"
+      },
+      {
+        "name": "Copper Cable Belt"
+      },
+      {
+        "name": "Voltaic Cell"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Imperial Clockwork Plate"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Full Plate Armour"
+      },
+      {
+        "name": "Brass Ingot"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Slotted Bronze Discs"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Imperial Clockwork Helm"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Knight's Helmet"
+      },
+      {
+        "name": "Tinkerer's Goggles"
+      },
+      {
+        "name": "Self-sealing Stem Bolt"
+      },
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "6",
+        "name": "Mechanothaumic Rebreather"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Tinkerer's Goggles"
+      },
+      {
+        "name": "Emerald"
+      },
+      {
+        "name": "Brass Ingot"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "3",
+        "name": "Copper Cable Belt"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Ingot"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Copper Wire"
+      },
+      {
+        "name": "Copper Wire"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Iron Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Scrap Iron"
+      },
+      {
+        "name": "Scrap Iron"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Steel Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Scrap Steel"
+      },
+      {
+        "name": "Scrap Steel"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Copper Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Copper Scrap Piping"
+      },
+      {
+        "name": "Copper Scrap Piping"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Aluminum Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aluminum Scrap Piping"
+      },
+      {
+        "name": "Aluminum Scrap Piping"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "4",
+        "name": "Clockwork Orb",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "tinkerer"
+      }
+    ],
+    "input": [
+      {
+        "name": "Cracked Orb"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      },
+      {
+        "name": "Brass Mechanisms"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Salt",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Alchemical Ooze"
+      },
+      {
+        "name": "Alchemical Ooze"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Saltpetre",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Alchemical Ooze"
+      },
+      {
+        "name": "Alchemical Ooze"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Brimstone",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Alchemical Ooze"
+      },
+      {
+        "name": "Alchemical Ooze"
+      }
+    ]
+  },
+  {
+    "hidden": "0",
+    "output": [
+      {
+        "skill": "1",
+        "name": "Plastic Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "alchemy"
+      }
+    ],
+    "input": [
+      {
+        "name": "Alchemical Ooze"
+      },
+      {
+        "name": "Alchemical Ooze"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Rearden Metal Ingot",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "ingot"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Plastic Ore"
+      },
+      {
+        "name": "Aqua Vitae"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "0",
+        "name": "Vodka",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "still"
+      }
+    ],
+    "input": [
+      {
+        "name": "Potato"
+      },
+      {
+        "name": "Potato"
+      },
+      {
+        "name": "Potato"
+      }
+    ]
+  },
+  {
+    "output": [
+      {
+        "skill": "1",
+        "name": "Hammer"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Iron Ingot"
+      },
+      {
+        "name": "Hefty Stick"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Dwarven Atom-smasher",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hammer"
+      },
+      {
+        "name": "Vodka"
+      },
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Bolt of Mass Destruction"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "The Bomb",
+        "amount": "1"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "lathe"
+      }
+    ],
+    "input": [
+      {
+        "name": "Aetheric Power Cylinder"
+      },
+      {
+        "name": "Bolt of Mass Destruction"
+      },
+      {
+        "name": "Vodka"
+      },
+      {
+        "name": "Orb of Nothing"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Amber Ring of Unending Time"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Gold Ring"
+      },
+      {
+        "name": "Aluminum Ring"
+      },
+      {
+        "name": "Amber"
+      },
+      {
+        "name": "The Mana Torus"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Black Pearl Ring of Sleeping Secrets"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Black Pearl"
+      },
+      {
+        "name": "Black Pearl"
+      },
+      {
+        "name": "Chalcoelectronic Ring"
+      },
+      {
+        "name": "The Mana Torus"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Sapphire Ring of the Deepest Skies"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Sapphire"
+      },
+      {
+        "name": "Ring of Iron Thorns"
+      },
+      {
+        "name": "The Mana Torus"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Communist Power Armour"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hammer"
+      },
+      {
+        "name": "Sickle"
+      },
+      {
+        "name": "Vodka"
+      },
+      {
+        "name": "Embossed Serpentine Platemail"
+      }
+    ]
+  },
+  {
+    "hidden": "1",
+    "output": [
+      {
+        "skill": "7",
+        "name": "Communist Power Ushanka"
+      }
+    ],
+    "tool": [
+      {
+        "tag": "smithing"
+      }
+    ],
+    "input": [
+      {
+        "name": "Hammer"
+      },
+      {
+        "name": "Sickle"
+      },
+      {
+        "name": "Communist Ushanka"
+      },
+      {
+        "name": "Great Helm"
+      }
+    ]
+  }
+]
