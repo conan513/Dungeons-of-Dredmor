@@ -1,0 +1,731 @@
+
+/mnt/raid0/Source/Dungeons of Dredmor/Dredmor-amd64:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+00000000004283e0 <_Z7DrawBagv>:
+  4283e0:	41 57                	push   r15
+  4283e2:	b8 01 00 00 00       	mov    eax,0x1
+  4283e7:	41 56                	push   r14
+  4283e9:	41 55                	push   r13
+  4283eb:	41 54                	push   r12
+  4283ed:	55                   	push   rbp
+  4283ee:	53                   	push   rbx
+  4283ef:	48 81 ec 18 01 00 00 	sub    rsp,0x118
+  4283f6:	80 3d 5b 49 4a 00 00 	cmp    BYTE PTR [rip+0x4a495b],0x0        # 8ccd58 <bagOpen>
+  4283fd:	0f 84 ff 02 00 00    	je     428702 <_Z7DrawBagv+0x322>
+  428403:	8b 1d fb 0c 4a 00    	mov    ebx,DWORD PTR [rip+0x4a0cfb]        # 8c9104 <use2XInventory>
+  428409:	8b 05 c1 e1 49 00    	mov    eax,DWORD PTR [rip+0x49e1c1]        # 8c65d0 <bagX>
+  42840f:	4c 8d a4 24 00 01 00 	lea    r12,[rsp+0x100]
+  428416:	00 
+  428417:	48 8b 3d 0a 04 4a 00 	mov    rdi,QWORD PTR [rip+0x4a040a]        # 8c8828 <bagIntSurface2x>
+  42841e:	48 8b 15 b3 02 4a 00 	mov    rdx,QWORD PTR [rip+0x4a02b3]        # 8c86d8 <screen>
+  428425:	4c 89 e1             	mov    rcx,r12
+  428428:	85 db                	test   ebx,ebx
+  42842a:	48 0f 44 3d ee 03 4a 	cmove  rdi,QWORD PTR [rip+0x4a03ee]        # 8c8820 <bagIntSurface>
+  428431:	00 
+  428432:	66 89 84 24 00 01 00 	mov    WORD PTR [rsp+0x100],ax
+  428439:	00 
+  42843a:	8b 05 a0 e1 49 00    	mov    eax,DWORD PTR [rip+0x49e1a0]        # 8c65e0 <bagY>
+  428440:	31 f6                	xor    esi,esi
+  428442:	66 89 84 24 02 01 00 	mov    WORD PTR [rsp+0x102],ax
+  428449:	00 
+  42844a:	8b 47 10             	mov    eax,DWORD PTR [rdi+0x10]
+  42844d:	66 89 84 24 04 01 00 	mov    WORD PTR [rsp+0x104],ax
+  428454:	00 
+  428455:	8b 47 14             	mov    eax,DWORD PTR [rdi+0x14]
+  428458:	66 89 84 24 06 01 00 	mov    WORD PTR [rsp+0x106],ax
+  42845f:	00 
+  428460:	e8 1b 9d 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428465:	48 8b 15 94 43 4a 00 	mov    rdx,QWORD PTR [rip+0x4a4394]        # 8cc800 <curPlayer>
+  42846c:	48 85 d2             	test   rdx,rdx
+  42846f:	74 30                	je     4284a1 <_Z7DrawBagv+0xc1>
+  428471:	48 8b 0d 78 fd 49 00 	mov    rcx,QWORD PTR [rip+0x49fd78]        # 8c81f0 <curLevel>
+  428478:	48 85 c9             	test   rcx,rcx
+  42847b:	74 24                	je     4284a1 <_Z7DrawBagv+0xc1>
+  42847d:	8b 81 80 00 00 00    	mov    eax,DWORD PTR [rcx+0x80]
+  428483:	0f af 42 78          	imul   eax,DWORD PTR [rdx+0x78]
+  428487:	03 42 74             	add    eax,DWORD PTR [rdx+0x74]
+  42848a:	48 98                	cdqe
+  42848c:	48 8d 04 c0          	lea    rax,[rax+rax*8]
+  428490:	48 c1 e0 03          	shl    rax,0x3
+  428494:	48 03 41 08          	add    rax,QWORD PTR [rcx+0x8]
+  428498:	80 38 0d             	cmp    BYTE PTR [rax],0xd
+  42849b:	0f 84 ff 02 00 00    	je     4287a0 <_Z7DrawBagv+0x3c0>
+  4284a1:	31 db                	xor    ebx,ebx
+  4284a3:	e9 b1 00 00 00       	jmp    428559 <_Z7DrawBagv+0x179>
+  4284a8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  4284af:	00 
+  4284b0:	41 89 c5             	mov    r13d,eax
+  4284b3:	49 8b bf c0 00 00 00 	mov    rdi,QWORD PTR [r15+0xc0]
+  4284ba:	41 c1 e5 06          	shl    r13d,0x6
+  4284be:	41 8d 44 45 00       	lea    eax,[r13+rax*2+0x0]
+  4284c3:	44 8b 2d 06 e1 49 00 	mov    r13d,DWORD PTR [rip+0x49e106]        # 8c65d0 <bagX>
+  4284ca:	45 8d 6c 05 2d       	lea    r13d,[r13+rax*1+0x2d]
+  4284cf:	41 8b 87 b8 00 00 00 	mov    eax,DWORD PTR [r15+0xb8]
+  4284d6:	41 89 c6             	mov    r14d,eax
+  4284d9:	41 c1 e6 06          	shl    r14d,0x6
+  4284dd:	41 8d 04 46          	lea    eax,[r14+rax*2]
+  4284e1:	44 8b 35 f8 e0 49 00 	mov    r14d,DWORD PTR [rip+0x49e0f8]        # 8c65e0 <bagY>
+  4284e8:	45 8d 74 06 45       	lea    r14d,[r14+rax*1+0x45]
+  4284ed:	41 8b 4f 28          	mov    ecx,DWORD PTR [r15+0x28]
+  4284f1:	44 89 f2             	mov    edx,r14d
+  4284f4:	44 89 ee             	mov    esi,r13d
+  4284f7:	e8 c4 d9 09 00       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  4284fc:	41 8b 97 e4 00 00 00 	mov    edx,DWORD PTR [r15+0xe4]
+  428503:	83 fa 01             	cmp    edx,0x1
+  428506:	7e 44                	jle    42854c <_Z7DrawBagv+0x16c>
+  428508:	31 c0                	xor    eax,eax
+  42850a:	be 28 3a 64 00       	mov    esi,0x643a28
+  42850f:	48 89 e7             	mov    rdi,rsp
+  428512:	e8 a9 d5 fd ff       	call   405ac0 <sprintf@plt>
+  428517:	44 8b 3d e6 0b 4a 00 	mov    r15d,DWORD PTR [rip+0x4a0be6]        # 8c9104 <use2XInventory>
+  42851e:	45 85 ff             	test   r15d,r15d
+  428521:	0f 84 99 00 00 00    	je     4285c0 <_Z7DrawBagv+0x1e0>
+  428527:	4c 8b 0d 02 0f 4a 00 	mov    r9,QWORD PTR [rip+0x4a0f02]        # 8c9430 <smallFont>
+  42852e:	41 8d 76 2c          	lea    esi,[r14+0x2c]
+  428532:	bf 40 00 00 00       	mov    edi,0x40
+  428537:	42 8d 7c 2f fe       	lea    edi,[rdi+r13*1-0x2]
+  42853c:	45 31 c0             	xor    r8d,r8d
+  42853f:	b9 ff ff ff ff       	mov    ecx,0xffffffff
+  428544:	48 89 e2             	mov    rdx,rsp
+  428547:	e8 14 d7 0d 00       	call   505c60 <_Z13PrintTextAt_RiiPKc9SDL_ColorP11SDL_SurfaceP9_TTF_Font>
+  42854c:	48 83 c3 08          	add    rbx,0x8
+  428550:	48 81 fb 80 01 00 00 	cmp    rbx,0x180
+  428557:	74 7f                	je     4285d8 <_Z7DrawBagv+0x1f8>
+  428559:	4c 8b bb 80 75 8c 00 	mov    r15,QWORD PTR [rbx+0x8c7580]
+  428560:	4d 85 ff             	test   r15,r15
+  428563:	74 e7                	je     42854c <_Z7DrawBagv+0x16c>
+  428565:	8b 15 99 0b 4a 00    	mov    edx,DWORD PTR [rip+0x4a0b99]        # 8c9104 <use2XInventory>
+  42856b:	41 8b 87 b4 00 00 00 	mov    eax,DWORD PTR [r15+0xb4]
+  428572:	85 d2                	test   edx,edx
+  428574:	0f 85 36 ff ff ff    	jne    4284b0 <_Z7DrawBagv+0xd0>
+  42857a:	41 89 c5             	mov    r13d,eax
+  42857d:	49 8b bf c8 00 00 00 	mov    rdi,QWORD PTR [r15+0xc8]
+  428584:	41 c1 e5 05          	shl    r13d,0x5
+  428588:	41 8d 44 45 00       	lea    eax,[r13+rax*2+0x0]
+  42858d:	44 8b 2d 3c e0 49 00 	mov    r13d,DWORD PTR [rip+0x49e03c]        # 8c65d0 <bagX>
+  428594:	45 8d 6c 05 1a       	lea    r13d,[r13+rax*1+0x1a]
+  428599:	41 8b 87 b8 00 00 00 	mov    eax,DWORD PTR [r15+0xb8]
+  4285a0:	41 89 c6             	mov    r14d,eax
+  4285a3:	41 c1 e6 05          	shl    r14d,0x5
+  4285a7:	41 8d 04 46          	lea    eax,[r14+rax*2]
+  4285ab:	44 8b 35 2e e0 49 00 	mov    r14d,DWORD PTR [rip+0x49e02e]        # 8c65e0 <bagY>
+  4285b2:	45 8d 74 06 25       	lea    r14d,[r14+rax*1+0x25]
+  4285b7:	e9 31 ff ff ff       	jmp    4284ed <_Z7DrawBagv+0x10d>
+  4285bc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  4285c0:	4c 8b 0d 89 0e 4a 00 	mov    r9,QWORD PTR [rip+0x4a0e89]        # 8c9450 <miniFont>
+  4285c7:	41 8d 76 16          	lea    esi,[r14+0x16]
+  4285cb:	bf 20 00 00 00       	mov    edi,0x20
+  4285d0:	e9 62 ff ff ff       	jmp    428537 <_Z7DrawBagv+0x157>
+  4285d5:	0f 1f 00             	nop    DWORD PTR [rax]
+  4285d8:	44 8b 1d 25 0b 4a 00 	mov    r11d,DWORD PTR [rip+0x4a0b25]        # 8c9104 <use2XInventory>
+  4285df:	45 85 db             	test   r11d,r11d
+  4285e2:	0f 85 30 01 00 00    	jne    428718 <_Z7DrawBagv+0x338>
+  4285e8:	8b 05 e2 df 49 00    	mov    eax,DWORD PTR [rip+0x49dfe2]        # 8c65d0 <bagX>
+  4285ee:	66 c7 84 24 04 01 00 	mov    WORD PTR [rsp+0x104],0x34
+  4285f5:	00 34 00 
+  4285f8:	41 bd 38 88 8c 00    	mov    r13d,0x8c8838
+  4285fe:	bd 40 88 8c 00       	mov    ebp,0x8c8840
+  428603:	bb 30 88 8c 00       	mov    ebx,0x8c8830
+  428608:	66 05 cd 00          	add    ax,0xcd
+  42860c:	66 89 84 24 00 01 00 	mov    WORD PTR [rsp+0x100],ax
+  428613:	00 
+  428614:	8b 05 c6 df 49 00    	mov    eax,DWORD PTR [rip+0x49dfc6]        # 8c65e0 <bagY>
+  42861a:	66 05 fc 00          	add    ax,0xfc
+  42861e:	66 89 84 24 02 01 00 	mov    WORD PTR [rsp+0x102],ax
+  428625:	00 
+  428626:	b8 16 00 00 00       	mov    eax,0x16
+  42862b:	48 8d b4 24 08 01 00 	lea    rsi,[rsp+0x108]
+  428632:	00 
+  428633:	48 8d bc 24 0c 01 00 	lea    rdi,[rsp+0x10c]
+  42863a:	00 
+  42863b:	66 89 84 24 06 01 00 	mov    WORD PTR [rsp+0x106],ax
+  428642:	00 
+  428643:	e8 28 d7 fd ff       	call   405d70 <SDL_GetMouseState@plt>
+  428648:	8b 94 24 08 01 00 00 	mov    edx,DWORD PTR [rsp+0x108]
+  42864f:	8b b4 24 0c 01 00 00 	mov    esi,DWORD PTR [rsp+0x10c]
+  428656:	41 89 c6             	mov    r14d,eax
+  428659:	48 8b 3d 30 03 4a 00 	mov    rdi,QWORD PTR [rip+0x4a0330]        # 8c8990 <bagResize>
+  428660:	e8 bb 82 0f 00       	call   520920 <_ZN12ButtonWidget15injectMouseMoveEii>
+  428665:	48 8b 3d 24 03 4a 00 	mov    rdi,QWORD PTR [rip+0x4a0324]        # 8c8990 <bagResize>
+  42866c:	e8 8f 82 0f 00       	call   520900 <_ZN12ButtonWidget6renderEv>
+  428671:	0f bf 8c 24 00 01 00 	movsx  ecx,WORD PTR [rsp+0x100]
+  428678:	00 
+  428679:	0f b7 b4 24 04 01 00 	movzx  esi,WORD PTR [rsp+0x104]
+  428680:	00 
+  428681:	8b 84 24 0c 01 00 00 	mov    eax,DWORD PTR [rsp+0x10c]
+  428688:	48 8b 15 49 00 4a 00 	mov    rdx,QWORD PTR [rip+0x4a0049]        # 8c86d8 <screen>
+  42868f:	44 0f b7 8c 24 02 01 	movzx  r9d,WORD PTR [rsp+0x102]
+  428696:	00 00 
+  428698:	44 0f b7 84 24 06 01 	movzx  r8d,WORD PTR [rsp+0x106]
+  42869f:	00 00 
+  4286a1:	8b bc 24 08 01 00 00 	mov    edi,DWORD PTR [rsp+0x108]
+  4286a8:	01 ce                	add    esi,ecx
+  4286aa:	39 c6                	cmp    esi,eax
+  4286ac:	7c 08                	jl     4286b6 <_Z7DrawBagv+0x2d6>
+  4286ae:	39 c1                	cmp    ecx,eax
+  4286b0:	0f 8e aa 00 00 00    	jle    428760 <_Z7DrawBagv+0x380>
+  4286b6:	48 8b 3b             	mov    rdi,QWORD PTR [rbx]
+  4286b9:	31 f6                	xor    esi,esi
+  4286bb:	4c 89 e1             	mov    rcx,r12
+  4286be:	e8 ad d3 fd ff       	call   405a70 <SDL_UpperBlit@plt>
+  4286c3:	44 8b 15 3a 0a 4a 00 	mov    r10d,DWORD PTR [rip+0x4a0a3a]        # 8c9104 <use2XInventory>
+  4286ca:	45 85 d2             	test   r10d,r10d
+  4286cd:	0f 84 bd 00 00 00    	je     428790 <_Z7DrawBagv+0x3b0>
+  4286d3:	8b 35 07 df 49 00    	mov    esi,DWORD PTR [rip+0x49df07]        # 8c65e0 <bagY>
+  4286d9:	bf 42 02 00 00       	mov    edi,0x242
+  4286de:	83 c6 08             	add    esi,0x8
+  4286e1:	03 3d e9 de 49 00    	add    edi,DWORD PTR [rip+0x49dee9]        # 8c65d0 <bagX>
+  4286e7:	e8 24 1c 0b 00       	call   4da310 <_Z17RenderCloseableAtii>
+  4286ec:	8b 35 ee de 49 00    	mov    esi,DWORD PTR [rip+0x49deee]        # 8c65e0 <bagY>
+  4286f2:	8b 3d d8 de 49 00    	mov    edi,DWORD PTR [rip+0x49ded8]        # 8c65d0 <bagX>
+  4286f8:	e8 13 ed 02 00       	call   457410 <_Z16InventoryTooltipii>
+  4286fd:	85 c0                	test   eax,eax
+  4286ff:	0f 94 c0             	sete   al
+  428702:	48 81 c4 18 01 00 00 	add    rsp,0x118
+  428709:	5b                   	pop    rbx
+  42870a:	5d                   	pop    rbp
+  42870b:	41 5c                	pop    r12
+  42870d:	41 5d                	pop    r13
+  42870f:	41 5e                	pop    r14
+  428711:	41 5f                	pop    r15
+  428713:	c3                   	ret
+  428714:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  428718:	8b 05 b2 de 49 00    	mov    eax,DWORD PTR [rip+0x49deb2]        # 8c65d0 <bagX>
+  42871e:	66 c7 84 24 04 01 00 	mov    WORD PTR [rsp+0x104],0x54
+  428725:	00 54 00 
+  428728:	41 bd 58 88 8c 00    	mov    r13d,0x8c8858
+  42872e:	bd 60 88 8c 00       	mov    ebp,0x8c8860
+  428733:	bb 50 88 8c 00       	mov    ebx,0x8c8850
+  428738:	66 05 83 01          	add    ax,0x183
+  42873c:	66 89 84 24 00 01 00 	mov    WORD PTR [rsp+0x100],ax
+  428743:	00 
+  428744:	8b 05 96 de 49 00    	mov    eax,DWORD PTR [rip+0x49de96]        # 8c65e0 <bagY>
+  42874a:	66 05 e4 01          	add    ax,0x1e4
+  42874e:	66 89 84 24 02 01 00 	mov    WORD PTR [rsp+0x102],ax
+  428755:	00 
+  428756:	b8 1e 00 00 00       	mov    eax,0x1e
+  42875b:	e9 cb fe ff ff       	jmp    42862b <_Z7DrawBagv+0x24b>
+  428760:	45 0f bf c9          	movsx  r9d,r9w
+  428764:	41 0f b7 c0          	movzx  eax,r8w
+  428768:	44 01 c8             	add    eax,r9d
+  42876b:	39 f8                	cmp    eax,edi
+  42876d:	0f 8c 43 ff ff ff    	jl     4286b6 <_Z7DrawBagv+0x2d6>
+  428773:	41 39 f9             	cmp    r9d,edi
+  428776:	0f 8f 3a ff ff ff    	jg     4286b6 <_Z7DrawBagv+0x2d6>
+  42877c:	41 83 e6 01          	and    r14d,0x1
+  428780:	0f 84 ac 00 00 00    	je     428832 <_Z7DrawBagv+0x452>
+  428786:	48 8b 7d 00          	mov    rdi,QWORD PTR [rbp+0x0]
+  42878a:	e9 2a ff ff ff       	jmp    4286b9 <_Z7DrawBagv+0x2d9>
+  42878f:	90                   	nop
+  428790:	8b 35 4a de 49 00    	mov    esi,DWORD PTR [rip+0x49de4a]        # 8c65e0 <bagY>
+  428796:	bf 2a 01 00 00       	mov    edi,0x12a
+  42879b:	e9 41 ff ff ff       	jmp    4286e1 <_Z7DrawBagv+0x301>
+  4287a0:	80 b9 db 00 00 00 00 	cmp    BYTE PTR [rcx+0xdb],0x0
+  4287a7:	0f 85 f4 fc ff ff    	jne    4284a1 <_Z7DrawBagv+0xc1>
+  4287ad:	8b 0d 51 09 4a 00    	mov    ecx,DWORD PTR [rip+0x4a0951]        # 8c9104 <use2XInventory>
+  4287b3:	85 c9                	test   ecx,ecx
+  4287b5:	75 62                	jne    428819 <_Z7DrawBagv+0x439>
+  4287b7:	8b 05 13 de 49 00    	mov    eax,DWORD PTR [rip+0x49de13]        # 8c65d0 <bagX>
+  4287bd:	66 89 84 24 00 01 00 	mov    WORD PTR [rsp+0x100],ax
+  4287c4:	00 
+  4287c5:	31 c0                	xor    eax,eax
+  4287c7:	66 03 05 12 de 49 00 	add    ax,WORD PTR [rip+0x49de12]        # 8c65e0 <bagY>
+  4287ce:	66 89 84 24 02 01 00 	mov    WORD PTR [rsp+0x102],ax
+  4287d5:	00 
+  4287d6:	48 8b 05 93 00 4a 00 	mov    rax,QWORD PTR [rip+0x4a0093]        # 8c8870 <bagQuickSell>
+  4287dd:	8b 50 10             	mov    edx,DWORD PTR [rax+0x10]
+  4287e0:	8b 40 14             	mov    eax,DWORD PTR [rax+0x14]
+  4287e3:	66 89 94 24 04 01 00 	mov    WORD PTR [rsp+0x104],dx
+  4287ea:	00 
+  4287eb:	66 89 84 24 06 01 00 	mov    WORD PTR [rsp+0x106],ax
+  4287f2:	00 
+  4287f3:	e8 38 d4 fd ff       	call   405c30 <SDL_GetModState@plt>
+  4287f8:	a8 03                	test   al,0x3
+  4287fa:	74 3f                	je     42883b <_Z7DrawBagv+0x45b>
+  4287fc:	48 8b 15 d5 fe 49 00 	mov    rdx,QWORD PTR [rip+0x49fed5]        # 8c86d8 <screen>
+  428803:	48 8b 3d 6e 00 4a 00 	mov    rdi,QWORD PTR [rip+0x4a006e]        # 8c8878 <bagQuickSell+0x8>
+  42880a:	4c 89 e1             	mov    rcx,r12
+  42880d:	31 f6                	xor    esi,esi
+  42880f:	e8 6c 99 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428814:	e9 88 fc ff ff       	jmp    4284a1 <_Z7DrawBagv+0xc1>
+  428819:	8b 05 b1 dd 49 00    	mov    eax,DWORD PTR [rip+0x49ddb1]        # 8c65d0 <bagX>
+  42881f:	66 05 90 00          	add    ax,0x90
+  428823:	66 89 84 24 00 01 00 	mov    WORD PTR [rsp+0x100],ax
+  42882a:	00 
+  42882b:	b8 14 00 00 00       	mov    eax,0x14
+  428830:	eb 95                	jmp    4287c7 <_Z7DrawBagv+0x3e7>
+  428832:	49 8b 7d 00          	mov    rdi,QWORD PTR [r13+0x0]
+  428836:	e9 7e fe ff ff       	jmp    4286b9 <_Z7DrawBagv+0x2d9>
+  42883b:	48 8b 15 96 fe 49 00 	mov    rdx,QWORD PTR [rip+0x49fe96]        # 8c86d8 <screen>
+  428842:	48 8b 3d 27 00 4a 00 	mov    rdi,QWORD PTR [rip+0x4a0027]        # 8c8870 <bagQuickSell>
+  428849:	4c 89 e1             	mov    rcx,r12
+  42884c:	31 f6                	xor    esi,esi
+  42884e:	e8 2d 99 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428853:	e9 49 fc ff ff       	jmp    4284a1 <_Z7DrawBagv+0xc1>
+  428858:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  42885f:	00 
+
+0000000000428860 <_Z13healthBarRectP8SDL_Rect>:
+  428860:	8b 35 9a 08 4a 00    	mov    esi,DWORD PTR [rip+0x4a089a]        # 8c9100 <use2XBottomBar>
+  428866:	85 f6                	test   esi,esi
+  428868:	74 56                	je     4288c0 <_Z13healthBarRectP8SDL_Rect+0x60>
+  42886a:	48 8b 35 af 00 4a 00 	mov    rsi,QWORD PTR [rip+0x4a00af]        # 8c8920 <bottomThing2x>
+  428871:	48 8b 15 a0 01 4a 00 	mov    rdx,QWORD PTR [rip+0x4a01a0]        # 8c8a18 <healthBar2x>
+  428878:	b8 3f 00 00 00       	mov    eax,0x3f
+  42887d:	66 03 05 cc e9 49 00 	add    ax,WORD PTR [rip+0x49e9cc]        # 8c7250 <bottomThingPosX>
+  428884:	66 89 07             	mov    WORD PTR [rdi],ax
+  428887:	8b 0d 83 ca 49 00    	mov    ecx,DWORD PTR [rip+0x49ca83]        # 8c5310 <resY>
+  42888d:	66 2b 4e 14          	sub    cx,WORD PTR [rsi+0x14]
+  428891:	83 3d 68 08 4a 00 01 	cmp    DWORD PTR [rip+0x4a0868],0x1        # 8c9100 <use2XBottomBar>
+  428898:	19 c0                	sbb    eax,eax
+  42889a:	83 e0 b0             	and    eax,0xffffffb0
+  42889d:	8d 84 08 ac 00 00 00 	lea    eax,[rax+rcx*1+0xac]
+  4288a4:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  4288a8:	8b 42 10             	mov    eax,DWORD PTR [rdx+0x10]
+  4288ab:	66 89 47 04          	mov    WORD PTR [rdi+0x4],ax
+  4288af:	8b 42 14             	mov    eax,DWORD PTR [rdx+0x14]
+  4288b2:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  4288b6:	c3                   	ret
+  4288b7:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  4288be:	00 00 
+  4288c0:	48 8b 35 51 00 4a 00 	mov    rsi,QWORD PTR [rip+0x4a0051]        # 8c8918 <bottomThing>
+  4288c7:	48 8b 15 1a 01 4a 00 	mov    rdx,QWORD PTR [rip+0x4a011a]        # 8c89e8 <healthBar>
+  4288ce:	b8 38 00 00 00       	mov    eax,0x38
+  4288d3:	eb a8                	jmp    42887d <_Z13healthBarRectP8SDL_Rect+0x1d>
+  4288d5:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  4288dc:	00 00 00 00 
+
+00000000004288e0 <_Z11manaBarRectP8SDL_Rect>:
+  4288e0:	44 8b 05 19 08 4a 00 	mov    r8d,DWORD PTR [rip+0x4a0819]        # 8c9100 <use2XBottomBar>
+  4288e7:	45 85 c0             	test   r8d,r8d
+  4288ea:	74 54                	je     428940 <_Z11manaBarRectP8SDL_Rect+0x60>
+  4288ec:	48 8b 35 2d 00 4a 00 	mov    rsi,QWORD PTR [rip+0x4a002d]        # 8c8920 <bottomThing2x>
+  4288f3:	48 8b 15 2e 01 4a 00 	mov    rdx,QWORD PTR [rip+0x4a012e]        # 8c8a28 <manaBar2x>
+  4288fa:	b8 60 03 00 00       	mov    eax,0x360
+  4288ff:	66 03 05 4a e9 49 00 	add    ax,WORD PTR [rip+0x49e94a]        # 8c7250 <bottomThingPosX>
+  428906:	66 89 07             	mov    WORD PTR [rdi],ax
+  428909:	8b 0d 01 ca 49 00    	mov    ecx,DWORD PTR [rip+0x49ca01]        # 8c5310 <resY>
+  42890f:	66 2b 4e 14          	sub    cx,WORD PTR [rsi+0x14]
+  428913:	83 3d e6 07 4a 00 01 	cmp    DWORD PTR [rip+0x4a07e6],0x1        # 8c9100 <use2XBottomBar>
+  42891a:	19 c0                	sbb    eax,eax
+  42891c:	83 e0 b0             	and    eax,0xffffffb0
+  42891f:	8d 84 08 ac 00 00 00 	lea    eax,[rax+rcx*1+0xac]
+  428926:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  42892a:	8b 42 10             	mov    eax,DWORD PTR [rdx+0x10]
+  42892d:	66 89 47 04          	mov    WORD PTR [rdi+0x4],ax
+  428931:	8b 42 14             	mov    eax,DWORD PTR [rdx+0x14]
+  428934:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  428938:	c3                   	ret
+  428939:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  428940:	48 8b 35 d1 ff 49 00 	mov    rsi,QWORD PTR [rip+0x49ffd1]        # 8c8918 <bottomThing>
+  428947:	48 8b 15 aa 00 4a 00 	mov    rdx,QWORD PTR [rip+0x4a00aa]        # 8c89f8 <manaBar>
+  42894e:	b8 38 02 00 00       	mov    eax,0x238
+  428953:	eb aa                	jmp    4288ff <_Z11manaBarRectP8SDL_Rect+0x1f>
+  428955:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  42895c:	00 00 00 00 
+
+0000000000428960 <_Z10expBarRectP8SDL_Rect>:
+  428960:	44 8b 0d 99 07 4a 00 	mov    r9d,DWORD PTR [rip+0x4a0799]        # 8c9100 <use2XBottomBar>
+  428967:	45 85 c9             	test   r9d,r9d
+  42896a:	74 54                	je     4289c0 <_Z10expBarRectP8SDL_Rect+0x60>
+  42896c:	48 8b 35 ad ff 49 00 	mov    rsi,QWORD PTR [rip+0x49ffad]        # 8c8920 <bottomThing2x>
+  428973:	48 8b 15 a6 00 4a 00 	mov    rdx,QWORD PTR [rip+0x4a00a6]        # 8c8a20 <expBar2x>
+  42897a:	b8 61 03 00 00       	mov    eax,0x361
+  42897f:	66 03 05 ca e8 49 00 	add    ax,WORD PTR [rip+0x49e8ca]        # 8c7250 <bottomThingPosX>
+  428986:	66 89 07             	mov    WORD PTR [rdi],ax
+  428989:	8b 0d 81 c9 49 00    	mov    ecx,DWORD PTR [rip+0x49c981]        # 8c5310 <resY>
+  42898f:	66 2b 4e 14          	sub    cx,WORD PTR [rsi+0x14]
+  428993:	83 3d 66 07 4a 00 01 	cmp    DWORD PTR [rip+0x4a0766],0x1        # 8c9100 <use2XBottomBar>
+  42899a:	19 c0                	sbb    eax,eax
+  42899c:	83 e0 b4             	and    eax,0xffffffb4
+  42899f:	8d 84 08 9f 00 00 00 	lea    eax,[rax+rcx*1+0x9f]
+  4289a6:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  4289aa:	8b 42 10             	mov    eax,DWORD PTR [rdx+0x10]
+  4289ad:	66 89 47 04          	mov    WORD PTR [rdi+0x4],ax
+  4289b1:	8b 42 14             	mov    eax,DWORD PTR [rdx+0x14]
+  4289b4:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  4289b8:	c3                   	ret
+  4289b9:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  4289c0:	48 8b 35 51 ff 49 00 	mov    rsi,QWORD PTR [rip+0x49ff51]        # 8c8918 <bottomThing>
+  4289c7:	48 8b 15 22 00 4a 00 	mov    rdx,QWORD PTR [rip+0x4a0022]        # 8c89f0 <expBar>
+  4289ce:	b8 40 02 00 00       	mov    eax,0x240
+  4289d3:	eb aa                	jmp    42897f <_Z10expBarRectP8SDL_Rect+0x1f>
+  4289d5:	66 66 2e 0f 1f 84 00 	data16 cs nop WORD PTR [rax+rax*1+0x0]
+  4289dc:	00 00 00 00 
+
+00000000004289e0 <_Z14activeItemRectP8SDL_Rect>:
+  4289e0:	8b 05 1a 07 4a 00    	mov    eax,DWORD PTR [rip+0x4a071a]        # 8c9100 <use2XBottomBar>
+  4289e6:	85 c0                	test   eax,eax
+  4289e8:	74 56                	je     428a40 <_Z14activeItemRectP8SDL_Rect+0x60>
+  4289ea:	8b 05 60 e8 49 00    	mov    eax,DWORD PTR [rip+0x49e860]        # 8c7250 <bottomThingPosX>
+  4289f0:	48 8b 15 29 ff 49 00 	mov    rdx,QWORD PTR [rip+0x49ff29]        # 8c8920 <bottomThing2x>
+  4289f7:	66 05 63 03          	add    ax,0x363
+  4289fb:	66 89 07             	mov    WORD PTR [rdi],ax
+  4289fe:	44 8b 1d fb 06 4a 00 	mov    r11d,DWORD PTR [rip+0x4a06fb]        # 8c9100 <use2XBottomBar>
+  428a05:	45 85 db             	test   r11d,r11d
+  428a08:	74 56                	je     428a60 <_Z14activeItemRectP8SDL_Rect+0x80>
+  428a0a:	8b 05 00 c9 49 00    	mov    eax,DWORD PTR [rip+0x49c900]        # 8c5310 <resY>
+  428a10:	83 c0 57             	add    eax,0x57
+  428a13:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428a17:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  428a1b:	44 8b 15 de 06 4a 00 	mov    r10d,DWORD PTR [rip+0x4a06de]        # 8c9100 <use2XBottomBar>
+  428a22:	45 85 d2             	test   r10d,r10d
+  428a25:	74 56                	je     428a7d <_Z14activeItemRectP8SDL_Rect+0x9d>
+  428a27:	b8 40 00 00 00       	mov    eax,0x40
+  428a2c:	66 c7 47 04 40 00    	mov    WORD PTR [rdi+0x4],0x40
+  428a32:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  428a36:	c3                   	ret
+  428a37:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  428a3e:	00 00 
+  428a40:	8b 05 0a e8 49 00    	mov    eax,DWORD PTR [rip+0x49e80a]        # 8c7250 <bottomThingPosX>
+  428a46:	48 8b 15 cb fe 49 00 	mov    rdx,QWORD PTR [rip+0x49fecb]        # 8c8918 <bottomThing>
+  428a4d:	66 05 42 02          	add    ax,0x242
+  428a51:	66 89 07             	mov    WORD PTR [rdi],ax
+  428a54:	44 8b 1d a5 06 4a 00 	mov    r11d,DWORD PTR [rip+0x4a06a5]        # 8c9100 <use2XBottomBar>
+  428a5b:	45 85 db             	test   r11d,r11d
+  428a5e:	75 aa                	jne    428a0a <_Z14activeItemRectP8SDL_Rect+0x2a>
+  428a60:	8b 05 aa c8 49 00    	mov    eax,DWORD PTR [rip+0x49c8aa]        # 8c5310 <resY>
+  428a66:	83 c0 2b             	add    eax,0x2b
+  428a69:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428a6d:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  428a71:	44 8b 15 88 06 4a 00 	mov    r10d,DWORD PTR [rip+0x4a0688]        # 8c9100 <use2XBottomBar>
+  428a78:	45 85 d2             	test   r10d,r10d
+  428a7b:	75 aa                	jne    428a27 <_Z14activeItemRectP8SDL_Rect+0x47>
+  428a7d:	b8 20 00 00 00       	mov    eax,0x20
+  428a82:	66 c7 47 04 20 00    	mov    WORD PTR [rdi+0x4],0x20
+  428a88:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  428a8c:	c3                   	ret
+  428a8d:	0f 1f 00             	nop    DWORD PTR [rax]
+
+0000000000428a90 <_Z12portraitRectP8SDL_Rect>:
+  428a90:	8b 35 6a 06 4a 00    	mov    esi,DWORD PTR [rip+0x4a066a]        # 8c9100 <use2XBottomBar>
+  428a96:	85 f6                	test   esi,esi
+  428a98:	74 56                	je     428af0 <_Z12portraitRectP8SDL_Rect+0x60>
+  428a9a:	48 8b 15 7f fe 49 00 	mov    rdx,QWORD PTR [rip+0x49fe7f]        # 8c8920 <bottomThing2x>
+  428aa1:	b8 f0 02 00 00       	mov    eax,0x2f0
+  428aa6:	66 03 05 a3 e7 49 00 	add    ax,WORD PTR [rip+0x49e7a3]        # 8c7250 <bottomThingPosX>
+  428aad:	66 89 07             	mov    WORD PTR [rdi],ax
+  428ab0:	8b 0d 4a 06 4a 00    	mov    ecx,DWORD PTR [rip+0x4a064a]        # 8c9100 <use2XBottomBar>
+  428ab6:	85 c9                	test   ecx,ecx
+  428ab8:	75 46                	jne    428b00 <_Z12portraitRectP8SDL_Rect+0x70>
+  428aba:	8b 05 50 c8 49 00    	mov    eax,DWORD PTR [rip+0x49c850]        # 8c5310 <resY>
+  428ac0:	83 c0 14             	add    eax,0x14
+  428ac3:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428ac7:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  428acb:	48 8b 05 0e 44 4a 00 	mov    rax,QWORD PTR [rip+0x4a440e]        # 8ccee0 <portraits>
+  428ad2:	8b 40 10             	mov    eax,DWORD PTR [rax+0x10]
+  428ad5:	66 89 47 04          	mov    WORD PTR [rdi+0x4],ax
+  428ad9:	48 8b 05 00 44 4a 00 	mov    rax,QWORD PTR [rip+0x4a4400]        # 8ccee0 <portraits>
+  428ae0:	8b 40 14             	mov    eax,DWORD PTR [rax+0x14]
+  428ae3:	66 89 47 06          	mov    WORD PTR [rdi+0x6],ax
+  428ae7:	c3                   	ret
+  428ae8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  428aef:	00 
+  428af0:	48 8b 15 21 fe 49 00 	mov    rdx,QWORD PTR [rip+0x49fe21]        # 8c8918 <bottomThing>
+  428af7:	b8 d0 01 00 00       	mov    eax,0x1d0
+  428afc:	eb a8                	jmp    428aa6 <_Z12portraitRectP8SDL_Rect+0x16>
+  428afe:	66 90                	xchg   ax,ax
+  428b00:	8b 05 0a c8 49 00    	mov    eax,DWORD PTR [rip+0x49c80a]        # 8c5310 <resY>
+  428b06:	83 c0 64             	add    eax,0x64
+  428b09:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428b0d:	eb b8                	jmp    428ac7 <_Z12portraitRectP8SDL_Rect+0x37>
+  428b0f:	90                   	nop
+
+0000000000428b10 <_Z10digestRectP8SDL_Rect>:
+  428b10:	44 8b 05 e9 05 4a 00 	mov    r8d,DWORD PTR [rip+0x4a05e9]        # 8c9100 <use2XBottomBar>
+  428b17:	48 8b 0d 02 fe 49 00 	mov    rcx,QWORD PTR [rip+0x49fe02]        # 8c8920 <bottomThing2x>
+  428b1e:	8b 05 2c e7 49 00    	mov    eax,DWORD PTR [rip+0x49e72c]        # 8c7250 <bottomThingPosX>
+  428b24:	45 85 c0             	test   r8d,r8d
+  428b27:	48 0f 44 0d e9 fd 49 	cmove  rcx,QWORD PTR [rip+0x49fde9]        # 8c8918 <bottomThing>
+  428b2e:	00 
+  428b2f:	66 89 07             	mov    WORD PTR [rdi],ax
+  428b32:	8b 15 d8 c7 49 00    	mov    edx,DWORD PTR [rip+0x49c7d8]        # 8c5310 <resY>
+  428b38:	66 2b 51 14          	sub    dx,WORD PTR [rcx+0x14]
+  428b3c:	83 3d bd 05 4a 00 01 	cmp    DWORD PTR [rip+0x4a05bd],0x1        # 8c9100 <use2XBottomBar>
+  428b43:	66 c7 47 04 3c 00    	mov    WORD PTR [rdi+0x4],0x3c
+  428b49:	66 c7 47 06 18 00    	mov    WORD PTR [rdi+0x6],0x18
+  428b4f:	19 c0                	sbb    eax,eax
+  428b51:	83 e0 b1             	and    eax,0xffffffb1
+  428b54:	8d 84 10 af 00 00 00 	lea    eax,[rax+rdx*1+0xaf]
+  428b5b:	66 89 47 02          	mov    WORD PTR [rdi+0x2],ax
+  428b5f:	c3                   	ret
+
+0000000000428b60 <_Z27DrawBottomThingDigestButtonv>:
+  428b60:	53                   	push   rbx
+  428b61:	48 83 ec 30          	sub    rsp,0x30
+  428b65:	48 8d 74 24 10       	lea    rsi,[rsp+0x10]
+  428b6a:	48 8d 7c 24 20       	lea    rdi,[rsp+0x20]
+  428b6f:	e8 0c 97 09 00       	call   4c2280 <_Z13GetMouseStatePiS_>
+  428b74:	44 8b 0d 85 05 4a 00 	mov    r9d,DWORD PTR [rip+0x4a0585]        # 8c9100 <use2XBottomBar>
+  428b7b:	45 85 c9             	test   r9d,r9d
+  428b7e:	74 70                	je     428bf0 <_Z27DrawBottomThingDigestButtonv+0x90>
+  428b80:	8b 05 ca e6 49 00    	mov    eax,DWORD PTR [rip+0x49e6ca]        # 8c7250 <bottomThingPosX>
+  428b86:	48 8b 15 93 fd 49 00 	mov    rdx,QWORD PTR [rip+0x49fd93]        # 8c8920 <bottomThing2x>
+  428b8d:	66 89 04 24          	mov    WORD PTR [rsp],ax
+  428b91:	8b 05 79 c7 49 00    	mov    eax,DWORD PTR [rip+0x49c779]        # 8c5310 <resY>
+  428b97:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428b9b:	ba af 00 00 00       	mov    edx,0xaf
+  428ba0:	48 8b 3d 59 3c 4a 00 	mov    rdi,QWORD PTR [rip+0x4a3c59]        # 8cc800 <curPlayer>
+  428ba7:	01 d0                	add    eax,edx
+  428ba9:	66 c7 44 24 04 3c 00 	mov    WORD PTR [rsp+0x4],0x3c
+  428bb0:	66 89 44 24 02       	mov    WORD PTR [rsp+0x2],ax
+  428bb5:	66 c7 44 24 06 18 00 	mov    WORD PTR [rsp+0x6],0x18
+  428bbc:	48 8b 1d 15 fb 49 00 	mov    rbx,QWORD PTR [rip+0x49fb15]        # 8c86d8 <screen>
+  428bc3:	48 85 ff             	test   rdi,rdi
+  428bc6:	74 09                	je     428bd1 <_Z27DrawBottomThingDigestButtonv+0x71>
+  428bc8:	e8 c3 dc 12 00       	call   556890 <_ZN6Player9CanDigestEv>
+  428bcd:	85 c0                	test   eax,eax
+  428bcf:	75 47                	jne    428c18 <_Z27DrawBottomThingDigestButtonv+0xb8>
+  428bd1:	48 8b 3d d8 fd 49 00 	mov    rdi,QWORD PTR [rip+0x49fdd8]        # 8c89b0 <digestButton+0x10>
+  428bd8:	48 89 e1             	mov    rcx,rsp
+  428bdb:	48 89 da             	mov    rdx,rbx
+  428bde:	31 f6                	xor    esi,esi
+  428be0:	e8 9b 95 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428be5:	48 83 c4 30          	add    rsp,0x30
+  428be9:	5b                   	pop    rbx
+  428bea:	c3                   	ret
+  428beb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  428bf0:	8b 05 5a e6 49 00    	mov    eax,DWORD PTR [rip+0x49e65a]        # 8c7250 <bottomThingPosX>
+  428bf6:	48 8b 15 1b fd 49 00 	mov    rdx,QWORD PTR [rip+0x49fd1b]        # 8c8918 <bottomThing>
+  428bfd:	66 89 04 24          	mov    WORD PTR [rsp],ax
+  428c01:	8b 05 09 c7 49 00    	mov    eax,DWORD PTR [rip+0x49c709]        # 8c5310 <resY>
+  428c07:	66 2b 42 14          	sub    ax,WORD PTR [rdx+0x14]
+  428c0b:	ba 60 00 00 00       	mov    edx,0x60
+  428c10:	eb 8e                	jmp    428ba0 <_Z27DrawBottomThingDigestButtonv+0x40>
+  428c12:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  428c18:	0f bf 14 24          	movsx  edx,WORD PTR [rsp]
+  428c1c:	8b 44 24 20          	mov    eax,DWORD PTR [rsp+0x20]
+  428c20:	8b 4c 24 10          	mov    ecx,DWORD PTR [rsp+0x10]
+  428c24:	39 d0                	cmp    eax,edx
+  428c26:	7c 30                	jl     428c58 <_Z27DrawBottomThingDigestButtonv+0xf8>
+  428c28:	0f b7 74 24 04       	movzx  esi,WORD PTR [rsp+0x4]
+  428c2d:	8d 14 16             	lea    edx,[rsi+rdx*1]
+  428c30:	39 d0                	cmp    eax,edx
+  428c32:	7f 24                	jg     428c58 <_Z27DrawBottomThingDigestButtonv+0xf8>
+  428c34:	0f bf 44 24 02       	movsx  eax,WORD PTR [rsp+0x2]
+  428c39:	39 c1                	cmp    ecx,eax
+  428c3b:	7c 1b                	jl     428c58 <_Z27DrawBottomThingDigestButtonv+0xf8>
+  428c3d:	0f b7 54 24 06       	movzx  edx,WORD PTR [rsp+0x6]
+  428c42:	8d 04 02             	lea    eax,[rdx+rax*1]
+  428c45:	39 c1                	cmp    ecx,eax
+  428c47:	7f 0f                	jg     428c58 <_Z27DrawBottomThingDigestButtonv+0xf8>
+  428c49:	48 8b 3d 58 fd 49 00 	mov    rdi,QWORD PTR [rip+0x49fd58]        # 8c89a8 <digestButton+0x8>
+  428c50:	eb 86                	jmp    428bd8 <_Z27DrawBottomThingDigestButtonv+0x78>
+  428c52:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  428c58:	48 8b 3d 41 fd 49 00 	mov    rdi,QWORD PTR [rip+0x49fd41]        # 8c89a0 <digestButton>
+  428c5f:	e9 74 ff ff ff       	jmp    428bd8 <_Z27DrawBottomThingDigestButtonv+0x78>
+  428c64:	66 66 66 2e 0f 1f 84 	data16 data16 cs nop WORD PTR [rax+rax*1+0x0]
+  428c6b:	00 00 00 00 00 
+
+0000000000428c70 <_Z27DrawBottomThingHealthManaXPv>:
+  428c70:	41 57                	push   r15
+  428c72:	41 56                	push   r14
+  428c74:	41 55                	push   r13
+  428c76:	41 54                	push   r12
+  428c78:	55                   	push   rbp
+  428c79:	53                   	push   rbx
+  428c7a:	48 81 ec b8 00 00 00 	sub    rsp,0xb8
+  428c81:	44 8b 25 78 04 4a 00 	mov    r12d,DWORD PTR [rip+0x4a0478]        # 8c9100 <use2XBottomBar>
+  428c88:	45 85 e4             	test   r12d,r12d
+  428c8b:	0f 84 ff 04 00 00    	je     429190 <_Z27DrawBottomThingHealthManaXPv+0x520>
+  428c91:	0f b7 15 b8 e5 49 00 	movzx  edx,WORD PTR [rip+0x49e5b8]        # 8c7250 <bottomThingPosX>
+  428c98:	48 8b 05 91 fd 49 00 	mov    rax,QWORD PTR [rip+0x49fd91]        # 8c8a30 <manaBarGlow2x>
+  428c9f:	48 8b 0d 7a fc 49 00 	mov    rcx,QWORD PTR [rip+0x49fc7a]        # 8c8920 <bottomThing2x>
+  428ca6:	4c 8b 2d 73 fd 49 00 	mov    r13,QWORD PTR [rip+0x49fd73]        # 8c8a20 <expBar2x>
+  428cad:	48 8b 2d 64 fd 49 00 	mov    rbp,QWORD PTR [rip+0x49fd64]        # 8c8a18 <healthBar2x>
+  428cb4:	4c 8b 25 6d fd 49 00 	mov    r12,QWORD PTR [rip+0x49fd6d]        # 8c8a28 <manaBar2x>
+  428cbb:	48 89 44 24 10       	mov    QWORD PTR [rsp+0x10],rax
+  428cc0:	8d 42 3f             	lea    eax,[rdx+0x3f]
+  428cc3:	0f b7 49 14          	movzx  ecx,WORD PTR [rcx+0x14]
+  428cc7:	8b 75 10             	mov    esi,DWORD PTR [rbp+0x10]
+  428cca:	45 0f b7 7c 24 14    	movzx  r15d,WORD PTR [r12+0x14]
+  428cd0:	66 89 84 24 a0 00 00 	mov    WORD PTR [rsp+0xa0],ax
+  428cd7:	00 
+  428cd8:	0f b7 05 31 c6 49 00 	movzx  eax,WORD PTR [rip+0x49c631]        # 8c5310 <resY>
+  428cdf:	66 89 b4 24 a4 00 00 	mov    WORD PTR [rsp+0xa4],si
+  428ce6:	00 
+  428ce7:	8b 75 14             	mov    esi,DWORD PTR [rbp+0x14]
+  428cea:	8d 98 ac 00 00 00    	lea    ebx,[rax+0xac]
+  428cf0:	66 05 9f 00          	add    ax,0x9f
+  428cf4:	66 29 c8             	sub    ax,cx
+  428cf7:	66 89 b4 24 a6 00 00 	mov    WORD PTR [rsp+0xa6],si
+  428cfe:	00 
+  428cff:	8d b2 60 03 00 00    	lea    esi,[rdx+0x360]
+  428d05:	66 89 84 24 92 00 00 	mov    WORD PTR [rsp+0x92],ax
+  428d0c:	00 
+  428d0d:	41 8b 45 10          	mov    eax,DWORD PTR [r13+0x10]
+  428d11:	66 81 c2 61 03       	add    dx,0x361
+  428d16:	66 89 94 24 90 00 00 	mov    WORD PTR [rsp+0x90],dx
+  428d1d:	00 
+  428d1e:	66 89 74 24 08       	mov    WORD PTR [rsp+0x8],si
+  428d23:	66 29 cb             	sub    bx,cx
+  428d26:	41 0f b7 74 24 10    	movzx  esi,WORD PTR [r12+0x10]
+  428d2c:	66 89 9c 24 a2 00 00 	mov    WORD PTR [rsp+0xa2],bx
+  428d33:	00 
+  428d34:	66 89 84 24 94 00 00 	mov    WORD PTR [rsp+0x94],ax
+  428d3b:	00 
+  428d3c:	41 8b 45 14          	mov    eax,DWORD PTR [r13+0x14]
+  428d40:	66 89 84 24 96 00 00 	mov    WORD PTR [rsp+0x96],ax
+  428d47:	00 
+  428d48:	48 8b 05 b1 3a 4a 00 	mov    rax,QWORD PTR [rip+0x4a3ab1]        # 8cc800 <curPlayer>
+  428d4f:	66 89 74 24 0a       	mov    WORD PTR [rsp+0xa],si
+  428d54:	f3 0f 2a 88 38 02 00 	cvtsi2ss xmm1,DWORD PTR [rax+0x238]
+  428d5b:	00 
+  428d5c:	f3 0f 2a 80 50 01 00 	cvtsi2ss xmm0,DWORD PTR [rax+0x150]
+  428d63:	00 
+  428d64:	f3 0f 5e c1          	divss  xmm0,xmm1
+  428d68:	f3 0f 10 0d e0 b2 21 	movss  xmm1,DWORD PTR [rip+0x21b2e0]        # 644050 <_ZTS26SerializableDefinitionImplI12QuestBlockerE+0x1410>
+  428d6f:	00 
+  428d70:	f3 0f 2a 90 3c 02 00 	cvtsi2ss xmm2,DWORD PTR [rax+0x23c]
+  428d77:	00 
+  428d78:	f3 0f 59 c1          	mulss  xmm0,xmm1
+  428d7c:	f3 0f 2c d0          	cvttss2si edx,xmm0
+  428d80:	f3 0f 2a 80 54 01 00 	cvtsi2ss xmm0,DWORD PTR [rax+0x154]
+  428d87:	00 
+  428d88:	f3 0f 5e c2          	divss  xmm0,xmm2
+  428d8c:	f3 0f 59 c1          	mulss  xmm0,xmm1
+  428d90:	f3 0f 10 0d b0 b2 21 	movss  xmm1,DWORD PTR [rip+0x21b2b0]        # 644048 <_ZTS26SerializableDefinitionImplI12QuestBlockerE+0x1408>
+  428d97:	00 
+  428d98:	f3 44 0f 2c f0       	cvttss2si r14d,xmm0
+  428d9d:	f3 0f 2a 80 b8 0c 00 	cvtsi2ss xmm0,DWORD PTR [rax+0xcb8]
+  428da4:	00 
+  428da5:	48 63 80 94 03 00 00 	movsxd rax,DWORD PTR [rax+0x394]
+  428dac:	48 8b 3d fd f6 49 00 	mov    rdi,QWORD PTR [rip+0x49f6fd]        # 8c84b0 <curPlayerSpell>
+  428db3:	48 85 ff             	test   rdi,rdi
+  428db6:	f3 0f 2a 14 85 40 c8 	cvtsi2ss xmm2,DWORD PTR [rax*4+0x8cc840]
+  428dbd:	8c 00 
+  428dbf:	f3 0f 5e c2          	divss  xmm0,xmm2
+  428dc3:	f3 0f 59 c1          	mulss  xmm0,xmm1
+  428dc7:	f3 0f 2c c0          	cvttss2si eax,xmm0
+  428dcb:	89 44 24 0c          	mov    DWORD PTR [rsp+0xc],eax
+  428dcf:	74 0a                	je     428ddb <_Z27DrawBottomThingHealthManaXPv+0x16b>
+  428dd1:	80 7f 78 00          	cmp    BYTE PTR [rdi+0x78],0x0
+  428dd5:	0f 84 4d 05 00 00    	je     429328 <_Z27DrawBottomThingHealthManaXPv+0x6b8>
+  428ddb:	31 c0                	xor    eax,eax
+  428ddd:	66 89 94 24 84 00 00 	mov    WORD PTR [rsp+0x84],dx
+  428de4:	00 
+  428de5:	0f b7 94 24 a6 00 00 	movzx  edx,WORD PTR [rsp+0xa6]
+  428dec:	00 
+  428ded:	48 8d 8c 24 a0 00 00 	lea    rcx,[rsp+0xa0]
+  428df4:	00 
+  428df5:	48 8d b4 24 80 00 00 	lea    rsi,[rsp+0x80]
+  428dfc:	00 
+  428dfd:	48 89 ef             	mov    rdi,rbp
+  428e00:	89 04 24             	mov    DWORD PTR [rsp],eax
+  428e03:	66 c7 84 24 80 00 00 	mov    WORD PTR [rsp+0x80],0x0
+  428e0a:	00 00 00 
+  428e0d:	66 c7 84 24 82 00 00 	mov    WORD PTR [rsp+0x82],0x0
+  428e14:	00 00 00 
+  428e17:	48 8d 6c 24 60       	lea    rbp,[rsp+0x60]
+  428e1c:	66 89 94 24 86 00 00 	mov    WORD PTR [rsp+0x86],dx
+  428e23:	00 
+  428e24:	48 8b 15 ad f8 49 00 	mov    rdx,QWORD PTR [rip+0x49f8ad]        # 8c86d8 <screen>
+  428e2b:	e8 50 93 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428e30:	0f b7 54 24 0a       	movzx  edx,WORD PTR [rsp+0xa]
+  428e35:	66 89 5c 24 62       	mov    WORD PTR [rsp+0x62],bx
+  428e3a:	48 8d 5c 24 70       	lea    rbx,[rsp+0x70]
+  428e3f:	48 89 e9             	mov    rcx,rbp
+  428e42:	4c 89 e7             	mov    rdi,r12
+  428e45:	66 c7 44 24 72 00 00 	mov    WORD PTR [rsp+0x72],0x0
+  428e4c:	48 89 de             	mov    rsi,rbx
+  428e4f:	66 44 89 74 24 74    	mov    WORD PTR [rsp+0x74],r14w
+  428e55:	66 44 89 7c 24 76    	mov    WORD PTR [rsp+0x76],r15w
+  428e5b:	66 44 89 74 24 64    	mov    WORD PTR [rsp+0x64],r14w
+  428e61:	66 44 89 7c 24 66    	mov    WORD PTR [rsp+0x66],r15w
+  428e67:	66 44 29 f2          	sub    dx,r14w
+  428e6b:	66 89 54 24 70       	mov    WORD PTR [rsp+0x70],dx
+  428e70:	66 03 54 24 08       	add    dx,WORD PTR [rsp+0x8]
+  428e75:	66 89 54 24 60       	mov    WORD PTR [rsp+0x60],dx
+  428e7a:	48 8b 15 57 f8 49 00 	mov    rdx,QWORD PTR [rip+0x49f857]        # 8c86d8 <screen>
+  428e81:	e8 fa 92 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428e86:	8b 04 24             	mov    eax,DWORD PTR [rsp]
+  428e89:	85 c0                	test   eax,eax
+  428e8b:	7e 38                	jle    428ec5 <_Z27DrawBottomThingHealthManaXPv+0x255>
+  428e8d:	0f b7 54 24 0a       	movzx  edx,WORD PTR [rsp+0xa]
+  428e92:	48 8b 7c 24 10       	mov    rdi,QWORD PTR [rsp+0x10]
+  428e97:	48 89 e9             	mov    rcx,rbp
+  428e9a:	48 89 de             	mov    rsi,rbx
+  428e9d:	66 89 44 24 74       	mov    WORD PTR [rsp+0x74],ax
+  428ea2:	66 89 44 24 64       	mov    WORD PTR [rsp+0x64],ax
+  428ea7:	66 29 c2             	sub    dx,ax
+  428eaa:	66 89 54 24 70       	mov    WORD PTR [rsp+0x70],dx
+  428eaf:	66 03 54 24 08       	add    dx,WORD PTR [rsp+0x8]
+  428eb4:	66 89 54 24 60       	mov    WORD PTR [rsp+0x60],dx
+  428eb9:	48 8b 15 18 f8 49 00 	mov    rdx,QWORD PTR [rip+0x49f818]        # 8c86d8 <screen>
+  428ec0:	e8 bb 92 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428ec5:	0f b7 44 24 0c       	movzx  eax,WORD PTR [rsp+0xc]
+  428eca:	48 8b 15 07 f8 49 00 	mov    rdx,QWORD PTR [rip+0x49f807]        # 8c86d8 <screen>
+  428ed1:	48 8d 8c 24 90 00 00 	lea    rcx,[rsp+0x90]
+  428ed8:	00 
+  428ed9:	48 8d b4 24 80 00 00 	lea    rsi,[rsp+0x80]
+  428ee0:	00 
+  428ee1:	4c 89 ef             	mov    rdi,r13
+  428ee4:	66 c7 84 24 80 00 00 	mov    WORD PTR [rsp+0x80],0x0
+  428eeb:	00 00 00 
+  428eee:	66 c7 84 24 82 00 00 	mov    WORD PTR [rsp+0x82],0x0
+  428ef5:	00 00 00 
+  428ef8:	66 89 84 24 84 00 00 	mov    WORD PTR [rsp+0x84],ax
+  428eff:	00 
+  428f00:	0f b7 84 24 96 00 00 	movzx  eax,WORD PTR [rsp+0x96]
+  428f07:	00 
+  428f08:	66 89 84 24 86 00 00 	mov    WORD PTR [rsp+0x86],ax
+  428f0f:	00 
+  428f10:	e8 6b 92 09 00       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  428f15:	44 8b 15 e4 01 4a 00 	mov    r10d,DWORD PTR [rip+0x4a01e4]        # 8c9100 <use2XBottomBar>
+  428f1c:	45 85 d2             	test   r10d,r10d
+  428f1f:	0f 84 7b 03 00 00    	je     4292a0 <_Z27DrawBottomThingHealthManaXPv+0x630>
+  428f25:	0f b7 0d 24 e3 49 00 	movzx  ecx,WORD PTR [rip+0x49e324]        # 8c7250 <bottomThingPosX>
+  428f2c:	48 8b 05 e5 fa 49 00 	mov    rax,QWORD PTR [rip+0x49fae5]        # 8c8a18 <healthBar2x>
+  428f33:	48 8b 1d e6 f9 49 00 	mov    rbx,QWORD PTR [rip+0x49f9e6]        # 8c8920 <bottomThing2x>
+  428f3a:	8b 70 10             	mov    esi,DWORD PTR [rax+0x10]
+  428f3d:	8b 40 14             	mov    eax,DWORD PTR [rax+0x14]
+  428f40:	8d 51 3f             	lea    edx,[rcx+0x3f]
+  428f43:	0f b7 5b 14          	movzx  ebx,WORD PTR [rbx+0x14]
+  428f47:	44 8d b9 60 03 00 00 	lea    r15d,[rcx+0x360]
+  428f4e:	66 81 c1 61 03       	add    cx,0x361
+  428f53:	66 89 94 24 a0 00 00 	mov    WORD PTR [rsp+0xa0],dx
+  428f5a:	00 
+  428f5b:	0f b7 15 ae c3 49 00 	movzx  edx,WORD PTR [rip+0x49c3ae]        # 8c5310 <resY>
+  428f62:	66 89 84 24 a6 00 00 	mov    WORD PTR [rsp+0xa6],ax
+  428f69:	00 
+  428f6a:	48 8b 05 b7 fa 49 00 	mov    rax,QWORD PTR [rip+0x49fab7]        # 8c8a28 <manaBar2x>
+  428f71:	66 89 8c 24 90 00 00 	mov    WORD PTR [rsp+0x90],cx
+  428f78:	00 
+  428f79:	66 89 b4 24 a4 00 00 	mov    WORD PTR [rsp+0xa4],si
+  428f80:	00 
+  428f81:	b9 9f 00 00 00       	mov    ecx,0x9f
+  428f86:	8d aa ac 00 00 00    	lea    ebp,[rdx+0xac]
+  428f8c:	44 0f b7 70 10       	movzx  r14d,WORD PTR [rax+0x10]
+  428f91:	48 8b 05 88 fa 49 00 	mov    rax,QWORD PTR [rip+0x49fa88]        # 8c8a20 <expBar2x>
+  428f98:	66 29 da             	sub    dx,bx
+  428f9b:	66 29 dd             	sub    bp,bx
+  428f9e:	66 89 ac 24 a2 00 00 	mov    WORD PTR [rsp+0xa2],bp
+  428fa5:	00 
+  428fa6:	01 ca                	add    edx,ecx
+  428fa8:	48 8d 5c 24 20       	lea    rbx,[rsp+0x20]
+  428fad:	be 23 3a 64 00       	mov    esi,0x643a23
+  428fb2:	66 89 94 24 92 00 00 	mov    WORD PTR [rsp+0x92],dx
+  428fb9:	00 
+  428fba:	8b 50 10             	mov    edx,DWORD PTR [rax+0x10]
+  428fbd:	45 31 e4             	xor    r12d,r12d
+  428fc0:	8b 40 14             	mov    eax,DWORD PTR [rax+0x14]
+  428fc3:	48 89 df             	mov    rdi,rbx
+  428fc6:	41 bd ff ff ff 00    	mov    r13d,0xffffff
+  428fcc:	66 41 d1 ee          	shr    r14w,1
+  428fd0:	45 0f bf ff          	movsx  r15d,r15w
+  428fd4:	0f bf ed             	movsx  ebp,bp
+  428fd7:	66 89 94 24 94 00 00 	mov    WORD PTR [rsp+0x94],dx
+  428fde:	00 
+  428fdf:	45 0f b7 f6          	movzx  r14d,r14w
+  428fe3:	66 89 84 24 96 00 00 	mov    WORD PTR [rsp+0x96],ax
+  428fea:	00 
+  428feb:	48 8b 05 0e 38 4a 00 	mov    rax,QWORD PTR [rip+0x4a380e]        # 8cc800 <curPlayer>
+  428ff2:	45 01 fe             	add    r14d,r15d
+  428ff5:	8b 88 38 02 00 00    	mov    ecx,DWORD PTR [rax+0x238]
+  428ffb:	8b                   	.byte 0x8b
+  428ffc:	90                   	nop
+  428ffd:	50                   	push   rax
+  428ffe:	01 00                	add    DWORD PTR [rax],eax

@@ -1,0 +1,863 @@
+[
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_EASY",
+    "name": "Dread Less",
+    "desc": "Kill Lord Dredmor on Elvishly Easy Mode.",
+    "icon": "dread_less",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_MEDIUM",
+    "name": "Dead Dread",
+    "desc": "Kill Lord Dredmor on Dwarvish Moderation Mode.",
+    "icon": "dead_dread",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_HARD",
+    "name": "Dread More",
+    "desc": "Kill Lord Dredmor on Going Rogue Mode.",
+    "icon": "dread_more",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_DIGGLE",
+    "name": "Welcome to Dredmor",
+    "desc": "Get killed at the hands (flippers?) of a Diggle.",
+    "icon": "welcome_to_dredmor",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_SICKLY_DIGGLE",
+    "name": "Gesundheit",
+    "desc": "Get killed at the hands of a Sickly Diggle.",
+    "icon": "gesundheit",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_DIGGLE_COMMANDO",
+    "name": "Be All You Can Be",
+    "desc": "Get killed at the hands of a Diggle Commando.",
+    "icon": "be_all_you_can_be",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_ARCH_DIGGLE",
+    "name": "Meet Your True Master",
+    "desc": "Get killed at the hands of an Arch Diggle.",
+    "icon": "meet_your_true_master",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_CRASH_GAME",
+    "name": "Suddenly The Dungeon Collapses",
+    "desc": "This achievement is our way of saying \"thank you for participating in our voluntary quality assurance program.\"",
+    "icon": "suddenly_the_dungeon_collapses",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ORNITHOLOGIST",
+    "name": "Ornithologist",
+    "desc": "Kill ten Diggles.",
+    "icon": "ornithologist",
+    "category": "STAT_DIGGLES_KILLED"
+  },
+  {
+    "key": "ACHIEVEMENT_HMS_DEAGLE",
+    "name": "HMS Deagle",
+    "desc": "Kill a hundred Diggles.",
+    "icon": "hms_deagle",
+    "category": "STAT_DIGGLES_KILLED"
+  },
+  {
+    "key": "ACHIEVEMENT_WAY_OF_THE_DODO",
+    "name": "Way of the Dodo",
+    "desc": "Kill a thousand Diggles.",
+    "icon": "way_of_the_dodo",
+    "category": "STAT_DIGGLES_KILLED"
+  },
+  {
+    "key": "ACHIEVEMENT_PENITENT_MAN",
+    "name": "The Penitent Man Shall Pass",
+    "desc": "Disarm 50 traps.",
+    "icon": "the_penitent_man_shall_pass",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_HE_CHOOSE_POORLY",
+    "name": "He Chose... Poorly",
+    "desc": "Trigger 50 traps.",
+    "icon": "he_chose_poorly",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_GUESS_WHOS_COMING_TO_DINNER",
+    "name": "Guess Who's Coming To Dinner?",
+    "desc": "Find a Monster Zoo.",
+    "icon": "guess_whos_coming_to_dinner",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BLOODY_MESS",
+    "name": "Bloody Mess",
+    "desc": "Kill a Monster Zoo. All of it.",
+    "icon": "bloody_mess",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MAKE_THIS",
+    "name": "It's Dangerous to Go Alone! Make This",
+    "desc": "Make a Weapon.",
+    "icon": "dangerous_to_go_alone_make_this",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_HE_WHO_SMELT_IT",
+    "name": "He Who Smelt It",
+    "desc": "Make an Ingot.",
+    "icon": "he_who_smelt_it",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PERSONAL_PROTECTION",
+    "name": "Personal Protection",
+    "desc": "Make a piece of Armour.",
+    "icon": "personal_protection",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_TIME_CUBE",
+    "name": "Lutefisk Paradox",
+    "desc": "Cause a paradox.",
+    "icon": "lutefisk_paradox",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ITS_MY_DUNGEON",
+    "name": "It's MY Dungeon",
+    "desc": "Get killed at the hands of Lord Dredmor.",
+    "icon": "its_my_dungeon",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_EASY_PERMADEATH",
+    "name": "Dread or Alive",
+    "desc": "Kill Lord Dredmor, on Elvishly Easy Mode, with Permadeath.",
+    "icon": "dread_or_alive",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_MEDIUM_PERMADEATH",
+    "name": "Dread and Buried",
+    "desc": "Kill Lord Dredmor, on Dwarven Moderation Mode, with Permadeath.",
+    "icon": "dread_and_buried",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KILL_DREDMOR_HARD_PERMADEATH",
+    "name": "Left For Dread",
+    "desc": "Kill Lord Dredmor. On Going Rogue. With Permadeath. You total badass.",
+    "icon": "left_for_dread",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_THRUSTY",
+    "name": "My Humps",
+    "desc": "Get killed at the \"hands\" of a Thrusty.",
+    "icon": "my_humps",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SWORD_MASTERY",
+    "name": "Master Using It And You Can Have This Achievement",
+    "desc": "Master the Sword Skill Tree.",
+    "icon": "master_using_it",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_AXE_MASTERY",
+    "name": "Here's Johnny",
+    "desc": "Master the Axe Skill Tree.",
+    "icon": "heres_johnny",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MACE_MASTERY",
+    "name": "Morale Improvement Expert",
+    "desc": "Master the Mace Skill Tree.",
+    "icon": "morale_improvement_expert",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_STAFF_MASTERY",
+    "name": "It Has A Knob On The End",
+    "desc": "Master the Staff Skill Tree.",
+    "icon": "it_has_a_knob_on_the_end",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BOW_MASTERY",
+    "name": "Honorary Bolt Council Member",
+    "desc": "Master the Bow Skill Tree.",
+    "icon": "honorary_bolt_council_member",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_THROWN_MASTERY",
+    "name": "Master Ninja",
+    "desc": "Master the Thrown Weaponry Skill Tree.",
+    "icon": "master_ninja",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_UNARMED_MASTERY",
+    "name": "Way of the Foot",
+    "desc": "Master the Unarmed Skill Tree.",
+    "icon": "way_of_the_foot",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DUAL_WIELD_MASTERY",
+    "name": "I Am Not Left Handed",
+    "desc": "Master the Dual Wielding Skill Tree.",
+    "icon": "i_am_not_left_handed",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SHIELD_MASTERY",
+    "name": "Turtle Power!",
+    "desc": "Master the Shield Skill Tree.",
+    "icon": "turtle_power",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BERSERKER_MASTERY",
+    "name": "AAAAAAAAAGH! Arrrrgh AAAAAAAAAGH (etc.)",
+    "desc": "Master the Berserk Skill Tree.",
+    "icon": "aagh_argh",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DODGE_MASTERY",
+    "name": "Slippery Like A Fox",
+    "desc": "Master the Dodge Skill Tree.",
+    "icon": "slippery_like_a_fox",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MASTER_OF_ARMS_MASTERY",
+    "name": "Mastery of Mastery of Arms Mastering",
+    "desc": "Master the Mastery of Arms Skill Tree.",
+    "icon": "master_of_mastery_of_arms",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEADSHOT_MASTERY",
+    "name": "The Humanoid Typhoon",
+    "desc": "Master the Deadshot Skill Tree.",
+    "icon": "the_humanoid_typhoon",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_VAMPIRE_MASTERY",
+    "name": "Team Edward",
+    "desc": "Master the Vampirism Skill Tree.",
+    "icon": "team_edward",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_GOLEMANCY_MASTERY",
+    "name": "It's Alive!",
+    "desc": "Master the Golemancy Skill Tree.",
+    "icon": "its_alive",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_FLESHSMITHING_MASTERY",
+    "name": "It's Alive... And Gross!",
+    "desc": "Master the Fleshsmithing Skill Tree.",
+    "icon": "its_alive_and_gross",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MATHEMAGIC_MASTERY",
+    "name": "Fields Medalist",
+    "desc": "Master the Mathemagic Skill Tree.",
+    "icon": "fields_medalist",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PSIONICS_MASTERY",
+    "name": "Stay Out Of My Head",
+    "desc": "Master the Psionics Skill Tree.",
+    "icon": "stay_out_of_my_head",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_NECRONOMICONOMICS_MASTERY",
+    "name": "Necronomiconeconomist",
+    "desc": "Master the Necronomiconomics Skill Tree",
+    "icon": "necronomiconeconomist",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_VIKING_WIZARD_MASTERY",
+    "name": "Hail Odin!",
+    "desc": "Master the Viking Wizardry Skill Tree.",
+    "icon": "hail_odin",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ASTROLOGY_MASTERY",
+    "name": "Starstruck",
+    "desc": "Master the Astrology Skill Tree.",
+    "icon": "starstruck",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PROMETHEAN_MASTERY",
+    "name": "An Eagle In Every Liver",
+    "desc": "Master the Promethean Magic Skill Tree",
+    "icon": "an_eagle_in_every_liver",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MAGIC_TRAINING_MASTERY",
+    "name": "Tom Marvolo Riddle Award for Scholastic Merit",
+    "desc": "Master the Magic Training Skill Tree.",
+    "icon": "tom_marvolo_riddle_award",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BLOOD_MAGIC_MASTERY",
+    "name": "It Tastes Like Pennies",
+    "desc": "Master the Blood Magic Skill Tree.",
+    "icon": "it_tastes_like_pennies",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_LEY_LINES_MASTERY",
+    "name": "Gettin' Ley'd",
+    "desc": "Master the Ley Lines Skill Tree.",
+    "icon": "gettin_leyd",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PERCEPTION_MASTERY",
+    "name": "That Which Is Seen Cannot Be Unseen",
+    "desc": "Master the Perception Skill Tree.",
+    "icon": "that_which_is_seen",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BURGLARY_MASTERY",
+    "name": "Steal This Achievement",
+    "desc": "Master the Burglary Skill Tree.",
+    "icon": "steal_this_achievement",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ASSASSINATION_MASTERY",
+    "name": "Stick A Knife In It, It's Done",
+    "desc": "Master the Assassination Skill Tree",
+    "icon": "stick_a_knife_in_it_its_done",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_FUNGUS_MASTERY",
+    "name": "Love Slave of Yoggoth",
+    "desc": "Master the Fungus Mastery Skill Tree.",
+    "icon": "love_slave_of_yuggoth",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ALCHEMY_MASTERY",
+    "name": "Brew Fame, Bottle Glory, Stopper Death",
+    "desc": "Master the Alchemy Skill Tree.",
+    "icon": "brew_fame_bottle_glory",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ARCHAEOLOGY_MASTERY",
+    "name": "There's Really Nothing Funny About The Phrase \"Wand Lube\"",
+    "desc": "Master the Wand Lore Skill Tree.",
+    "icon": "theres_really_nothing_funny",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SMITHING_MASTERY",
+    "name": "Sallah, I Said No Camels",
+    "desc": "Master the Archaeology Skill Tree.",
+    "icon": "sallah_i_said_no_camels",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_TINKERING_MASTERY",
+    "name": "Mister Smith",
+    "desc": "Master the Smithing Skill Tree.",
+    "icon": "mister_smith",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_DOOR",
+    "name": "Perilous Podiatry",
+    "desc": "Die by kicking a door down.",
+    "icon": "perilous_podiatry",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_ENRAGED_DIGGLE",
+    "name": "I Smoulder With Generic Rage",
+    "desc": "Get killed at the hands of an Enraged Diggle.",
+    "icon": "i_smolder_with_generic_rage",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_REALLY_TINKERING_MASTERY",
+    "name": "I Tink, Therefore I Am",
+    "desc": "Master the Tinkering Skill Tree.",
+    "icon": "i_tink_therefore_i_am",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_HIGH_CHOLESTEROL",
+    "name": "High Cholesterol",
+    "desc": "Eat One Hundred Diggle Eggs.",
+    "icon": "high_cholesterol",
+    "category": "STAT_DIGGLE_EGGS_EATEN"
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_BRAX",
+    "name": "Crime Doesn't Pay",
+    "desc": "Get killed by Brax.",
+    "icon": "crime_doesnt_pay",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ACCIDENTS_HAPPEN",
+    "name": "Accidents Happen",
+    "desc": "Enrage the Shopkeeper.",
+    "icon": "accidents_happen",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_DREAD_COLLECTOR",
+    "name": "Respect Mah Authoritah",
+    "desc": "Get killed by a Dread Collector.",
+    "icon": "respect_mah_authoritah",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_FRUIT",
+    "name": "Fruit",
+    "desc": "Create some Fruit.",
+    "icon": "fruit",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_LUTEFISK",
+    "name": "The Lake Wobegon Achievement",
+    "desc": "Eat some Lutefisk.",
+    "icon": "the_lake_wobegon_achievement",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PORK_SWORD",
+    "name": "Everybody Loves a Pork Sword",
+    "desc": "Craft the Omnipotent Pork Sword.",
+    "icon": "everybody_loves_a_pork_sword",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_CANADIAN_PRIDE",
+    "name": "Canadian Pride",
+    "desc": "Equip the Maple Shield AND the Toque of Kanada.",
+    "icon": "canadian_pride",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DUBIOUS_ID",
+    "name": "Realms of the Id",
+    "desc": "Equip the Rusty Helm AND the Green Armour.",
+    "icon": "realms_of_id",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KRONG_HATES_YOU",
+    "name": "Krong is a Fickle God",
+    "desc": "Get cursed by Krong 100 times.",
+    "icon": "krong_is_a_fickle_god",
+    "category": "STAT_BAD_KRONGINGS"
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_THAUMITES",
+    "name": "Not the Bees!",
+    "desc": "Die at the hands of Thaumites.",
+    "icon": "not_the_bees",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SURVIVE_THAUMITES",
+    "name": "Honey Badger Don't Care",
+    "desc": "Survive an accidental, or deliberate, Thaumiting.",
+    "icon": "honey_badger_dont_care",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_ROOT_OF_TCHAR",
+    "name": "This Root Shall Suffer",
+    "desc": "Imbibe the Root of T'Char.",
+    "icon": "this_root_shall_suffer",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_KLEPTOMANIA",
+    "name": "Kleptomania",
+    "desc": "Lose a stack of 100 or more items to a Kleptoblobby, or other Thieving monster.",
+    "icon": "kleptomania",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DONT_DRINK_THE_WATER",
+    "name": "Boil Water Advisory",
+    "desc": "Die by drinking acid from a fountain.",
+    "icon": "boil_water_advisory",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_TASTE_THE_RAINBOW",
+    "name": "Taste the Rainbow",
+    "desc": "Damage an enemy with seven (or more) damage types simultaneously.",
+    "icon": "taste_the_rainbow",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DOUBLE_RAINBOW",
+    "name": "Double Rainbow",
+    "desc": "Damage an enemy with a base damage type and every special damage type simultaneously.",
+    "icon": "double_rainbow",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WEAK_KUNG_FU",
+    "name": "Your Kung Fu is Weak",
+    "desc": "Die to an enemy counter-attack.",
+    "icon": "your_kung_fu_is_weak",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_NORMANDY",
+    "name": "Normandy",
+    "desc": "Die on Floor 1; play a new character with the same skills... and die on Floor 1.",
+    "icon": "normandy",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SIR_MIXALOT",
+    "name": "Sir Mix-A-Lot",
+    "desc": "Make 1000 potions.",
+    "icon": "sir_mixalot",
+    "category": "STAT_POTIONS_MIXED"
+  },
+  {
+    "key": "ACHIEVEMENT_TWO_KRONGS_DONT_MAKE_A_RIGHT",
+    "name": "Two Krongs Don't Make A Right",
+    "desc": "Have Krong curse your equipment twice, consecutively.",
+    "icon": "two_krongs_dont_make_a_right",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MONSTERS_WITH_OMELETTES",
+    "name": "Monsters With Omelettes",
+    "desc": "Eat 100 Deep Omelettes.",
+    "icon": "monsters_with_omelettes",
+    "category": "STAT_DEEP_OMELETTES_EATEN"
+  },
+  {
+    "key": "ACHIEVEMENT_NOTHING_TO_SEE_HERE",
+    "name": "Nothing to See Here, Move Along",
+    "desc": "Stay invisible for 50 turns.",
+    "icon": "nothing_to_see_here",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_THE_CRITIC",
+    "name": "The Critic",
+    "desc": "Perform 500 acts of Heroic Vandalism.",
+    "icon": "the_critic",
+    "category": "STAT_HEROIC_VANDALISMS"
+  },
+  {
+    "key": "ACHIEVEMENT_RANDOM_SKILLS_BUILD",
+    "name": "I Can't Believe That Worked",
+    "desc": "Defeat Lord Dredmor with a Random Skills build.",
+    "icon": "i_cant_believe_that_worked",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_HEROIC_FAILURE",
+    "name": "Heroic Failure",
+    "desc": "Die during the tutorial.",
+    "icon": "heroic_failure",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_GASLAMP_GAMES",
+    "name": "Sewer Brew",
+    "desc": "Meet somebody from Gaslamp Games and consume Alcholic Beverages in their presence.",
+    "icon": "sewer_brew",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_CLOCKWORK_MAN",
+    "name": "I Didn't Ask For This",
+    "desc": "Equip two Clockwork Power Limbs, Two Clockwork Chain Axes, and a Clockwork Bolt Thrower.",
+    "icon": "i_didnt_ask_for_this",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DROWNING",
+    "name": "The Sea is a Cruel Mistress",
+    "desc": "Drown.",
+    "icon": "the_sea_is_a_cruel_mistress",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WEREDIGGLE_MASTERY",
+    "name": "Team... Jacob?",
+    "desc": "Master the Werediggle Skill tree.",
+    "icon": "team_jacob",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_EMOMANCY_MASTERY",
+    "name": "You're Totally Emo",
+    "desc": "Master the Emomancy Skill tree.",
+    "icon": "youre_totally_emo",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_VEGAN_MASTERY",
+    "name": "Soylent Green Is... Soy, Actually",
+    "desc": "Master the Vegan Skill tree.",
+    "icon": "soylent_green_is_soy",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BIG_GAME_HUNTER_MASTERY",
+    "name": "Dr. Livingstone, I Presume",
+    "desc": "Master the Big Game Hunter Skill tree.",
+    "icon": "dr_livingstone_i_presume",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEMONOLOGY_MASTERY",
+    "name": "The Devil's Achievement",
+    "desc": "Master the Demonology Skill tree.",
+    "icon": "the_devils_achievement",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PIRACY_MASTERY",
+    "name": "Dead Man's Chest",
+    "desc": "Master the Piracy Skill Tree.",
+    "icon": "dead_mans_chest",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_EGGNOG",
+    "name": "Diggle Nog!",
+    "desc": "Make some Diggle Nog. Who doesn't love a nice cold glass of Diggle Nog?",
+    "icon": "digglenog",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WAND_REPAIR",
+    "name": "You Used All The Glue on Purpose",
+    "desc": "Repair 500 wands with the n-Dimensional Lathe.",
+    "icon": "you_used_all_the_glue_on_purpose",
+    "category": "STAT_WANDS_REPAIRED"
+  },
+  {
+    "key": "ACHIEVEMENT_IMPERIAL_BOILERPLATE",
+    "name": "Loyal Soldier of the Empire",
+    "desc": "Equip the Imperial Boilerplate Armour and the Imperial Boilerplate Helmet.",
+    "icon": "loyal_soldier_of_the_empire",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_HAMMER_TIME",
+    "name": "You Know What Time It Is",
+    "desc": "Equip the Parachute Pants and the Warhammer.",
+    "icon": "you_know_what_time_it_is",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MUSCLE_DIGGLE",
+    "name": "98 Pound Weakling",
+    "desc": "Die at the hands of a Muscle Diggle.",
+    "icon": "98_pound_weakling",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BOTH_GENDERS",
+    "name": "Playing For Both Teams",
+    "desc": "Play both the male and the female hero.",
+    "icon": "playing_for_both_teams",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_NAME_THE_EXPANSION_PACK",
+    "name": "Look, I'm A Game Developer!",
+    "desc": "Name the expansion pack.",
+    "icon": "named_the_expansion",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WARLOCK_MASTERY",
+    "name": "An Empowering Lemon Bundt",
+    "desc": "Master the Warlock Skill Tree.",
+    "icon": "warlockery",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_GEOLOGY_MASTERY",
+    "name": "You Have To Bang The Rocks Together, Guys",
+    "desc": "Master the Battle Geology Skill Tree.",
+    "icon": "geology",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_CLOCKWORK_KNIGHT_MASTERY",
+    "name": "On Her Majesty's Steampunk Service",
+    "desc": "Master the Clockwork Knight Skill Tree.",
+    "icon": "clockwork_knight",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_SCIENCE_ROGUE_MASTERY",
+    "name": "Blinded With Science",
+    "desc": "Master the Rogue Scientist Skill Tree.",
+    "icon": "rogue_scientist",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_HUNGRY_DIGGLE",
+    "name": "I Don't Remember Their Names, But They're Hungry",
+    "desc": "Get killed by a Hungry Diggle. We'll let you speculate about what happens next.",
+    "icon": "hungry_diggle",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_THIRSTY_DIGGLE",
+    "name": "Some Of Them Are Thirsty",
+    "desc": "Get killed by a Thirsty Diggle.",
+    "icon": "thirsty_diggle",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DAGGER_MASTERY",
+    "name": "Stabbity Stabbity Stabbity",
+    "desc": "Master the Daggers Skill Tree.",
+    "icon": "stabbity",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_POLEARMS_MASTERY",
+    "name": "Golbez Is My New Master Now",
+    "desc": "Master the Polearms Skill Tree.",
+    "icon": "polearms_mastery",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BANKSTER_MASTERY",
+    "name": "It's Good to Be a Bankster",
+    "desc": "Master the Bankster Skill Tree.",
+    "icon": "its_good_to_be_a_bankster",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_COMMUNISM_MASTERY",
+    "name": "Order of Lenin",
+    "desc": "Master the Communism Skill Tree.",
+    "icon": "order_of_lenin",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_MAGICAL_LAW_MASTERY",
+    "name": "And Therefore, a Witch!",
+    "desc": "Master the Magical Law Skill Tree.",
+    "icon": "and_therefore_a_witch",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_EGYPT_MAGIC_MASTERY",
+    "name": "The Achievement of the Sphinx",
+    "desc": "Master the Egyptian Magic Skill Tree.",
+    "icon": "achievement_of_the_sphinx",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_PARANORMAL_INVESTIGATOR_MASTERY",
+    "name": "The Truth Is Way Out There",
+    "desc": "Master the Paranormal Investigator Skill Tree.",
+    "icon": "the_truth_is_way_out_there",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_TOURISM_MASTERY",
+    "name": "Three Men in a Boat",
+    "desc": "Master the Tourism Skill Tree.",
+    "icon": "three_men_in_a_boat",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WIZARD_KEYS",
+    "name": "If Lost, Please Return to Wonkdonkler",
+    "desc": "Find a Set of Wizard Keys.",
+    "icon": "wizard_key",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_WIZARD_PORTAL",
+    "name": "The Magic of the Wizard's Hangover",
+    "desc": "Complete a Wizardland.",
+    "icon": "the_wizardlands",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DIGGLE_HELL",
+    "name": "Hell Is Other Diggles",
+    "desc": "Enter Diggle Hell.",
+    "icon": "diggle_hell",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DIGGLE_HELL_GOD",
+    "name": "Faust",
+    "desc": "Make a deal with the Diggle God of Hell.",
+    "icon": "diggle_devil",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_BALLMER_CURVE",
+    "name": "Developers! Developers! Developers!",
+    "desc": "Hit the Ballmer Peak.",
+    "icon": "ballmer_curve",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DEATH_BY_HELL_DIGGLE",
+    "name": "Paved with Good Intentions",
+    "desc": "Get killed by a Demon Diggle",
+    "icon": "death_by_hell_diggle",
+    "category": ""
+  },
+  {
+    "key": "ACHIEVEMENT_DOCTOR_STRANGELOVE",
+    "name": "Doctor Strangelove",
+    "desc": "Drop the bomb.",
+    "icon": "doctor_strangelove",
+    "category": ""
+  }
+]

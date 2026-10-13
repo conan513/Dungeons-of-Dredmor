@@ -1,9 +1,21 @@
 import './style.css';
 import { GameEngine } from './core/GameEngine';
 import { CanvasRenderer } from './renderer/CanvasRenderer';
+import { UIRenderer } from './renderer/UIRenderer';
 import { CharacterCreation } from './menu/CharacterCreation';
-import type { SkillData } from './menu/CharacterCreation';
 import { SaveSystem } from './core/SaveSystem';
+import { ItemSystem } from './core/ItemSystem';
+import { MainMenuScene } from './menu/MainMenuScene';
+import { NameMenuScene } from './menu/NameMenuScene';
+import { DiffMenuScene } from './menu/DiffMenuScene';
+import { SkillsMenuScene } from './menu/SkillsMenuScene';
+import { CreditsScene } from './menu/CreditsScene';
+import { TutorialScene } from './menu/TutorialScene';
+import { ScoresScene } from './menu/ScoresScene';
+import { LoadMenuScene } from './menu/LoadMenuScene';
+import { QuitModalScene } from './menu/QuitModalScene';
+import { AchievementsScene } from './menu/AchievementsScene';
+import { GameDB } from './engine/GameDB';
 
 type ScreenName =
   | 'main-menu'
@@ -20,512 +32,265 @@ type ScreenName =
 class DredmorApp {
   private engine!: GameEngine;
   private renderer!: CanvasRenderer;
+  private uiRenderer!: UIRenderer;
   private creation: CharacterCreation;
   private lastTime = 0;
-  private isPaused = false;
   private currentScreen: ScreenName = 'main-menu';
-  private activeTab: 'all' | 'warrior' | 'rogue' | 'wizard' = 'all';
 
-  // Screen Elements
-  private screens: { [key in ScreenName]?: HTMLElement } = {};
-  private modalPause!: HTMLElement;
-  private modalQuit!: HTMLElement;
+  // Authentic Canvas Scenes
+  private mainMenuScene: MainMenuScene;
+  private nameMenuScene: NameMenuScene;
+  private diffMenuScene: DiffMenuScene;
+  private skillsMenuScene: SkillsMenuScene;
+  private creditsScene: CreditsScene;
+  private tutorialScene: TutorialScene;
+  private scoresScene: ScoresScene;
+  private loadMenuScene: LoadMenuScene;
+  private quitModalScene: QuitModalScene;
+  private achievementsScene: AchievementsScene;
+  private showQuitModal = false;
 
-  // Character Creation DOM Elements
-  private charNameInput!: HTMLInputElement;
-  private selectedSkillsSlotsEl!: HTMLElement;
-  private selectedSkillsCountEl!: HTMLElement;
-  private skillGridEl!: HTMLElement;
-  private btnEmbark!: HTMLButtonElement;
-  private infoSkillIcon!: HTMLImageElement;
-  private infoSkillName!: HTMLElement;
-  private infoSkillType!: HTMLElement;
-  private infoSkillDesc!: HTMLElement;
-
-  // HUD Elements
-  private statFloorEl!: HTMLElement;
-  private statTurnEl!: HTMLElement;
-  private statGoldEl!: HTMLElement;
-  private hpValEl!: HTMLElement;
-  private hpFillEl!: HTMLElement;
-  private manaValEl!: HTMLElement;
-  private manaFillEl!: HTMLElement;
-  private xpValEl!: HTMLElement;
-  private xpFillEl!: HTMLElement;
-  private playerNameEl!: HTMLElement;
-  private playerLevelEl!: HTMLElement;
-  private statBurlinessEl!: HTMLElement;
-  private statSagacityEl!: HTMLElement;
-  private statNimblenessEl!: HTMLElement;
-  private statCaddishnessEl!: HTMLElement;
-  private statArmorEl!: HTMLElement;
-  private statSavvyEl!: HTMLElement;
-  private tickerFeedEl!: HTMLElement;
-  private hudSkillsListEl!: HTMLElement;
-  private gameHeroPortraitEl!: HTMLImageElement;
-  private gameCharSummaryEl!: HTMLElement;
+  private gameCanvas!: HTMLCanvasElement;
+  private gameCanvasCtx!: CanvasRenderingContext2D;
 
   constructor() {
+    ItemSystem.init();
+
+    // Kickoff GameDB loading immediately (async, all XML DBs + expansions)
+    GameDB.getInstance().initialize().catch((e) =>
+      console.warn('[main] GameDB init warning:', e)
+    );
+
     this.creation = new CharacterCreation();
 
-    this.bindScreens();
-    this.bindHUDElements();
-    this.setupAudioAndHovers();
-    this.setupNavigation();
-    this.setupCharacterCreationWizard();
-    this.setupInGameControls();
+    this.gameCanvas = document.getElementById('game-canvas') as HTMLCanvasElement;
+    this.gameCanvasCtx = this.gameCanvas.getContext('2d')!;
 
-    // Check saved state
-    this.refreshSaveSummary();
+    const resizeCanvases = () => {
+      this.gameCanvas.width = window.innerWidth;
+      this.gameCanvas.height = window.innerHeight;
+      if (this.renderer) this.renderer.resizeCanvas();
+      if (this.uiRenderer) this.uiRenderer.resize(window.innerWidth, window.innerHeight);
+    };
+    window.addEventListener('resize', resizeCanvases);
+    resizeCanvases();
+
+    // ── Scenes Initialization ───────────────────────────────────────────────
+    this.mainMenuScene = new MainMenuScene();
+    this.mainMenuScene.preload();
+    this.mainMenuScene.onAction = (action) => {
+      switch (action) {
+        case 'new_game':
+          // PlayerFromMenus state machine: state 1 = ChooseDifficultyMenu
+          this.switchScreen('diff-menu');
+          break;
+        case 'load_game':
+          this.switchScreen('load-menu');
+          break;
+        case 'high_scores':
+          this.switchScreen('scores-menu');
+          break;
+        case 'collections':
+          this.switchScreen('achievements-menu');
+          break;
+        case 'credits':
+          this.switchScreen('credits-menu');
+          break;
+        case 'tutorial':
+          this.switchScreen('tutorial-menu');
+          break;
+        case 'quit':
+          this.showQuitModal = true;
+          break;
+      }
+    };
+
+    // PlayerFromMenus @ 0x4dc9b0: state 1 → ChooseDifficultyMenu, 2 → CharAttribMenu, 3 → EnterNameMenu
+    // Flow: MainMenu → [diff-menu] → [skills-menu] → [name-menu] → Embark
+    this.diffMenuScene = new DiffMenuScene();
+    this.diffMenuScene.onBack = () => this.switchScreen('main-menu');   // Back from Diff = back to main
+    this.diffMenuScene.onNext = () => this.switchScreen('skills-menu'); // Next = CharAttribMenu
+
+    this.skillsMenuScene = new SkillsMenuScene();
+    this.skillsMenuScene.onBack = () => this.switchScreen('diff-menu'); // Back from Skills = back to Diff
+    this.skillsMenuScene.onEmbark = () => this.switchScreen('name-menu'); // Next = EnterNameMenu
+
+    this.nameMenuScene = new NameMenuScene();
+    this.nameMenuScene.onBack = () => this.switchScreen('skills-menu'); // Back from Name = back to Skills
+    this.nameMenuScene.onNext = () => this.embarkFromCanvasScenes();    // Done = Embark!
+
+    this.creditsScene = new CreditsScene();
+    this.creditsScene.onBack = () => this.switchScreen('main-menu');
+
+    this.tutorialScene = new TutorialScene();
+    this.tutorialScene.onBack = () => this.switchScreen('main-menu');
+
+    this.scoresScene = new ScoresScene();
+    this.scoresScene.onBack = () => this.switchScreen('main-menu');
+
+    this.loadMenuScene = new LoadMenuScene();
+    this.loadMenuScene.onBack = () => this.switchScreen('main-menu');
+    this.loadMenuScene.onLoadGame = () => this.continueGame();
+
+    this.quitModalScene = new QuitModalScene();
+    this.quitModalScene.onConfirmQuit = () => {
+      window.location.reload();
+    };
+    this.quitModalScene.onCancelQuit = () => {
+      this.showQuitModal = false;
+    };
+
+    this.achievementsScene = new AchievementsScene();
+    this.achievementsScene.onBack = () => this.switchScreen('main-menu');
+
+    // ── Mouse & Touch Event Dispatcher ───────────────────────────────────────
+    this.gameCanvas.addEventListener('mousemove', (e) => {
+      const rect = this.gameCanvas.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const W = this.gameCanvas.width;
+      const H = this.gameCanvas.height;
+
+      if (this.showQuitModal) {
+        this.quitModalScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'main-menu') {
+        this.mainMenuScene.handleMouseMove(x, y, W, H);
+      } else if (this.currentScreen === 'name-menu') {
+        this.nameMenuScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'diff-menu') {
+        this.diffMenuScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'skills-menu') {
+        this.skillsMenuScene.handleMouseMove(x, y, W, H);
+      } else if (this.currentScreen === 'credits-menu') {
+        this.creditsScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'tutorial-menu') {
+        this.tutorialScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'scores-menu') {
+        this.scoresScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'load-menu') {
+        this.loadMenuScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'achievements-menu') {
+        this.achievementsScene.handleMouseMove(x, y);
+      } else if (this.currentScreen === 'game' && this.uiRenderer) {
+        this.uiRenderer.handleMouseMove(x, y);
+      }
+    });
+
+    this.gameCanvas.addEventListener('mousedown', (e) => {
+      const rect = this.gameCanvas.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const isRightClick = e.button === 2;
+
+      if (this.currentScreen === 'game' && this.uiRenderer) {
+        const handledByUI = this.uiRenderer.handleMouseDown(x, y, isRightClick);
+        if (!handledByUI && !isRightClick && !this.uiRenderer.isPauseOpen) {
+          // Dungeon world click
+          const { x: targetX, y: targetY } = this.renderer.screenToWorld(x, y);
+          const p = this.engine.player;
+          const dx = Math.sign(targetX - p.x);
+          const dy = Math.sign(targetY - p.y);
+          if (dx !== 0 || dy !== 0) {
+            this.engine.handlePlayerAction(dx, dy);
+          }
+        }
+      }
+    });
+
+    this.gameCanvas.addEventListener('mouseup', () => {
+      if (this.currentScreen === 'game' && this.uiRenderer) {
+        this.uiRenderer.handleMouseUp();
+      }
+    });
+
+    this.gameCanvas.addEventListener('contextmenu', (e) => {
+      e.preventDefault();
+      // Mouse down already handles right-click logic
+    });
+
+    this.gameCanvas.addEventListener('click', (e) => {
+      const rect = this.gameCanvas.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const W = this.gameCanvas.width;
+      const H = this.gameCanvas.height;
+
+      if (this.showQuitModal) {
+        this.quitModalScene.handleMouseDown(x, y, W, H);
+      } else if (this.currentScreen === 'main-menu') {
+        this.mainMenuScene.handleClick(x, y, W, H);
+      } else if (this.currentScreen === 'name-menu') {
+        this.nameMenuScene.handleClick(x, y, W, H);
+      } else if (this.currentScreen === 'diff-menu') {
+        this.diffMenuScene.handleClick(x, y, W, H);
+      } else if (this.currentScreen === 'skills-menu') {
+        this.skillsMenuScene.handleClick(x, y, W, H);
+      } else if (this.currentScreen === 'credits-menu') {
+        this.creditsScene.handleMouseDown(x, y);
+      } else if (this.currentScreen === 'tutorial-menu') {
+        this.tutorialScene.handleMouseDown(x, y);
+      } else if (this.currentScreen === 'scores-menu') {
+        this.scoresScene.handleMouseDown(x, y);
+      } else if (this.currentScreen === 'load-menu') {
+        this.loadMenuScene.handleMouseDown(x, y, W);
+      } else if (this.currentScreen === 'achievements-menu') {
+        this.achievementsScene.handleMouseDown(x, y);
+      }
+    });
+
+    this.gameCanvas.addEventListener('wheel', (e) => {
+      if (this.currentScreen === 'achievements-menu') {
+        this.achievementsScene.handleWheel(e.deltaY);
+      } else if (this.currentScreen === 'skills-menu') {
+        this.skillsMenuScene.handleWheel(e.deltaY);
+      }
+    });
+
+    // ── Global Keyboard Input Dispatcher ─────────────────────────────────────
+    window.addEventListener('keydown', (e) => {
+      if (this.currentScreen === 'main-menu') {
+        this.mainMenuScene.handleKeyDown(e);
+        return;
+      }
+      if (this.currentScreen === 'name-menu') {
+        this.nameMenuScene.handleKeyDown(e);
+        return;
+      }
+
+      if (this.currentScreen === 'game') {
+        this.handleInGameKeyDown(e);
+      }
+    });
 
     // Start on Main Menu
     this.switchScreen('main-menu');
-  }
 
-  private bindScreens(): void {
-    this.screens['main-menu'] = document.getElementById('screen-main-menu')!;
-    this.screens['name-menu'] = document.getElementById('screen-name-menu')!;
-    this.screens['diff-menu'] = document.getElementById('screen-diff-menu')!;
-    this.screens['skills-menu'] = document.getElementById('screen-skills-menu')!;
-    this.screens['load-menu'] = document.getElementById('screen-load-menu')!;
-    this.screens['tutorial-menu'] = document.getElementById('screen-tutorial-menu')!;
-    this.screens['scores-menu'] = document.getElementById('screen-scores-menu')!;
-    this.screens['achievements-menu'] = document.getElementById('screen-achievements-menu')!;
-    this.screens['credits-menu'] = document.getElementById('screen-credits-menu')!;
-    this.screens['game'] = document.getElementById('screen-game')!;
-
-    this.modalPause = document.getElementById('modal-pause')!;
-    this.modalQuit = document.getElementById('modal-quit')!;
-  }
-
-  private bindHUDElements(): void {
-    this.statFloorEl = document.getElementById('stat-floor')!;
-    this.statTurnEl = document.getElementById('stat-turn')!;
-    this.statGoldEl = document.getElementById('stat-gold')!;
-    this.hpValEl = document.getElementById('hp-val')!;
-    this.hpFillEl = document.getElementById('hp-fill')!;
-    this.manaValEl = document.getElementById('mana-val')!;
-    this.manaFillEl = document.getElementById('mana-fill')!;
-    this.xpValEl = document.getElementById('xp-val')!;
-    this.xpFillEl = document.getElementById('xp-fill')!;
-    this.playerNameEl = document.getElementById('player-name')!;
-    this.playerLevelEl = document.getElementById('player-level')!;
-    this.statBurlinessEl = document.getElementById('stat-burliness')!;
-    this.statSagacityEl = document.getElementById('stat-sagacity')!;
-    this.statNimblenessEl = document.getElementById('stat-nimbleness')!;
-    this.statCaddishnessEl = document.getElementById('stat-caddishness')!;
-    this.statArmorEl = document.getElementById('stat-armor')!;
-    this.statSavvyEl = document.getElementById('stat-savvy')!;
-    this.tickerFeedEl = document.getElementById('ticker-feed')!;
-    this.hudSkillsListEl = document.getElementById('hud-skills-list')!;
-    this.gameHeroPortraitEl = document.getElementById('game-hero-portrait') as HTMLImageElement;
-    this.gameCharSummaryEl = document.getElementById('game-char-summary')!;
+    // Run permanent engine game loop
+    requestAnimationFrame((t) => this.gameLoop(t));
   }
 
   public switchScreen(screen: ScreenName): void {
     this.currentScreen = screen;
-    Object.keys(this.screens).forEach((key) => {
-      const el = this.screens[key as ScreenName];
-      if (el) {
-        el.classList.toggle('hidden', key !== screen);
-      }
-    });
 
     if (screen === 'main-menu') {
-      this.refreshSaveSummary();
+      this.mainMenuScene.preload();
+    } else if (screen === 'name-menu') {
+      this.nameMenuScene.preload();
+    } else if (screen === 'diff-menu') {
+      this.diffMenuScene.preload();
+    } else if (screen === 'skills-menu') {
+      this.skillsMenuScene.preload();
     } else if (screen === 'load-menu') {
-      this.populateLoadGameScreen();
+      this.loadMenuScene.preload();
     } else if (screen === 'scores-menu') {
-      this.populateHighScoresScreen();
+      this.scoresScene.preload();
+    } else if (screen === 'credits-menu') {
+      this.creditsScene.preload();
+    } else if (screen === 'tutorial-menu') {
+      this.tutorialScene.preload();
     } else if (screen === 'achievements-menu') {
-      this.populateAchievementsScreen();
+      this.achievementsScene.preload();
     }
-  }
-
-  private refreshSaveSummary(): void {
-    const summary = SaveSystem.getSaveSummary();
-    const saveTxt = document.getElementById('save-summary-text')!;
-    const continueBtn = document.getElementById('btn-menu-loadgame') as HTMLButtonElement;
-
-    if (summary) {
-      saveTxt.textContent = `${summary.name} • Lvl ${summary.level} • Floor ${summary.depth}`;
-      continueBtn.disabled = false;
-    } else {
-      saveTxt.textContent = 'No save file';
-      continueBtn.disabled = true;
-    }
-  }
-
-  private setupAudioAndHovers(): void {
-    // 1. Music Toggle
-    const musicBtn = document.getElementById('btn-toggle-music');
-    const audio = document.getElementById('audio-title-theme') as HTMLAudioElement;
-    const statusText = document.getElementById('music-status');
-    const icon = document.getElementById('music-icon');
-
-    if (musicBtn && audio && statusText && icon) {
-      audio.volume = 0.45;
-      musicBtn.addEventListener('click', () => {
-        if (audio.paused) {
-          audio.play().then(() => {
-            statusText.textContent = 'Playing';
-            icon.textContent = '🔊';
-          }).catch(() => {});
-        } else {
-          audio.pause();
-          statusText.textContent = 'Off';
-          icon.textContent = '🎵';
-        }
-      });
-    }
-
-    // 2. Button Image Hovers & Click Sound
-    const imgBtns = document.querySelectorAll('button img[data-hover]');
-    imgBtns.forEach((imgEl) => {
-      const img = imgEl as HTMLImageElement;
-      const originalSrc = img.src;
-      const hoverSrc = img.dataset.hover;
-
-      if (!hoverSrc) return;
-
-      const parentBtn = img.closest('button');
-      if (!parentBtn) return;
-
-      parentBtn.addEventListener('mouseenter', () => {
-        if (!parentBtn.disabled) {
-          img.src = hoverSrc;
-        }
-      });
-
-      parentBtn.addEventListener('mouseleave', () => {
-        img.src = originalSrc;
-      });
-
-      parentBtn.addEventListener('click', () => {
-        this.playClickSound();
-      });
-    });
-  }
-
-  private playClickSound(): void {
-    const clickAudio = document.getElementById('audio-click') as HTMLAudioElement;
-    if (clickAudio) {
-      clickAudio.currentTime = 0;
-      clickAudio.volume = 0.5;
-      clickAudio.play().catch(() => {});
-    }
-  }
-
-  private setupNavigation(): void {
-    // Main Menu Buttons
-    document.getElementById('btn-menu-newgame')?.addEventListener('click', () => {
-      this.switchScreen('name-menu');
-    });
-
-    document.getElementById('btn-menu-loadgame')?.addEventListener('click', () => {
-      this.switchScreen('load-menu');
-    });
-
-    document.getElementById('btn-menu-tutorial')?.addEventListener('click', () => {
-      this.switchScreen('tutorial-menu');
-    });
-
-    document.getElementById('btn-menu-highscores')?.addEventListener('click', () => {
-      this.switchScreen('scores-menu');
-    });
-
-    document.getElementById('btn-menu-achievements')?.addEventListener('click', () => {
-      this.switchScreen('achievements-menu');
-    });
-
-    document.getElementById('btn-menu-credits')?.addEventListener('click', () => {
-      this.switchScreen('credits-menu');
-    });
-
-    document.getElementById('btn-menu-quit')?.addEventListener('click', () => {
-      this.modalQuit.classList.remove('hidden');
-    });
-
-    // Quit Dialog
-    document.getElementById('btn-quit-cancel')?.addEventListener('click', () => {
-      this.modalQuit.classList.add('hidden');
-    });
-
-    document.getElementById('btn-quit-confirm')?.addEventListener('click', () => {
-      this.modalQuit.classList.add('hidden');
-      alert('You can never truly leave Lord Dredmor... Close this browser tab to escape!');
-    });
-
-    // Sub-menu Back Buttons
-    document.getElementById('btn-name-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-    document.getElementById('btn-diff-back')?.addEventListener('click', () => this.switchScreen('name-menu'));
-    document.getElementById('btn-skills-back')?.addEventListener('click', () => this.switchScreen('diff-menu'));
-    document.getElementById('btn-load-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-    document.getElementById('btn-tutorial-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-    document.getElementById('btn-scores-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-    document.getElementById('btn-achievements-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-    document.getElementById('btn-credits-back')?.addEventListener('click', () => this.switchScreen('main-menu'));
-
-    // Step Forward Navigation
-    document.getElementById('btn-name-next')?.addEventListener('click', () => this.switchScreen('diff-menu'));
-    document.getElementById('btn-diff-next')?.addEventListener('click', () => this.switchScreen('skills-menu'));
-  }
-
-  private async setupCharacterCreationWizard(): Promise<void> {
-    // Elements
-    this.charNameInput = document.getElementById('char-name-input') as HTMLInputElement;
-    this.selectedSkillsSlotsEl = document.getElementById('selected-skills-slots')!;
-    this.selectedSkillsCountEl = document.getElementById('selected-skills-count')!;
-    this.skillGridEl = document.getElementById('skill-grid')!;
-    this.btnEmbark = document.getElementById('btn-embark') as HTMLButtonElement;
-
-    this.infoSkillIcon = document.getElementById('info-skill-icon') as HTMLImageElement;
-    this.infoSkillName = document.getElementById('info-skill-name')!;
-    this.infoSkillType = document.getElementById('info-skill-type')!;
-    this.infoSkillDesc = document.getElementById('info-skill-desc')!;
-
-    await this.creation.loadSkills();
-    this.charNameInput.value = this.creation.playerName;
-
-    // Random Name Button
-    document.getElementById('btn-random-name')?.addEventListener('click', () => {
-      this.creation.playerName = this.creation.getRandomName();
-      this.charNameInput.value = this.creation.playerName;
-    });
-
-    this.charNameInput.addEventListener('input', () => {
-      this.creation.playerName = this.charNameInput.value || 'Adventurer';
-    });
-
-    // Hero Gender Radios
-    const maleCard = document.getElementById('card-hero-male')!;
-    const femaleCard = document.getElementById('card-hero-female')!;
-
-    maleCard.addEventListener('click', () => {
-      this.creation.gender = 'hero';
-      maleCard.classList.add('active');
-      femaleCard.classList.remove('active');
-    });
-
-    femaleCard.addEventListener('click', () => {
-      this.creation.gender = 'fhero';
-      femaleCard.classList.add('active');
-      maleCard.classList.remove('active');
-    });
-
-    // Difficulty Radios
-    const diffItems = document.querySelectorAll('.diff-radio-item');
-    diffItems.forEach((item) => {
-      item.addEventListener('click', () => {
-        diffItems.forEach((d) => d.classList.remove('active'));
-        item.classList.add('active');
-        const radio = item.querySelector('input') as HTMLInputElement;
-        if (radio) {
-          radio.checked = true;
-          this.creation.difficulty = radio.value;
-        }
-      });
-    });
-
-    // Permadeath Checkbox
-    const permadeathCheck = document.getElementById('check-permadeath') as HTMLInputElement;
-    permadeathCheck?.addEventListener('change', () => {
-      this.creation.permadeath = permadeathCheck.checked;
-    });
-
-    // Random Skills Button
-    document.getElementById('btn-random-skills')?.addEventListener('click', () => {
-      this.creation.selectRandomSkills();
-      this.renderSelectedSkillSlots();
-      this.renderSkillGrid();
-    });
-
-    // Clear Skills Button
-    document.getElementById('btn-clear-skills')?.addEventListener('click', () => {
-      this.creation.clearSkills();
-      this.renderSelectedSkillSlots();
-      this.renderSkillGrid();
-    });
-
-    // Archetype Filter Tabs
-    document.querySelectorAll('.arch-tab-btn').forEach((tab) => {
-      tab.addEventListener('click', (e) => {
-        document.querySelectorAll('.arch-tab-btn').forEach((t) => t.classList.remove('active'));
-        const target = e.currentTarget as HTMLElement;
-        target.classList.add('active');
-        this.activeTab = (target.dataset.type as any) || 'all';
-        this.renderSkillGrid();
-      });
-    });
-
-    // Embark Button
-    this.btnEmbark.addEventListener('click', () => {
-      if (this.creation.selectedSkills.length === 7) {
-        this.startNewGame();
-      }
-    });
-
-    // Render initial lists
-    this.renderSelectedSkillSlots();
-    this.renderSkillGrid();
-  }
-
-  private renderSelectedSkillSlots(): void {
-    const slots = this.selectedSkillsSlotsEl;
-    slots.innerHTML = '';
-    const selected = this.creation.selectedSkills;
-    this.selectedSkillsCountEl.textContent = `${selected.length}`;
-
-    for (let i = 0; i < 7; i++) {
-      const slotEl = document.createElement('div');
-      slotEl.className = 'skill-slot';
-
-      if (i < selected.length) {
-        const s = selected[i];
-        slotEl.classList.add('filled');
-        const iconPath = s.art?.[0]?.icon ? `/assets/${s.art[0].icon}` : '/assets/skills/skill_sword.png';
-
-        slotEl.innerHTML = `
-          <img src="${iconPath}" alt="${s.name}" class="skill-slot-img" onerror="this.src='/assets/hero.png'" />
-          <span class="skill-slot-name">${s.name}</span>
-          <button class="slot-remove-btn" title="Remove skill">✕</button>
-        `;
-
-        slotEl.addEventListener('mouseenter', () => this.updateSkillInfoCard(s));
-
-        slotEl.querySelector('.slot-remove-btn')?.addEventListener('click', (e) => {
-          e.stopPropagation();
-          this.creation.toggleSkill(s);
-          this.renderSelectedSkillSlots();
-          this.renderSkillGrid();
-        });
-      } else {
-        slotEl.innerHTML = `<span style="font-size: 0.72rem; color: #47506d;">Slot ${i + 1}</span>`;
-      }
-
-      slots.appendChild(slotEl);
-    }
-
-    this.btnEmbark.disabled = selected.length !== 7;
-  }
-
-  private renderSkillGrid(): void {
-    this.skillGridEl.innerHTML = '';
-    const filtered = this.creation.skills.filter((s) => {
-      if (this.activeTab === 'all') return true;
-      return s.type === this.activeTab;
-    });
-
-    filtered.forEach((skill) => {
-      const isSelected = this.creation.isSkillSelected(skill.id);
-      const item = document.createElement('div');
-      item.className = `dredmor-skill-item ${isSelected ? 'selected' : ''}`;
-      const iconPath = skill.art?.[0]?.icon ? `/assets/${skill.art[0].icon}` : '/assets/skills/skill_sword.png';
-
-      item.innerHTML = `
-        <img src="${iconPath}" alt="${skill.name}" class="dredmor-skill-icon" onerror="this.src='/assets/hero.png'" />
-        <span class="dredmor-skill-title">${skill.name}</span>
-      `;
-
-      item.addEventListener('mouseenter', () => this.updateSkillInfoCard(skill));
-
-      item.addEventListener('click', () => {
-        this.creation.toggleSkill(skill);
-        this.renderSelectedSkillSlots();
-        this.renderSkillGrid();
-      });
-
-      this.skillGridEl.appendChild(item);
-    });
-  }
-
-  private updateSkillInfoCard(skill: SkillData): void {
-    this.infoSkillName.textContent = skill.name;
-    this.infoSkillType.textContent = skill.type.toUpperCase();
-    this.infoSkillType.className = `badge-skill-type type-${skill.type}`;
-    this.infoSkillDesc.textContent = skill.description || 'No description available.';
-    const iconPath = skill.art?.[0]?.icon ? `/assets/${skill.art[0].icon}` : '/assets/skills/skill_sword.png';
-    this.infoSkillIcon.src = iconPath;
-  }
-
-  private populateLoadGameScreen(): void {
-    const card = document.getElementById('load-save-slot-card')!;
-    const confirmBtn = document.getElementById('btn-load-confirm') as HTMLButtonElement;
-    const summary = SaveSystem.getSaveSummary();
-
-    if (summary) {
-      card.innerHTML = `
-        <div class="slot-info">
-          <h4>${summary.name}</h4>
-          <p>Level ${summary.level} • Floor ${summary.depth} • Saved: ${summary.date}</p>
-        </div>
-        <button id="btn-delete-save" class="img-nav-btn" style="width: auto;" title="Delete this save">
-          <img src="/assets/ui/menus/loadgame_delete0.png" data-hover="/assets/ui/menus/loadgame_delete1.png" alt="Delete Save" style="width: 110px; height: 32px;" />
-        </button>
-      `;
-
-      confirmBtn.disabled = false;
-      confirmBtn.onclick = () => {
-        this.continueGame();
-      };
-
-      document.getElementById('btn-delete-save')?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (confirm(`Are you sure you want to delete ${summary.name}'s save?`)) {
-          SaveSystem.deleteSave();
-          this.populateLoadGameScreen();
-          this.refreshSaveSummary();
-        }
-      });
-    } else {
-      card.innerHTML = `<p style="color: #636b83; text-align: center; width: 100%;">No saved games found. Start a New Game!</p>`;
-      confirmBtn.disabled = true;
-    }
-  }
-
-  private populateHighScoresScreen(): void {
-    const scores = SaveSystem.getHighScores();
-    const tbody = document.getElementById('scores-table-body')!;
-    tbody.innerHTML = scores
-      .map(
-        (s, idx) => `
-        <tr>
-          <td><strong style="color: #c5a059;">#${idx + 1}</strong></td>
-          <td><strong>${s.name}</strong></td>
-          <td>Lvl ${s.level}</td>
-          <td>Floor ${s.depth}</td>
-          <td>${s.turn}</td>
-          <td><strong style="color: #facc15;">${s.score.toLocaleString()}</strong></td>
-        </tr>
-      `
-      )
-      .join('');
-  }
-
-  private populateAchievementsScreen(): void {
-    const list = document.getElementById('achievements-list')!;
-    const dredmorAchievements = [
-      { name: 'Taste of Adventure', desc: 'Step into the first floor of the dungeons.' },
-      { name: 'Mushroom Connoisseur', desc: 'Sample the bizarre local flora.' },
-      { name: 'Diggle Smasher', desc: 'Defeat your first Diggle in melee combat.' },
-      { name: 'Lord of Meat', desc: 'Craft your first barbecue or meat recipe.' },
-      { name: 'Going Rogue Hero', desc: 'Survive on Going Rogue difficulty.' },
-      { name: 'Kill Lord Dredmor', desc: 'Defeat the terrifying Lord Dredmor once and for all!' },
-    ];
-
-    list.innerHTML = dredmorAchievements
-      .map(
-        (a) => `
-        <div style="display: flex; gap: 12px; padding: 10px; border-bottom: 1px solid #2e3448; align-items: center;">
-          <img src="/assets/ui/menus/achievement_widget.png" alt="Achievement" style="width: 38px; height: 38px;" />
-          <div>
-            <strong style="color: #e5c378; font-size: 0.95rem;">${a.name}</strong>
-            <p style="color: #9aa2ba; font-size: 0.78rem; margin-top: 2px;">${a.desc}</p>
-          </div>
-        </div>
-      `
-      )
-      .join('');
   }
 
   private startNewGame(): void {
@@ -544,13 +309,22 @@ class DredmorApp {
       if (s.type === 'wizard') wizardCount++;
     });
 
-    this.engine.player.stats.burliness += warriorCount;
-    this.engine.player.stats.nimbleness += rogueCount;
-    this.engine.player.stats.sagacity += wizardCount;
-    this.engine.player.hp += warriorCount * 4;
-    this.engine.player.maxHp = this.engine.player.hp;
-    this.engine.player.mana += wizardCount * 4;
-    this.engine.player.maxMana = this.engine.player.mana;
+    this.engine.player.baseStats.burliness += warriorCount;
+    this.engine.player.baseStats.nimbleness += rogueCount;
+    this.engine.player.baseStats.sagacity += wizardCount;
+    this.engine.player.recalculateStats();
+    this.engine.player.hp = this.engine.player.maxHp;
+    this.engine.player.mana = this.engine.player.maxMana;
+
+    this.engine.player.skills = this.creation.selectedSkills.map((s) => ({
+      id: s.id,
+      name: s.name,
+      type: s.type,
+      level: 1,
+      maxLevel: 5,
+      description: s.description,
+      icon: s.art?.[0]?.icon,
+    }));
 
     this.initGameSession();
   }
@@ -566,177 +340,201 @@ class DredmorApp {
   }
 
   private initGameSession(): void {
-    const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
-    this.renderer = new CanvasRenderer(canvas, this.engine);
-    this.engine.onStateChange = () => this.updateUI();
+    this.renderer = new CanvasRenderer(this.gameCanvas, this.engine);
+    this.uiRenderer = new UIRenderer(this.gameCanvas, this.engine);
 
-    // Update HUD metadata
-    this.playerNameEl.textContent = this.engine.player.name;
-    this.gameCharSummaryEl.textContent = `${this.engine.player.name} • ${this.creation.difficulty}`;
-    this.gameHeroPortraitEl.src = this.engine.player.sprite === 'fhero' ? '/assets/hero.png' : '/assets/hero.png';
-
-    // HUD Skills tags
-    this.hudSkillsListEl.innerHTML = this.creation.selectedSkills
-      .map((s) => `<span class="hud-skill-tag">${s.name}</span>`)
-      .join('');
-
-    this.switchScreen('game');
-    this.updateUI();
-
-    requestAnimationFrame((t) => this.gameLoop(t));
-  }
-
-  private setupInGameControls(): void {
-    window.addEventListener('keydown', (e: KeyboardEvent) => {
-      if (this.currentScreen !== 'game') return;
-
-      if (e.key === 'Escape') {
-        this.togglePause(!this.isPaused);
-        return;
-      }
-
-      if (this.isPaused) return;
-
-      let acted = false;
-
-      switch (e.key) {
-        case 'ArrowUp':
-        case 'w':
-        case 'W':
-        case 'k':
-        case '8':
-          acted = this.engine.handlePlayerAction(0, -1);
-          break;
-        case 'ArrowDown':
-        case 's':
-        case 'S':
-        case 'j':
-        case '2':
-          acted = this.engine.handlePlayerAction(0, 1);
-          break;
-        case 'ArrowLeft':
-        case 'a':
-        case 'A':
-        case 'h':
-        case '4':
-          acted = this.engine.handlePlayerAction(-1, 0);
-          break;
-        case 'ArrowRight':
-        case 'd':
-        case 'D':
-        case 'l':
-        case '6':
-          acted = this.engine.handlePlayerAction(1, 0);
-          break;
-        case '7':
-          acted = this.engine.handlePlayerAction(-1, -1);
-          break;
-        case '9':
-          acted = this.engine.handlePlayerAction(1, -1);
-          break;
-        case '1':
-          acted = this.engine.handlePlayerAction(-1, 1);
-          break;
-        case '3':
-          acted = this.engine.handlePlayerAction(1, 1);
-          break;
-        case ' ':
-        case '5':
-        case '.':
-          this.engine.waitTurn();
-          acted = true;
-          break;
-        case 'Enter':
-          acted = this.engine.descendStairs();
-          break;
-      }
-
-      if (acted) {
-        e.preventDefault();
-        this.updateUI();
-      }
-    });
-
-    document.getElementById('btn-wait')?.addEventListener('click', () => {
-      if (this.currentScreen === 'game' && !this.isPaused) {
-        this.engine.waitTurn();
-        this.updateUI();
-      }
-    });
-
-    document.getElementById('btn-open-pause')?.addEventListener('click', () => {
-      this.togglePause(true);
-    });
-
-    document.getElementById('btn-pause-resume')?.addEventListener('click', () => {
-      this.togglePause(false);
-    });
-
-    document.getElementById('btn-pause-save')?.addEventListener('click', () => {
+    this.uiRenderer.onResumeGame = () => {
+      this.uiRenderer.isPauseOpen = false;
+    };
+    this.uiRenderer.onSaveAndQuit = () => {
       SaveSystem.saveGame(
         this.engine,
         this.creation.selectedSkills.map((s) => s.name),
         this.creation.difficulty,
         this.creation.permadeath
       );
-      this.togglePause(false);
+      this.uiRenderer.isPauseOpen = false;
       this.switchScreen('main-menu');
-    });
-
-    document.getElementById('btn-pause-restart')?.addEventListener('click', () => {
-      this.togglePause(false);
+    };
+    this.uiRenderer.onRestartGame = () => {
+      this.uiRenderer.isPauseOpen = false;
       this.startNewGame();
-    });
+    };
+
+    this.renderer.resizeCanvas();
+    this.uiRenderer.resize(window.innerWidth, window.innerHeight);
+    this.switchScreen('game');
   }
 
-  private togglePause(pause: boolean): void {
-    this.isPaused = pause;
-    this.modalPause.classList.toggle('hidden', !pause);
+  private handleInGameKeyDown(e: KeyboardEvent): void {
+    if (e.key === 'Escape') {
+      if (this.uiRenderer.isInventoryOpen || this.uiRenderer.isCharacterOpen || this.uiRenderer.isSkillsOpen) {
+        this.uiRenderer.closeAllModals();
+        return;
+      }
+      this.uiRenderer.isPauseOpen = !this.uiRenderer.isPauseOpen;
+      return;
+    }
+
+    if (this.uiRenderer.isPauseOpen) return;
+
+    if (e.key === 'i' || e.key === 'I') {
+      this.uiRenderer.toggleWindow('inventory');
+      return;
+    }
+
+    if (e.key === 'c' || e.key === 'C') {
+      this.uiRenderer.toggleWindow('character');
+      return;
+    }
+
+    if (e.key === 'k' || e.key === 'K') {
+      this.uiRenderer.toggleWindow('skills');
+      return;
+    }
+
+    // Modal blockers
+    if (this.uiRenderer.isSkillsOpen) return;
+
+    let acted = false;
+
+    switch (e.key) {
+      case 'ArrowUp':
+      case 'w':
+      case 'W':
+      case '8':
+        acted = this.engine.handlePlayerAction(0, -1);
+        break;
+      case 'ArrowDown':
+      case 's':
+      case 'S':
+      case '2':
+        acted = this.engine.handlePlayerAction(0, 1);
+        break;
+      case 'ArrowLeft':
+      case 'a':
+      case 'A':
+      case '4':
+        acted = this.engine.handlePlayerAction(-1, 0);
+        break;
+      case 'ArrowRight':
+      case 'd':
+      case 'D':
+      case '6':
+        acted = this.engine.handlePlayerAction(1, 0);
+        break;
+      case '7':
+        acted = this.engine.handlePlayerAction(-1, -1);
+        break;
+      case '9':
+        acted = this.engine.handlePlayerAction(1, -1);
+        break;
+      case '1':
+        acted = this.engine.castSpell('spell_pyrokinesis');
+        break;
+      case '2':
+        acted = this.engine.castSpell('spell_knit_tissue');
+        break;
+      case '3':
+        acted = this.engine.castSpell('spell_acid_bolt');
+        break;
+      case '4':
+        acted = this.engine.castSpell('spell_lightning');
+        break;
+      case ' ':
+      case '5':
+      case '.':
+        this.engine.waitTurn();
+        acted = true;
+        break;
+      case 'Enter':
+        acted = this.engine.descendStairs();
+        break;
+    }
+
+    if (acted) {
+      e.preventDefault();
+    }
   }
 
-  private updateUI(): void {
-    const p = this.engine.player;
+  private embarkFromCanvasScenes(): void {
+    const diffNames = ['Elvishly Easy', 'Dredmorally Hard', 'Going Rogue'];
+    this.creation.difficulty = diffNames[this.diffMenuScene.difficulty] || 'Dredmorally Hard';
+    this.creation.permadeath = this.diffMenuScene.isPermadeath;
+    this.creation.playerName = this.nameMenuScene.playerName;
+    this.creation.gender = this.nameMenuScene.isFemale ? 'fhero' : 'hero';
+    this.creation.selectedSkills = this.skillsMenuScene.selectedSkills.map((s) => ({
+      name: s.name,
+      description: s.description,
+      type: s.type,
+      id: String(s.id),
+      art: [{ icon: s.icon.replace(/^\//, '') }],
+    }));
 
-    this.statFloorEl.textContent = `Floor ${this.engine.depth}`;
-    this.statTurnEl.textContent = `${this.engine.turn}`;
-    this.statGoldEl.textContent = `${p.gold} Zorkmids`;
-
-    // Health
-    this.hpValEl.textContent = `${Math.max(0, p.hp)} / ${p.maxHp}`;
-    this.hpFillEl.style.width = `${Math.max(0, Math.min(100, (p.hp / p.maxHp) * 100))}%`;
-
-    // Mana
-    this.manaValEl.textContent = `${p.mana} / ${p.maxMana}`;
-    this.manaFillEl.style.width = `${Math.max(0, Math.min(100, (p.mana / p.maxMana) * 100))}%`;
-
-    // XP
-    this.xpValEl.textContent = `${p.xp} / ${p.xpToNextLevel}`;
-    this.xpFillEl.style.width = `${Math.max(0, Math.min(100, (p.xp / p.xpToNextLevel) * 100))}%`;
-
-    this.playerLevelEl.textContent = `Level ${p.level}`;
-
-    // Stats
-    this.statBurlinessEl.textContent = `${p.stats.burliness}`;
-    this.statSagacityEl.textContent = `${p.stats.sagacity}`;
-    this.statNimblenessEl.textContent = `${p.stats.nimbleness}`;
-    this.statCaddishnessEl.textContent = `${p.stats.caddishness}`;
-    this.statArmorEl.textContent = `${p.armor}`;
-    this.statSavvyEl.textContent = `${p.stats.savvy}`;
-
-    // Ticker Feed
-    this.tickerFeedEl.innerHTML = this.engine.logs
-      .slice(0, 30)
-      .map((log) => `<div class="log-entry log-${log.type}">${log.text}</div>`)
-      .join('');
+    this.startNewGame();
   }
 
   private gameLoop(time: number): void {
-    if (this.currentScreen === 'game' && !this.isPaused) {
+    const W = this.gameCanvas.width;
+    const H = this.gameCanvas.height;
+
+    if (this.currentScreen === 'main-menu') {
+      this.mainMenuScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'name-menu') {
+      this.nameMenuScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'diff-menu') {
+      this.diffMenuScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'skills-menu') {
+      this.skillsMenuScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'credits-menu') {
+      this.creditsScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'tutorial-menu') {
+      this.tutorialScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'scores-menu') {
+      this.scoresScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'load-menu') {
+      this.loadMenuScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'achievements-menu') {
+      this.achievementsScene.render(this.gameCanvasCtx, W, H);
+    } else if (this.currentScreen === 'game') {
       const dt = (time - this.lastTime) / 1000;
-      this.engine.updateFloatingTexts(Math.min(0.1, dt));
+      if (!this.uiRenderer.isPauseOpen) {
+        this.engine.update(Math.min(0.1, dt));
+      }
+
+      // 1. Render dungeon world
       this.renderer.render();
+
+      // 2. Build authentic minimap
+      const dungeon = this.engine.dungeon;
+      const player = this.engine.player;
+      const minimapCanvas = this.uiRenderer.buildMinimapCanvas(
+        dungeon.width,
+        dungeon.height,
+        (x, y) => dungeon.isRevealed(x, y),
+        (x, y) => dungeon.isVisible(x, y),
+        (x, y) => dungeon.getTile(x, y) as number,
+        player.x,
+        player.y,
+        [
+          ...dungeon.chests.filter((c) => !c.isOpen).map((c) => ({ x: c.x, y: c.y, color: '#ffd700' })),
+          ...dungeon.anvils.filter((a) => !a.isUsed).map((a) => ({ x: a.x, y: a.y, color: '#fbbf24' })),
+          ...dungeon.shrines.filter((s) => !s.isUsed).map((s) => ({ x: s.x, y: s.y, color: '#55ffff' })),
+          ...(dungeon.shopkeeper ? [{ x: dungeon.shopkeeper.x, y: dungeon.shopkeeper.y, color: '#c084fc' }] : []),
+        ]
+      );
+
+      // 3. Render HUD & Windows directly on top of the world canvas
+      this.uiRenderer.render(this.gameCanvasCtx, { canvas: minimapCanvas });
     }
+
     this.lastTime = time;
+
+    // Draw Quit Modal overlay on top if visible
+    if (this.showQuitModal) {
+      this.quitModalScene.render(this.gameCanvasCtx, W, H);
+    }
+
     requestAnimationFrame((t) => this.gameLoop(t));
   }
 }

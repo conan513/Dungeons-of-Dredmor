@@ -18,6 +18,7 @@ export interface SaveData {
       sagacity: number;
       nimbleness: number;
       caddishness: number;
+      stubborness: number;
       savvy: number;
     };
     armor: number;

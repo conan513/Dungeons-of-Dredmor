@@ -1,0 +1,11 @@
+# Dungeons of Dredmor Porting Rules
+
+Kötelező elvek a teljes projekt során:
+- **Engine-First Alapelv (Nem webes újraépítés, hanem Natív Motor)**: A projekt célja **NEM** a játék újraépítése webes (HTML/DOM/CSS) felületekre, hanem egy **egységes játékmotor (Engine)** létrehozása a visszafejtett kódból (`Dredmor-amd64`), amely képes **közvetlenül betölteni és futtatni a játék eredeti fájljait** (XML adatbázisok, `.spr` sprite-ok, PNG-k, WAV/OGG hangok a `soundfx.xml` alapján, TrueType fontok, térképek és szobák).
+- **Egyetlen Canvas felület**: Minden képernyőt, menüt, animációt, UI-t, egérkurzort és dungeon elemet az Engine jelenít meg pixelpontosan a Canvason a visszafejtett koordináták és logikák szerint, kerülve a mesterséges webes hibrid megoldásokat.
+- **Kötelező előzetes ellenőrzés**: Bármilyen funkció, rendszer, képlet, dungeon- vagy játékelem beépítése vagy módosítása előtt **mindig ellenőrizd az eredeti játék megvalósítását**.
+- **Visszafejtés (Reverse Engineering)**: Ha a viselkedés, a paraméterezés vagy a képlet nem egyértelmű az XML/asset adatokból, **kötelező visszafejteni a binárist (`Dredmor-amd64`)** (pl. `objdump`, disassembler, memóriacímek, függvények és struktúrák vizsgálatával).
+- Minden rendszernek, menünek, grafikának, hangnak, dungeon elemnek és játékmechanikának **szigorúan az eredeti Dungeons of Dredmor játéknak és a visszafejtett binárisnak (`Dredmor-amd64`) kell megfelelnie**.
+- **Expansion Tartalmak Kötelező Beépítése**: Minden hivatalos kiegészítő tartalmát (`expansion/` - Realm of the Diggle Gods, `expansion2/` - You Have To Name The Expansion Pack, `expansion3/` - Conquest of the Wizardlands) teljes körűen be kell építeni a játékba az alapjátékkal egyenrangúan: összes XML adatbázis (`skillDB.xml`, `spellDB.xml`, `itemDB.xml`, `monDB.xml`, `craftDB.xml`, `branchDB.xml`, `rooms.xml`, `encrustDB.xml`, `magicBoxRooms.xml`, `wizardRoomDB.xml`), sprite-ok, audió, receptek és mechanikák (pl. encrusting, wizardlands, zsebdimenzió stb.).
+- Nem szabad hozzávetőleges, kitalált vagy nem-autentikus elemeket használni; minden adatot és logikát a meglévő forrásokból (`Dredmor-amd64`, `src/include/dredmor/*.hpp`, `branchDB.xml`, `itemDB.xml`, `monDB.xml`, `skillDB.xml`, `spellDB.xml`, `rooms.xml`, `craftDB.xml`, `expansion*/`, `sfx/`, `tilesets/`, `sprites/`, `ui/`) kell leképezni.
+

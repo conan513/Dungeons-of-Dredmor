@@ -1,0 +1,1671 @@
+
+/mnt/raid0/Source/Dungeons of Dredmor/Dredmor-amd64:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000543cb0 <_Z9DrawEquipii>:
+  543cb0:	41 57                	push   r15
+  543cb2:	41 56                	push   r14
+  543cb4:	41 55                	push   r13
+  543cb6:	41 54                	push   r12
+  543cb8:	55                   	push   rbp
+  543cb9:	53                   	push   rbx
+  543cba:	48 81 ec 68 02 00 00 	sub    rsp,0x268
+  543cc1:	89 74 24 10          	mov    DWORD PTR [rsp+0x10],esi
+  543cc5:	0f b7 54 24 10       	movzx  edx,WORD PTR [rsp+0x10]
+  543cca:	48 8d 9c 24 20 02 00 	lea    rbx,[rsp+0x220]
+  543cd1:	00 
+  543cd2:	89 7c 24 20          	mov    DWORD PTR [rsp+0x20],edi
+  543cd6:	0f b7 44 24 20       	movzx  eax,WORD PTR [rsp+0x20]
+  543cdb:	31 f6                	xor    esi,esi
+  543cdd:	48 8b 3d dc 86 38 00 	mov    rdi,QWORD PTR [rip+0x3886dc]        # 8cc3c0 <equipDialog>
+  543ce4:	48 89 d9             	mov    rcx,rbx
+  543ce7:	66 c7 84 24 24 02 00 	mov    WORD PTR [rsp+0x224],0x0
+  543cee:	00 00 00 
+  543cf1:	66 c7 84 24 26 02 00 	mov    WORD PTR [rsp+0x226],0x0
+  543cf8:	00 00 00 
+  543cfb:	66 89 94 24 22 02 00 	mov    WORD PTR [rsp+0x222],dx
+  543d02:	00 
+  543d03:	48 8b 15 ce 49 38 00 	mov    rdx,QWORD PTR [rip+0x3849ce]        # 8c86d8 <screen>
+  543d0a:	66 89 84 24 20 02 00 	mov    WORD PTR [rsp+0x220],ax
+  543d11:	00 
+  543d12:	e8 69 e4 f7 ff       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  543d17:	48 8b 05 e2 8a 38 00 	mov    rax,QWORD PTR [rip+0x388ae2]        # 8cc800 <curPlayer>
+  543d1e:	31 d2                	xor    edx,edx
+  543d20:	83 b8 e8 00 00 00 00 	cmp    DWORD PTR [rax+0xe8],0x0
+  543d27:	8b b8 ec 00 00 00    	mov    edi,DWORD PTR [rax+0xec]
+  543d2d:	8b b0 f0 00 00 00    	mov    esi,DWORD PTR [rax+0xf0]
+  543d33:	44 8b b8 f4 00 00 00 	mov    r15d,DWORD PTR [rax+0xf4]
+  543d3a:	44 8b b0 f8 00 00 00 	mov    r14d,DWORD PTR [rax+0xf8]
+  543d41:	44 8b a8 fc 00 00 00 	mov    r13d,DWORD PTR [rax+0xfc]
+  543d48:	44 8b a0 00 01 00 00 	mov    r12d,DWORD PTR [rax+0x100]
+  543d4f:	44 8b 98 04 01 00 00 	mov    r11d,DWORD PTR [rax+0x104]
+  543d56:	0f 95 c2             	setne  dl
+  543d59:	85 ff                	test   edi,edi
+  543d5b:	44 8b 90 08 01 00 00 	mov    r10d,DWORD PTR [rax+0x108]
+  543d62:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543d65:	44 8b 88 0c 01 00 00 	mov    r9d,DWORD PTR [rax+0x10c]
+  543d6c:	44 8b 80 10 01 00 00 	mov    r8d,DWORD PTR [rax+0x110]
+  543d73:	8b a8 14 01 00 00    	mov    ebp,DWORD PTR [rax+0x114]
+  543d79:	8b b8 18 01 00 00    	mov    edi,DWORD PTR [rax+0x118]
+  543d7f:	0f 44 ca             	cmove  ecx,edx
+  543d82:	85 f6                	test   esi,esi
+  543d84:	8b b0 1c 01 00 00    	mov    esi,DWORD PTR [rax+0x11c]
+  543d8a:	8d 51 01             	lea    edx,[rcx+0x1]
+  543d8d:	0f 44 d1             	cmove  edx,ecx
+  543d90:	45 85 ff             	test   r15d,r15d
+  543d93:	44 8b b8 20 01 00 00 	mov    r15d,DWORD PTR [rax+0x120]
+  543d9a:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543d9d:	0f 44 ca             	cmove  ecx,edx
+  543da0:	45 85 f6             	test   r14d,r14d
+  543da3:	44 8b b0 24 01 00 00 	mov    r14d,DWORD PTR [rax+0x124]
+  543daa:	8d 51 01             	lea    edx,[rcx+0x1]
+  543dad:	0f 44 d1             	cmove  edx,ecx
+  543db0:	45 85 ed             	test   r13d,r13d
+  543db3:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543db6:	0f 44 ca             	cmove  ecx,edx
+  543db9:	45 85 e4             	test   r12d,r12d
+  543dbc:	8d 51 01             	lea    edx,[rcx+0x1]
+  543dbf:	0f 44 d1             	cmove  edx,ecx
+  543dc2:	45 85 db             	test   r11d,r11d
+  543dc5:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543dc8:	0f 44 ca             	cmove  ecx,edx
+  543dcb:	45 85 d2             	test   r10d,r10d
+  543dce:	8d 51 01             	lea    edx,[rcx+0x1]
+  543dd1:	0f 44 d1             	cmove  edx,ecx
+  543dd4:	45 85 c9             	test   r9d,r9d
+  543dd7:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543dda:	0f 44 ca             	cmove  ecx,edx
+  543ddd:	45 85 c0             	test   r8d,r8d
+  543de0:	8d 51 01             	lea    edx,[rcx+0x1]
+  543de3:	0f 44 d1             	cmove  edx,ecx
+  543de6:	85 ed                	test   ebp,ebp
+  543de8:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543deb:	0f 44 ca             	cmove  ecx,edx
+  543dee:	85 ff                	test   edi,edi
+  543df0:	8d 51 01             	lea    edx,[rcx+0x1]
+  543df3:	0f 44 d1             	cmove  edx,ecx
+  543df6:	85 f6                	test   esi,esi
+  543df8:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543dfb:	0f 44 ca             	cmove  ecx,edx
+  543dfe:	45 85 ff             	test   r15d,r15d
+  543e01:	8d 51 01             	lea    edx,[rcx+0x1]
+  543e04:	0f 44 d1             	cmove  edx,ecx
+  543e07:	45 85 f6             	test   r14d,r14d
+  543e0a:	8d 4a 01             	lea    ecx,[rdx+0x1]
+  543e0d:	0f 45 d1             	cmovne edx,ecx
+  543e10:	89 54 24 38          	mov    DWORD PTR [rsp+0x38],edx
+  543e14:	48 8b 90 08 0a 00 00 	mov    rdx,QWORD PTR [rax+0xa08]
+  543e1b:	48 85 d2             	test   rdx,rdx
+  543e1e:	0f 84 c1 1c 00 00    	je     545ae5 <_Z9DrawEquipii+0x1e35>
+  543e24:	44 8b 9a d8 03 00 00 	mov    r11d,DWORD PTR [rdx+0x3d8]
+  543e2b:	c7 44 24 18 01 00 00 	mov    DWORD PTR [rsp+0x18],0x1
+  543e32:	00 
+  543e33:	45 85 db             	test   r11d,r11d
+  543e36:	0f 8e f2 24 00 00    	jle    54632e <_Z9DrawEquipii+0x267e>
+  543e3c:	44 8b 8a dc 03 00 00 	mov    r9d,DWORD PTR [rdx+0x3dc]
+  543e43:	45 85 c9             	test   r9d,r9d
+  543e46:	0f 8e bd 24 00 00    	jle    546309 <_Z9DrawEquipii+0x2659>
+  543e4c:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543e51:	8b aa e0 03 00 00    	mov    ebp,DWORD PTR [rdx+0x3e0]
+  543e57:	85 ed                	test   ebp,ebp
+  543e59:	0f 8e 87 24 00 00    	jle    5462e6 <_Z9DrawEquipii+0x2636>
+  543e5f:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543e64:	8b b2 e4 03 00 00    	mov    esi,DWORD PTR [rdx+0x3e4]
+  543e6a:	85 f6                	test   esi,esi
+  543e6c:	0f 8e 51 24 00 00    	jle    5462c3 <_Z9DrawEquipii+0x2613>
+  543e72:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543e77:	44 8b ba e8 03 00 00 	mov    r15d,DWORD PTR [rdx+0x3e8]
+  543e7e:	45 85 ff             	test   r15d,r15d
+  543e81:	0f 8e 17 24 00 00    	jle    54629e <_Z9DrawEquipii+0x25ee>
+  543e87:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543e8c:	44 8b aa ec 03 00 00 	mov    r13d,DWORD PTR [rdx+0x3ec]
+  543e93:	45 85 ed             	test   r13d,r13d
+  543e96:	0f 8e dd 23 00 00    	jle    546279 <_Z9DrawEquipii+0x25c9>
+  543e9c:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543ea1:	44 8b 9a f0 03 00 00 	mov    r11d,DWORD PTR [rdx+0x3f0]
+  543ea8:	45 85 db             	test   r11d,r11d
+  543eab:	0f 8e a3 23 00 00    	jle    546254 <_Z9DrawEquipii+0x25a4>
+  543eb1:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543eb6:	44 8b 8a f4 03 00 00 	mov    r9d,DWORD PTR [rdx+0x3f4]
+  543ebd:	45 85 c9             	test   r9d,r9d
+  543ec0:	0f 8e 69 23 00 00    	jle    54622f <_Z9DrawEquipii+0x257f>
+  543ec6:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543ecb:	8b aa f8 03 00 00    	mov    ebp,DWORD PTR [rdx+0x3f8]
+  543ed1:	85 ed                	test   ebp,ebp
+  543ed3:	0f 8e 33 23 00 00    	jle    54620c <_Z9DrawEquipii+0x255c>
+  543ed9:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543ede:	8b b2 fc 03 00 00    	mov    esi,DWORD PTR [rdx+0x3fc]
+  543ee4:	85 f6                	test   esi,esi
+  543ee6:	0f 8e fd 22 00 00    	jle    5461e9 <_Z9DrawEquipii+0x2539>
+  543eec:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543ef1:	44 8b ba 00 04 00 00 	mov    r15d,DWORD PTR [rdx+0x400]
+  543ef8:	45 85 ff             	test   r15d,r15d
+  543efb:	0f 8e c3 22 00 00    	jle    5461c4 <_Z9DrawEquipii+0x2514>
+  543f01:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f06:	44 8b aa 04 04 00 00 	mov    r13d,DWORD PTR [rdx+0x404]
+  543f0d:	45 85 ed             	test   r13d,r13d
+  543f10:	0f 8e 89 22 00 00    	jle    54619f <_Z9DrawEquipii+0x24ef>
+  543f16:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f1b:	44 8b 9a 08 04 00 00 	mov    r11d,DWORD PTR [rdx+0x408]
+  543f22:	45 85 db             	test   r11d,r11d
+  543f25:	0f 8e 4f 22 00 00    	jle    54617a <_Z9DrawEquipii+0x24ca>
+  543f2b:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f30:	44 8b 8a 0c 04 00 00 	mov    r9d,DWORD PTR [rdx+0x40c]
+  543f37:	45 85 c9             	test   r9d,r9d
+  543f3a:	0f 8e 15 22 00 00    	jle    546155 <_Z9DrawEquipii+0x24a5>
+  543f40:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f45:	8b aa 10 04 00 00    	mov    ebp,DWORD PTR [rdx+0x410]
+  543f4b:	85 ed                	test   ebp,ebp
+  543f4d:	0f 8e df 21 00 00    	jle    546132 <_Z9DrawEquipii+0x2482>
+  543f53:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f58:	8b b2 14 04 00 00    	mov    esi,DWORD PTR [rdx+0x414]
+  543f5e:	85 f6                	test   esi,esi
+  543f60:	0f 8e b3 1c 00 00    	jle    545c19 <_Z9DrawEquipii+0x1f69>
+  543f66:	48 8b 90 d8 09 00 00 	mov    rdx,QWORD PTR [rax+0x9d8]
+  543f6d:	83 44 24 18 01       	add    DWORD PTR [rsp+0x18],0x1
+  543f72:	48 85 d2             	test   rdx,rdx
+  543f75:	0f 84 ce 1c 00 00    	je     545c49 <_Z9DrawEquipii+0x1f99>
+  543f7b:	8b 8a d8 03 00 00    	mov    ecx,DWORD PTR [rdx+0x3d8]
+  543f81:	bd 01 00 00 00       	mov    ebp,0x1
+  543f86:	85 c9                	test   ecx,ecx
+  543f88:	0f 8e 79 1e 00 00    	jle    545e07 <_Z9DrawEquipii+0x2157>
+  543f8e:	44 8b aa dc 03 00 00 	mov    r13d,DWORD PTR [rdx+0x3dc]
+  543f95:	45 85 ed             	test   r13d,r13d
+  543f98:	0f 8e 2a 1e 00 00    	jle    545dc8 <_Z9DrawEquipii+0x2118>
+  543f9e:	83 c5 01             	add    ebp,0x1
+  543fa1:	44 8b 92 e0 03 00 00 	mov    r10d,DWORD PTR [rdx+0x3e0]
+  543fa8:	45 85 d2             	test   r10d,r10d
+  543fab:	0f 8e 52 1f 00 00    	jle    545f03 <_Z9DrawEquipii+0x2253>
+  543fb1:	83 c5 01             	add    ebp,0x1
+  543fb4:	8b ba e4 03 00 00    	mov    edi,DWORD PTR [rdx+0x3e4]
+  543fba:	85 ff                	test   edi,edi
+  543fbc:	0f 8e 06 1f 00 00    	jle    545ec8 <_Z9DrawEquipii+0x2218>
+  543fc2:	83 c5 01             	add    ebp,0x1
+  543fc5:	44 8b ba e8 03 00 00 	mov    r15d,DWORD PTR [rdx+0x3e8]
+  543fcc:	45 85 ff             	test   r15d,r15d
+  543fcf:	0f 8e b4 1e 00 00    	jle    545e89 <_Z9DrawEquipii+0x21d9>
+  543fd5:	83 c5 01             	add    ebp,0x1
+  543fd8:	44 8b a2 ec 03 00 00 	mov    r12d,DWORD PTR [rdx+0x3ec]
+  543fdf:	45 85 e4             	test   r12d,r12d
+  543fe2:	0f 8e 62 1e 00 00    	jle    545e4a <_Z9DrawEquipii+0x219a>
+  543fe8:	83 c5 01             	add    ebp,0x1
+  543feb:	44 8b 8a f0 03 00 00 	mov    r9d,DWORD PTR [rdx+0x3f0]
+  543ff2:	45 85 c9             	test   r9d,r9d
+  543ff5:	0f 8e fa 20 00 00    	jle    5460f5 <_Z9DrawEquipii+0x2445>
+  543ffb:	83 c5 01             	add    ebp,0x1
+  543ffe:	8b b2 f4 03 00 00    	mov    esi,DWORD PTR [rdx+0x3f4]
+  544004:	85 f6                	test   esi,esi
+  544006:	0f 8e ac 20 00 00    	jle    5460b8 <_Z9DrawEquipii+0x2408>
+  54400c:	83 c5 01             	add    ebp,0x1
+  54400f:	44 8b b2 f8 03 00 00 	mov    r14d,DWORD PTR [rdx+0x3f8]
+  544016:	45 85 f6             	test   r14d,r14d
+  544019:	0f 8e 5a 20 00 00    	jle    546079 <_Z9DrawEquipii+0x23c9>
+  54401f:	83 c5 01             	add    ebp,0x1
+  544022:	44 8b 9a fc 03 00 00 	mov    r11d,DWORD PTR [rdx+0x3fc]
+  544029:	45 85 db             	test   r11d,r11d
+  54402c:	0f 8e 08 20 00 00    	jle    54603a <_Z9DrawEquipii+0x238a>
+  544032:	83 c5 01             	add    ebp,0x1
+  544035:	44 8b 82 00 04 00 00 	mov    r8d,DWORD PTR [rdx+0x400]
+  54403c:	45 85 c0             	test   r8d,r8d
+  54403f:	0f 8e ba 1f 00 00    	jle    545fff <_Z9DrawEquipii+0x234f>
+  544045:	83 c5 01             	add    ebp,0x1
+  544048:	8b 8a 04 04 00 00    	mov    ecx,DWORD PTR [rdx+0x404]
+  54404e:	85 c9                	test   ecx,ecx
+  544050:	0f 8e 6a 1f 00 00    	jle    545fc0 <_Z9DrawEquipii+0x2310>
+  544056:	83 c5 01             	add    ebp,0x1
+  544059:	44 8b aa 08 04 00 00 	mov    r13d,DWORD PTR [rdx+0x408]
+  544060:	45 85 ed             	test   r13d,r13d
+  544063:	0f 8e 18 1f 00 00    	jle    545f81 <_Z9DrawEquipii+0x22d1>
+  544069:	83 c5 01             	add    ebp,0x1
+  54406c:	44 8b 92 0c 04 00 00 	mov    r10d,DWORD PTR [rdx+0x40c]
+  544073:	45 85 d2             	test   r10d,r10d
+  544076:	0f 8e c6 1e 00 00    	jle    545f42 <_Z9DrawEquipii+0x2292>
+  54407c:	83 c5 01             	add    ebp,0x1
+  54407f:	8b ba 10 04 00 00    	mov    edi,DWORD PTR [rdx+0x410]
+  544085:	85 ff                	test   edi,edi
+  544087:	0f 8e 00 1d 00 00    	jle    545d8d <_Z9DrawEquipii+0x20dd>
+  54408d:	83 c5 01             	add    ebp,0x1
+  544090:	44 8b ba 14 04 00 00 	mov    r15d,DWORD PTR [rdx+0x414]
+  544097:	45 85 ff             	test   r15d,r15d
+  54409a:	0f 8e ad 1c 00 00    	jle    545d4d <_Z9DrawEquipii+0x209d>
+  5440a0:	83 c5 01             	add    ebp,0x1
+  5440a3:	83 7c 24 38 08       	cmp    DWORD PTR [rsp+0x38],0x8
+  5440a8:	0f 8f d6 22 00 00    	jg     546384 <_Z9DrawEquipii+0x26d4>
+  5440ae:	83 fd 06             	cmp    ebp,0x6
+  5440b1:	0f 9f 44 24 3d       	setg   BYTE PTR [rsp+0x3d]
+  5440b6:	83 7c 24 18 06       	cmp    DWORD PTR [rsp+0x18],0x6
+  5440bb:	0f b6 44 24 3d       	movzx  eax,BYTE PTR [rsp+0x3d]
+  5440c0:	0f 9f 44 24 3e       	setg   BYTE PTR [rsp+0x3e]
+  5440c5:	0a 44 24 3e          	or     al,BYTE PTR [rsp+0x3e]
+  5440c9:	88 44 24 3f          	mov    BYTE PTR [rsp+0x3f],al
+  5440cd:	0f 85 80 22 00 00    	jne    546353 <_Z9DrawEquipii+0x26a3>
+  5440d3:	48 8b 05 26 87 38 00 	mov    rax,QWORD PTR [rip+0x388726]        # 8cc800 <curPlayer>
+  5440da:	48 8b 98 70 09 00 00 	mov    rbx,QWORD PTR [rax+0x970]
+  5440e1:	48 85 db             	test   rbx,rbx
+  5440e4:	74 24                	je     54410a <_Z9DrawEquipii+0x45a>
+  5440e6:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  5440ea:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  5440ee:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  5440f1:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  5440f8:	83 c2 5a             	add    edx,0x5a
+  5440fb:	83 c6 7f             	add    esi,0x7f
+  5440fe:	e8 bd 1d f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  544103:	48 8b 05 f6 86 38 00 	mov    rax,QWORD PTR [rip+0x3886f6]        # 8cc800 <curPlayer>
+  54410a:	48 8b 98 78 09 00 00 	mov    rbx,QWORD PTR [rax+0x978]
+  544111:	48 85 db             	test   rbx,rbx
+  544114:	74 27                	je     54413d <_Z9DrawEquipii+0x48d>
+  544116:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  54411a:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  54411e:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  544121:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  544128:	83 c2 5a             	add    edx,0x5a
+  54412b:	81 c6 f3 00 00 00    	add    esi,0xf3
+  544131:	e8 8a 1d f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  544136:	48 8b 05 c3 86 38 00 	mov    rax,QWORD PTR [rip+0x3886c3]        # 8cc800 <curPlayer>
+  54413d:	48 8b 98 88 09 00 00 	mov    rbx,QWORD PTR [rax+0x988]
+  544144:	48 85 db             	test   rbx,rbx
+  544147:	74 2a                	je     544173 <_Z9DrawEquipii+0x4c3>
+  544149:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  54414d:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  544151:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  544154:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  54415b:	81 c2 a9 00 00 00    	add    edx,0xa9
+  544161:	81 c6 87 00 00 00    	add    esi,0x87
+  544167:	e8 54 1d f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  54416c:	48 8b 05 8d 86 38 00 	mov    rax,QWORD PTR [rip+0x38868d]        # 8cc800 <curPlayer>
+  544173:	48 8b 98 90 09 00 00 	mov    rbx,QWORD PTR [rax+0x990]
+  54417a:	48 85 db             	test   rbx,rbx
+  54417d:	74 2a                	je     5441a9 <_Z9DrawEquipii+0x4f9>
+  54417f:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544183:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  544187:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  54418a:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  544191:	81 c2 84 00 00 00    	add    edx,0x84
+  544197:	81 c6 87 00 00 00    	add    esi,0x87
+  54419d:	e8 1e 1d f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  5441a2:	48 8b 05 57 86 38 00 	mov    rax,QWORD PTR [rip+0x388657]        # 8cc800 <curPlayer>
+  5441a9:	48 8b 98 98 09 00 00 	mov    rbx,QWORD PTR [rax+0x998]
+  5441b0:	48 85 db             	test   rbx,rbx
+  5441b3:	74 2a                	je     5441df <_Z9DrawEquipii+0x52f>
+  5441b5:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  5441b9:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  5441bd:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  5441c0:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  5441c7:	81 c2 bd 00 00 00    	add    edx,0xbd
+  5441cd:	81 c6 b9 00 00 00    	add    esi,0xb9
+  5441d3:	e8 e8 1c f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  5441d8:	48 8b 05 21 86 38 00 	mov    rax,QWORD PTR [rip+0x388621]        # 8cc800 <curPlayer>
+  5441df:	48 8b 98 80 09 00 00 	mov    rbx,QWORD PTR [rax+0x980]
+  5441e6:	48 85 db             	test   rbx,rbx
+  5441e9:	74 27                	je     544212 <_Z9DrawEquipii+0x562>
+  5441eb:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  5441ef:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  5441f3:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  5441f6:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  5441fd:	83 c2 4e             	add    edx,0x4e
+  544200:	81 c6 b9 00 00 00    	add    esi,0xb9
+  544206:	e8 b5 1c f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  54420b:	48 8b 05 ee 85 38 00 	mov    rax,QWORD PTR [rip+0x3885ee]        # 8cc800 <curPlayer>
+  544212:	48 8b 98 a0 09 00 00 	mov    rbx,QWORD PTR [rax+0x9a0]
+  544219:	48 85 db             	test   rbx,rbx
+  54421c:	74 27                	je     544245 <_Z9DrawEquipii+0x595>
+  54421e:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544222:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  544226:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  544229:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  544230:	83 c2 29             	add    edx,0x29
+  544233:	81 c6 b9 00 00 00    	add    esi,0xb9
+  544239:	e8 82 1c f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  54423e:	48 8b 05 bb 85 38 00 	mov    rax,QWORD PTR [rip+0x3885bb]        # 8cc800 <curPlayer>
+  544245:	48 8b 98 a8 09 00 00 	mov    rbx,QWORD PTR [rax+0x9a8]
+  54424c:	48 85 db             	test   rbx,rbx
+  54424f:	74 27                	je     544278 <_Z9DrawEquipii+0x5c8>
+  544251:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544255:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  544259:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  54425c:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  544263:	83 c2 34             	add    edx,0x34
+  544266:	81 c6 e3 00 00 00    	add    esi,0xe3
+  54426c:	e8 4f 1c f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  544271:	48 8b 05 88 85 38 00 	mov    rax,QWORD PTR [rip+0x388588]        # 8cc800 <curPlayer>
+  544278:	48 8b 98 b0 09 00 00 	mov    rbx,QWORD PTR [rax+0x9b0]
+  54427f:	48 85 db             	test   rbx,rbx
+  544282:	74 2a                	je     5442ae <_Z9DrawEquipii+0x5fe>
+  544284:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544288:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  54428c:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  54428f:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  544296:	81 c2 a6 00 00 00    	add    edx,0xa6
+  54429c:	81 c6 f3 00 00 00    	add    esi,0xf3
+  5442a2:	e8 19 1c f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  5442a7:	48 8b 05 52 85 38 00 	mov    rax,QWORD PTR [rip+0x388552]        # 8cc800 <curPlayer>
+  5442ae:	48 8b 98 c0 09 00 00 	mov    rbx,QWORD PTR [rax+0x9c0]
+  5442b5:	48 85 db             	test   rbx,rbx
+  5442b8:	74 27                	je     5442e1 <_Z9DrawEquipii+0x631>
+  5442ba:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  5442be:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  5442c2:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  5442c5:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  5442cc:	83 ea 80             	sub    edx,0xffffff80
+  5442cf:	81 c6 f3 00 00 00    	add    esi,0xf3
+  5442d5:	e8 e6 1b f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  5442da:	48 8b 05 1f 85 38 00 	mov    rax,QWORD PTR [rip+0x38851f]        # 8cc800 <curPlayer>
+  5442e1:	48 8b 98 c8 09 00 00 	mov    rbx,QWORD PTR [rax+0x9c8]
+  5442e8:	48 85 db             	test   rbx,rbx
+  5442eb:	74 2a                	je     544317 <_Z9DrawEquipii+0x667>
+  5442ed:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  5442f1:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  5442f5:	8b 4b 28             	mov    ecx,DWORD PTR [rbx+0x28]
+  5442f8:	48 8b bb c8 00 00 00 	mov    rdi,QWORD PTR [rbx+0xc8]
+  5442ff:	81 c2 98 00 00 00    	add    edx,0x98
+  544305:	81 c6 b9 00 00 00    	add    esi,0xb9
+  54430b:	e8 b0 1b f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  544310:	48 8b 05 e9 84 38 00 	mov    rax,QWORD PTR [rip+0x3884e9]        # 8cc800 <curPlayer>
+  544317:	48 8b 80 b8 09 00 00 	mov    rax,QWORD PTR [rax+0x9b8]
+  54431e:	48 85 c0             	test   rax,rax
+  544321:	74 20                	je     544343 <_Z9DrawEquipii+0x693>
+  544323:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544327:	8b 74 24 20          	mov    esi,DWORD PTR [rsp+0x20]
+  54432b:	8b 48 28             	mov    ecx,DWORD PTR [rax+0x28]
+  54432e:	48 8b b8 c8 00 00 00 	mov    rdi,QWORD PTR [rax+0xc8]
+  544335:	83 c2 73             	add    edx,0x73
+  544338:	81 c6 b9 00 00 00    	add    esi,0xb9
+  54433e:	e8 7d 1b f8 ff       	call   4c5ec0 <_ZN6Sprite6DrawAtEiii>
+  544343:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  544347:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  54434b:	81 c7 0a 01 00 00    	add    edi,0x10a
+  544351:	e8 ba 5f f9 ff       	call   4da310 <_Z17RenderCloseableAtii>
+  544356:	48 8b 05 a3 84 38 00 	mov    rax,QWORD PTR [rip+0x3884a3]        # 8cc800 <curPlayer>
+  54435d:	44 8b a8 98 02 00 00 	mov    r13d,DWORD PTR [rax+0x298]
+  544364:	45 85 ed             	test   r13d,r13d
+  544367:	0f 8e 34 20 00 00    	jle    5463a1 <_Z9DrawEquipii+0x26f1>
+  54436d:	0f b7 44 24 20       	movzx  eax,WORD PTR [rsp+0x20]
+  544372:	0f b7 54 24 10       	movzx  edx,WORD PTR [rsp+0x10]
+  544377:	4c 8d a4 24 10 02 00 	lea    r12,[rsp+0x210]
+  54437e:	00 
+  54437f:	31 db                	xor    ebx,ebx
+  544381:	41 89 c5             	mov    r13d,eax
+  544384:	41 89 d6             	mov    r14d,edx
+  544387:	66 89 44 24 36       	mov    WORD PTR [rsp+0x36],ax
+  54438c:	66 41 81 c5 92 00    	add    r13w,0x92
+  544392:	66 89 54 24 34       	mov    WORD PTR [rsp+0x34],dx
+  544397:	66 41 81 c6 11 01    	add    r14w,0x111
+  54439d:	0f 1f 00             	nop    DWORD PTR [rax]
+  5443a0:	48 8b 15 31 43 38 00 	mov    rdx,QWORD PTR [rip+0x384331]        # 8c86d8 <screen>
+  5443a7:	48 8b 3d 2a 80 38 00 	mov    rdi,QWORD PTR [rip+0x38802a]        # 8cc3d8 <warriorBit>
+  5443ae:	31 f6                	xor    esi,esi
+  5443b0:	4c 89 e1             	mov    rcx,r12
+  5443b3:	66 44 89 ac 24 10 02 	mov    WORD PTR [rsp+0x210],r13w
+  5443ba:	00 00 
+  5443bc:	66 44 89 b4 24 12 02 	mov    WORD PTR [rsp+0x212],r14w
+  5443c3:	00 00 
+  5443c5:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  5443cc:	00 00 00 
+  5443cf:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  5443d6:	00 00 00 
+  5443d9:	83 c3 01             	add    ebx,0x1
+  5443dc:	e8 9f dd f7 ff       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  5443e1:	48 8b 05 18 84 38 00 	mov    rax,QWORD PTR [rip+0x388418]        # 8cc800 <curPlayer>
+  5443e8:	41 83 c5 04          	add    r13d,0x4
+  5443ec:	39 98 98 02 00 00    	cmp    DWORD PTR [rax+0x298],ebx
+  5443f2:	7f ac                	jg     5443a0 <_Z9DrawEquipii+0x6f0>
+  5443f4:	44 8b a0 9c 02 00 00 	mov    r12d,DWORD PTR [rax+0x29c]
+  5443fb:	45 85 e4             	test   r12d,r12d
+  5443fe:	7e 7c                	jle    54447c <_Z9DrawEquipii+0x7cc>
+  544400:	44 0f b7 6c 24 36    	movzx  r13d,WORD PTR [rsp+0x36]
+  544406:	44 0f b7 74 24 34    	movzx  r14d,WORD PTR [rsp+0x34]
+  54440c:	4c 8d a4 24 10 02 00 	lea    r12,[rsp+0x210]
+  544413:	00 
+  544414:	31 db                	xor    ebx,ebx
+  544416:	66 41 81 c5 92 00    	add    r13w,0x92
+  54441c:	66 41 81 c6 21 01    	add    r14w,0x121
+  544422:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  544428:	48 8b 15 a9 42 38 00 	mov    rdx,QWORD PTR [rip+0x3842a9]        # 8c86d8 <screen>
+  54442f:	48 8b 3d aa 7f 38 00 	mov    rdi,QWORD PTR [rip+0x387faa]        # 8cc3e0 <wizardBit>
+  544436:	31 f6                	xor    esi,esi
+  544438:	4c 89 e1             	mov    rcx,r12
+  54443b:	66 44 89 ac 24 10 02 	mov    WORD PTR [rsp+0x210],r13w
+  544442:	00 00 
+  544444:	66 44 89 b4 24 12 02 	mov    WORD PTR [rsp+0x212],r14w
+  54444b:	00 00 
+  54444d:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  544454:	00 00 00 
+  544457:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  54445e:	00 00 00 
+  544461:	83 c3 01             	add    ebx,0x1
+  544464:	e8 17 dd f7 ff       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  544469:	48 8b 05 90 83 38 00 	mov    rax,QWORD PTR [rip+0x388390]        # 8cc800 <curPlayer>
+  544470:	41 83 c5 04          	add    r13d,0x4
+  544474:	39 98 9c 02 00 00    	cmp    DWORD PTR [rax+0x29c],ebx
+  54447a:	7f ac                	jg     544428 <_Z9DrawEquipii+0x778>
+  54447c:	44 8b 98 a0 02 00 00 	mov    r11d,DWORD PTR [rax+0x2a0]
+  544483:	45 85 db             	test   r11d,r11d
+  544486:	7e 7c                	jle    544504 <_Z9DrawEquipii+0x854>
+  544488:	44 0f b7 6c 24 36    	movzx  r13d,WORD PTR [rsp+0x36]
+  54448e:	44 0f b7 74 24 34    	movzx  r14d,WORD PTR [rsp+0x34]
+  544494:	4c 8d a4 24 10 02 00 	lea    r12,[rsp+0x210]
+  54449b:	00 
+  54449c:	31 db                	xor    ebx,ebx
+  54449e:	66 41 81 c5 92 00    	add    r13w,0x92
+  5444a4:	66 41 81 c6 32 01    	add    r14w,0x132
+  5444aa:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  5444b0:	48 8b 15 21 42 38 00 	mov    rdx,QWORD PTR [rip+0x384221]        # 8c86d8 <screen>
+  5444b7:	48 8b 3d 2a 7f 38 00 	mov    rdi,QWORD PTR [rip+0x387f2a]        # 8cc3e8 <rogueBit>
+  5444be:	31 f6                	xor    esi,esi
+  5444c0:	4c 89 e1             	mov    rcx,r12
+  5444c3:	66 44 89 ac 24 10 02 	mov    WORD PTR [rsp+0x210],r13w
+  5444ca:	00 00 
+  5444cc:	66 44 89 b4 24 12 02 	mov    WORD PTR [rsp+0x212],r14w
+  5444d3:	00 00 
+  5444d5:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  5444dc:	00 00 00 
+  5444df:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  5444e6:	00 00 00 
+  5444e9:	83 c3 01             	add    ebx,0x1
+  5444ec:	e8 8f dc f7 ff       	call   4c2180 <_Z11BlitSurfaceP11SDL_SurfaceP8SDL_RectS0_S2_>
+  5444f1:	48 8b 05 08 83 38 00 	mov    rax,QWORD PTR [rip+0x388308]        # 8cc800 <curPlayer>
+  5444f8:	41 83 c5 04          	add    r13d,0x4
+  5444fc:	39 98 a0 02 00 00    	cmp    DWORD PTR [rax+0x2a0],ebx
+  544502:	7f ac                	jg     5444b0 <_Z9DrawEquipii+0x800>
+  544504:	83 7c 24 38 08       	cmp    DWORD PTR [rsp+0x38],0x8
+  544509:	0f 8e 62 13 00 00    	jle    545871 <_Z9DrawEquipii+0x1bc1>
+  54450f:	0f b7 4c 24 36       	movzx  ecx,WORD PTR [rsp+0x36]
+  544514:	0f b7 54 24 34       	movzx  edx,WORD PTR [rsp+0x34]
+  544519:	4c 8d ac 24 d0 00 00 	lea    r13,[rsp+0xd0]
+  544520:	00 
+  544521:	45 31 d2             	xor    r10d,r10d
+  544524:	89 6c 24 14          	mov    DWORD PTR [rsp+0x14],ebp
+  544528:	41 bf c0 f5 8c 00    	mov    r15d,0x8cf5c0
+  54452e:	31 db                	xor    ebx,ebx
+  544530:	44 89 d5             	mov    ebp,r10d
+  544533:	4d 89 ee             	mov    r14,r13
+  544536:	83 c1 21             	add    ecx,0x21
+  544539:	83 c2 38             	add    edx,0x38
+  54453c:	66 89 4c 24 1c       	mov    WORD PTR [rsp+0x1c],cx
+  544541:	66 89 54 24 0c       	mov    WORD PTR [rsp+0xc],dx
+  544546:	eb 1f                	jmp    544567 <_Z9DrawEquipii+0x8b7>
+  544548:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  54454f:	00 
+  544550:	83 c3 01             	add    ebx,0x1
+  544553:	49 83 c7 08          	add    r15,0x8
+  544557:	83 fb 10             	cmp    ebx,0x10
+  54455a:	0f 84 d0 00 00 00    	je     544630 <_Z9DrawEquipii+0x980>
+  544560:	48 8b 05 99 82 38 00 	mov    rax,QWORD PTR [rip+0x388299]        # 8cc800 <curPlayer>
+  544567:	4c 63 e3             	movsxd r12,ebx
+  54456a:	4d 8d 6c 24 38       	lea    r13,[r12+0x38]
+  54456f:	46 8b 54 a8 08       	mov    r10d,DWORD PTR [rax+r13*4+0x8]
+  544574:	45 85 d2             	test   r10d,r10d
+  544577:	74 d7                	je     544550 <_Z9DrawEquipii+0x8a0>
+  544579:	89 e8                	mov    eax,ebp
+  54457b:	0f b7 4c 24 0c       	movzx  ecx,WORD PTR [rsp+0xc]
+  544580:	49 8b 3f             	mov    rdi,QWORD PTR [r15]
+  544583:	c1 f8 03             	sar    eax,0x3
+  544586:	48 8b 15 4b 41 38 00 	mov    rdx,QWORD PTR [rip+0x38414b]        # 8c86d8 <screen>
+  54458d:	31 f6                	xor    esi,esi
+  54458f:	c1 e0 05             	shl    eax,0x5
+  544592:	66 03 44 24 1c       	add    ax,WORD PTR [rsp+0x1c]
+  544597:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  54459e:	00 00 00 
+  5445a1:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  5445a8:	00 00 00 
+  5445ab:	83 c3 01             	add    ebx,0x1
+  5445ae:	49 83 c7 08          	add    r15,0x8
+  5445b2:	66 89 84 24 10 02 00 	mov    WORD PTR [rsp+0x210],ax
+  5445b9:	00 
+  5445ba:	89 e8                	mov    eax,ebp
+  5445bc:	83 c5 01             	add    ebp,0x1
+  5445bf:	83 e0 07             	and    eax,0x7
+  5445c2:	8d 04 c0             	lea    eax,[rax+rax*8]
+  5445c5:	8d 04 41             	lea    eax,[rcx+rax*2]
+  5445c8:	48 8d 8c 24 10 02 00 	lea    rcx,[rsp+0x210]
+  5445cf:	00 
+  5445d0:	66 89 84 24 12 02 00 	mov    WORD PTR [rsp+0x212],ax
+  5445d7:	00 
+  5445d8:	e8 93 14 ec ff       	call   405a70 <SDL_UpperBlit@plt>
+  5445dd:	48 8b 05 1c 82 38 00 	mov    rax,QWORD PTR [rip+0x38821c]        # 8cc800 <curPlayer>
+  5445e4:	be 28 3a 64 00       	mov    esi,0x643a28
+  5445e9:	4c 89 f7             	mov    rdi,r14
+  5445ec:	42 8b 54 a8 08       	mov    edx,DWORD PTR [rax+r13*4+0x8]
+  5445f1:	31 c0                	xor    eax,eax
+  5445f3:	e8 c8 14 ec ff       	call   405ac0 <sprintf@plt>
+  5445f8:	0f bf bc 24 10 02 00 	movsx  edi,WORD PTR [rsp+0x210]
+  5445ff:	00 
+  544600:	0f bf b4 24 12 02 00 	movsx  esi,WORD PTR [rsp+0x212]
+  544607:	00 
+  544608:	45 31 c0             	xor    r8d,r8d
+  54460b:	42 8b 0c a5 c0 5c 8c 	mov    ecx,DWORD PTR [r12*4+0x8c5cc0]
+  544612:	00 
+  544613:	4c 8b 0d 26 4e 38 00 	mov    r9,QWORD PTR [rip+0x384e26]        # 8c9440 <tinyFont>
+  54461a:	4c 89 f2             	mov    rdx,r14
+  54461d:	83 c7 12             	add    edi,0x12
+  544620:	e8 ab 15 fc ff       	call   505bd0 <_Z11PrintTextAtiiPKc9SDL_ColorP11SDL_SurfaceP9_TTF_Font>
+  544625:	83 fb 10             	cmp    ebx,0x10
+  544628:	0f 85 32 ff ff ff    	jne    544560 <_Z9DrawEquipii+0x8b0>
+  54462e:	66 90                	xchg   ax,ax
+  544630:	48 8d b4 24 30 02 00 	lea    rsi,[rsp+0x230]
+  544637:	00 
+  544638:	48 8d bc 24 40 02 00 	lea    rdi,[rsp+0x240]
+  54463f:	00 
+  544640:	8b 6c 24 14          	mov    ebp,DWORD PTR [rsp+0x14]
+  544644:	4d 89 f5             	mov    r13,r14
+  544647:	e8 34 dc f7 ff       	call   4c2280 <_Z13GetMouseStatePiS_>
+  54464c:	8b 15 4e 1f 38 00    	mov    edx,DWORD PTR [rip+0x381f4e]        # 8c65a0 <curEquipOffsetX>
+  544652:	8b 8c 24 30 02 00 00 	mov    ecx,DWORD PTR [rsp+0x230]
+  544659:	8b 84 24 40 02 00 00 	mov    eax,DWORD PTR [rsp+0x240]
+  544660:	89 54 24 44          	mov    DWORD PTR [rsp+0x44],edx
+  544664:	89 4c 24 48          	mov    DWORD PTR [rsp+0x48],ecx
+  544668:	0f b7 54 24 36       	movzx  edx,WORD PTR [rsp+0x36]
+  54466d:	0f b7 4c 24 34       	movzx  ecx,WORD PTR [rsp+0x34]
+  544672:	89 44 24 40          	mov    DWORD PTR [rsp+0x40],eax
+  544676:	8b 05 34 1f 38 00    	mov    eax,DWORD PTR [rip+0x381f34]        # 8c65b0 <curEquipOffsetY>
+  54467c:	83 c2 5a             	add    edx,0x5a
+  54467f:	66 81 c1 e6 00       	add    cx,0xe6
+  544684:	80 7c 24 3d 01       	cmp    BYTE PTR [rsp+0x3d],0x1
+  544689:	89 44 24 4c          	mov    DWORD PTR [rsp+0x4c],eax
+  54468d:	66 89 54 24 1c       	mov    WORD PTR [rsp+0x1c],dx
+  544692:	66 89 4c 24 2a       	mov    WORD PTR [rsp+0x2a],cx
+  544697:	19 c0                	sbb    eax,eax
+  544699:	83 e0 8d             	and    eax,0xffffff8d
+  54469c:	05 31 01 00 00       	add    eax,0x131
+  5446a1:	85 ed                	test   ebp,ebp
+  5446a3:	89 44 24 0c          	mov    DWORD PTR [rsp+0xc],eax
+  5446a7:	0f 8e dc 23 00 00    	jle    546a89 <_Z9DrawEquipii+0x2dd9>
+  5446ad:	0f bf d1             	movsx  edx,cx
+  5446b0:	0f bf 4c 24 1c       	movsx  ecx,WORD PTR [rsp+0x1c]
+  5446b5:	8d 44 2d 00          	lea    eax,[rbp+rbp*1+0x0]
+  5446b9:	89 54 24 30          	mov    DWORD PTR [rsp+0x30],edx
+  5446bd:	45 31 e4             	xor    r12d,r12d
+  5446c0:	31 db                	xor    ebx,ebx
+  5446c2:	89 44 24 14          	mov    DWORD PTR [rsp+0x14],eax
+  5446c6:	41 89 ef             	mov    r15d,ebp
+  5446c9:	89 4c 24 2c          	mov    DWORD PTR [rsp+0x2c],ecx
+  5446cd:	83 c1 12             	add    ecx,0x12
+  5446d0:	89 4c 24 24          	mov    DWORD PTR [rsp+0x24],ecx
+  5446d4:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  5446d8:	48 8b 0d 21 81 38 00 	mov    rcx,QWORD PTR [rip+0x388121]        # 8cc800 <curPlayer>
+  5446df:	48 8b b9 d8 09 00 00 	mov    rdi,QWORD PTR [rcx+0x9d8]
+  5446e6:	4c 8b 81 d0 09 00 00 	mov    r8,QWORD PTR [rcx+0x9d0]
+  5446ed:	48 85 ff             	test   rdi,rdi
+  5446f0:	0f 84 aa 0b 00 00    	je     5452a0 <_Z9DrawEquipii+0x15f0>
+  5446f6:	4d 85 c0             	test   r8,r8
+  5446f9:	0f 84 21 01 00 00    	je     544820 <_Z9DrawEquipii+0xb70>
+  5446ff:	31 d2                	xor    edx,edx
+  544701:	be 01 00 00 00       	mov    esi,0x1
+  544706:	48 63 eb             	movsxd rbp,ebx
+  544709:	8b 84 af d8 03 00 00 	mov    eax,DWORD PTR [rdi+rbp*4+0x3d8]
+  544710:	85 c0                	test   eax,eax
+  544712:	7e 04                	jle    544718 <_Z9DrawEquipii+0xa68>
+  544714:	01 c2                	add    edx,eax
+  544716:	31 f6                	xor    esi,esi
+  544718:	41 8b 84 a8 d8 03 00 	mov    eax,DWORD PTR [r8+rbp*4+0x3d8]
+  54471f:	00 
+  544720:	85 c0                	test   eax,eax
+  544722:	7e 04                	jle    544728 <_Z9DrawEquipii+0xa78>
+  544724:	01 c2                	add    edx,eax
+  544726:	31 f6                	xor    esi,esi
+  544728:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  54472f:	85 c0                	test   eax,eax
+  544731:	7e 04                	jle    544737 <_Z9DrawEquipii+0xa87>
+  544733:	01 c2                	add    edx,eax
+  544735:	31 f6                	xor    esi,esi
+  544737:	8b 84 a9 98 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x698]
+  54473e:	85 c0                	test   eax,eax
+  544740:	0f 8e c2 00 00 00    	jle    544808 <_Z9DrawEquipii+0xb58>
+  544746:	01 c2                	add    edx,eax
+  544748:	83 fb 0f             	cmp    ebx,0xf
+  54474b:	0f 8f 17 01 00 00    	jg     544868 <_Z9DrawEquipii+0xbb8>
+  544751:	be 28 3a 64 00       	mov    esi,0x643a28
+  544756:	4c 89 ef             	mov    rdi,r13
+  544759:	31 c0                	xor    eax,eax
+  54475b:	e8 60 13 ec ff       	call   405ac0 <sprintf@plt>
+  544760:	8b 44 24 0c          	mov    eax,DWORD PTR [rsp+0xc]
+  544764:	48 8b 3c ed 40 f5 8c 	mov    rdi,QWORD PTR [rbp*8+0x8cf540]
+  54476b:	00 
+  54476c:	48 8d 8c 24 10 02 00 	lea    rcx,[rsp+0x210]
+  544773:	00 
+  544774:	31 f6                	xor    esi,esi
+  544776:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  54477d:	00 00 00 
+  544780:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  544787:	00 00 00 
+  54478a:	89 c2                	mov    edx,eax
+  54478c:	c1 fa 1f             	sar    edx,0x1f
+  54478f:	f7 7c 24 14          	idiv   DWORD PTR [rsp+0x14]
+  544793:	0f b7 54 24 2a       	movzx  edx,WORD PTR [rsp+0x2a]
+  544798:	66 89 94 24 12 02 00 	mov    WORD PTR [rsp+0x212],dx
+  54479f:	00 
+  5447a0:	48 8b 15 31 3f 38 00 	mov    rdx,QWORD PTR [rip+0x383f31]        # 8c86d8 <screen>
+  5447a7:	41 89 c6             	mov    r14d,eax
+  5447aa:	43 8d 04 36          	lea    eax,[r14+r14*1]
+  5447ae:	45 01 f6             	add    r14d,r14d
+  5447b1:	45 0f af f4          	imul   r14d,r12d
+  5447b5:	41 0f af c4          	imul   eax,r12d
+  5447b9:	66 03 44 24 1c       	add    ax,WORD PTR [rsp+0x1c]
+  5447be:	41 83 c4 01          	add    r12d,0x1
+  5447c2:	66 89 84 24 10 02 00 	mov    WORD PTR [rsp+0x210],ax
+  5447c9:	00 
+  5447ca:	e8 a1 12 ec ff       	call   405a70 <SDL_UpperBlit@plt>
+  5447cf:	8b 7c 24 24          	mov    edi,DWORD PTR [rsp+0x24]
+  5447d3:	8b 0c ad c0 5c 8c 00 	mov    ecx,DWORD PTR [rbp*4+0x8c5cc0]
+  5447da:	45 31 c0             	xor    r8d,r8d
+  5447dd:	4c 8b 0d 5c 4c 38 00 	mov    r9,QWORD PTR [rip+0x384c5c]        # 8c9440 <tinyFont>
+  5447e4:	8b 74 24 30          	mov    esi,DWORD PTR [rsp+0x30]
+  5447e8:	4c 89 ea             	mov    rdx,r13
+  5447eb:	44 01 f7             	add    edi,r14d
+  5447ee:	e8 dd 13 fc ff       	call   505bd0 <_Z11PrintTextAtiiPKc9SDL_ColorP11SDL_SurfaceP9_TTF_Font>
+  5447f3:	45 39 fc             	cmp    r12d,r15d
+  5447f6:	0f 8d da 12 00 00    	jge    545ad6 <_Z9DrawEquipii+0x1e26>
+  5447fc:	83 c3 01             	add    ebx,0x1
+  5447ff:	e9 d4 fe ff ff       	jmp    5446d8 <_Z9DrawEquipii+0xa28>
+  544804:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  544808:	85 f6                	test   esi,esi
+  54480a:	0f 84 38 ff ff ff    	je     544748 <_Z9DrawEquipii+0xa98>
+  544810:	83 c3 01             	add    ebx,0x1
+  544813:	e9 ee fe ff ff       	jmp    544706 <_Z9DrawEquipii+0xa56>
+  544818:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  54481f:	00 
+  544820:	31 d2                	xor    edx,edx
+  544822:	be 01 00 00 00       	mov    esi,0x1
+  544827:	48 63 eb             	movsxd rbp,ebx
+  54482a:	8b 84 af d8 03 00 00 	mov    eax,DWORD PTR [rdi+rbp*4+0x3d8]
+  544831:	85 c0                	test   eax,eax
+  544833:	7e 04                	jle    544839 <_Z9DrawEquipii+0xb89>
+  544835:	01 c2                	add    edx,eax
+  544837:	31 f6                	xor    esi,esi
+  544839:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  544840:	85 c0                	test   eax,eax
+  544842:	7e 04                	jle    544848 <_Z9DrawEquipii+0xb98>
+  544844:	01 c2                	add    edx,eax
+  544846:	31 f6                	xor    esi,esi
+  544848:	8b 84 a9 98 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x698]
+  54484f:	85 c0                	test   eax,eax
+  544851:	0f 8f ef fe ff ff    	jg     544746 <_Z9DrawEquipii+0xa96>
+  544857:	85 f6                	test   esi,esi
+  544859:	0f 84 e9 fe ff ff    	je     544748 <_Z9DrawEquipii+0xa98>
+  54485f:	83 c3 01             	add    ebx,0x1
+  544862:	eb c3                	jmp    544827 <_Z9DrawEquipii+0xb77>
+  544864:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  544868:	44 89 fd             	mov    ebp,r15d
+  54486b:	8b 91 40 02 00 00    	mov    edx,DWORD PTR [rcx+0x240]
+  544871:	31 c0                	xor    eax,eax
+  544873:	be 1c 96 64 00       	mov    esi,0x64961c
+  544878:	4c 89 ef             	mov    rdi,r13
+  54487b:	e8 40 12 ec ff       	call   405ac0 <sprintf@plt>
+  544880:	80 7c 24 3f 00       	cmp    BYTE PTR [rsp+0x3f],0x0
+  544885:	0f 84 e5 11 00 00    	je     545a70 <_Z9DrawEquipii+0x1dc0>
+  54488b:	8b 7c 24 2c          	mov    edi,DWORD PTR [rsp+0x2c]
+  54488f:	4c 8b 0d aa 4b 38 00 	mov    r9,QWORD PTR [rip+0x384baa]        # 8c9440 <tinyFont>
+  544896:	45 31 c0             	xor    r8d,r8d
+  544899:	8b 74 24 30          	mov    esi,DWORD PTR [rsp+0x30]
+  54489d:	b9 ff ff ff 00       	mov    ecx,0xffffff
+  5448a2:	4c 89 ea             	mov    rdx,r13
+  5448a5:	81 c7 31 01 00 00    	add    edi,0x131
+  5448ab:	e8 b0 13 fc ff       	call   505c60 <_Z13PrintTextAt_RiiPKc9SDL_ColorP11SDL_SurfaceP9_TTF_Font>
+  5448b0:	0f b7 54 24 34       	movzx  edx,WORD PTR [rsp+0x34]
+  5448b5:	66 81 c2 f8 00       	add    dx,0xf8
+  5448ba:	80 7c 24 3e 01       	cmp    BYTE PTR [rsp+0x3e],0x1
+  5448bf:	66 89 54 24 2a       	mov    WORD PTR [rsp+0x2a],dx
+  5448c4:	19 c9                	sbb    ecx,ecx
+  5448c6:	83 e1 8d             	and    ecx,0xffffff8d
+  5448c9:	81 c1 31 01 00 00    	add    ecx,0x131
+  5448cf:	89 4c 24 0c          	mov    DWORD PTR [rsp+0xc],ecx
+  5448d3:	44 8b 44 24 18       	mov    r8d,DWORD PTR [rsp+0x18]
+  5448d8:	45 85 c0             	test   r8d,r8d
+  5448db:	0f 8e c6 21 00 00    	jle    546aa7 <_Z9DrawEquipii+0x2df7>
+  5448e1:	8b 4c 24 2c          	mov    ecx,DWORD PTR [rsp+0x2c]
+  5448e5:	8b 44 24 18          	mov    eax,DWORD PTR [rsp+0x18]
+  5448e9:	45 31 e4             	xor    r12d,r12d
+  5448ec:	0f bf 54 24 2a       	movsx  edx,WORD PTR [rsp+0x2a]
+  5448f1:	31 db                	xor    ebx,ebx
+  5448f3:	41 89 ef             	mov    r15d,ebp
+  5448f6:	01 c0                	add    eax,eax
+  5448f8:	83 c1 12             	add    ecx,0x12
+  5448fb:	89 44 24 14          	mov    DWORD PTR [rsp+0x14],eax
+  5448ff:	89 4c 24 2c          	mov    DWORD PTR [rsp+0x2c],ecx
+  544903:	89 54 24 24          	mov    DWORD PTR [rsp+0x24],edx
+  544907:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  54490e:	00 00 
+  544910:	48 8b 0d e9 7e 38 00 	mov    rcx,QWORD PTR [rip+0x387ee9]        # 8cc800 <curPlayer>
+  544917:	48 8b b9 08 0a 00 00 	mov    rdi,QWORD PTR [rcx+0xa08]
+  54491e:	48 85 ff             	test   rdi,rdi
+  544921:	0f 84 09 01 00 00    	je     544a30 <_Z9DrawEquipii+0xd80>
+  544927:	31 d2                	xor    edx,edx
+  544929:	be 01 00 00 00       	mov    esi,0x1
+  54492e:	48 63 eb             	movsxd rbp,ebx
+  544931:	8b 84 af d8 03 00 00 	mov    eax,DWORD PTR [rdi+rbp*4+0x3d8]
+  544938:	85 c0                	test   eax,eax
+  54493a:	7e 04                	jle    544940 <_Z9DrawEquipii+0xc90>
+  54493c:	01 c2                	add    edx,eax
+  54493e:	31 f6                	xor    esi,esi
+  544940:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  544947:	85 c0                	test   eax,eax
+  544949:	7e 04                	jle    54494f <_Z9DrawEquipii+0xc9f>
+  54494b:	01 c2                	add    edx,eax
+  54494d:	31 f6                	xor    esi,esi
+  54494f:	8b 84 a9 d8 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x6d8]
+  544956:	85 c0                	test   eax,eax
+  544958:	0f 8e c2 00 00 00    	jle    544a20 <_Z9DrawEquipii+0xd70>
+  54495e:	01 c2                	add    edx,eax
+  544960:	83 fb 0f             	cmp    ebx,0xf
+  544963:	0f 8f ff 00 00 00    	jg     544a68 <_Z9DrawEquipii+0xdb8>
+  544969:	be 28 3a 64 00       	mov    esi,0x643a28
+  54496e:	4c 89 ef             	mov    rdi,r13
+  544971:	31 c0                	xor    eax,eax
+  544973:	e8 48 11 ec ff       	call   405ac0 <sprintf@plt>
+  544978:	8b 44 24 0c          	mov    eax,DWORD PTR [rsp+0xc]
+  54497c:	48 8b 3c ed 40 f5 8c 	mov    rdi,QWORD PTR [rbp*8+0x8cf540]
+  544983:	00 
+  544984:	48 8d 8c 24 10 02 00 	lea    rcx,[rsp+0x210]
+  54498b:	00 
+  54498c:	31 f6                	xor    esi,esi
+  54498e:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0x0
+  544995:	00 00 00 
+  544998:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0x0
+  54499f:	00 00 00 
+  5449a2:	89 c2                	mov    edx,eax
+  5449a4:	c1 fa 1f             	sar    edx,0x1f
+  5449a7:	f7 7c 24 14          	idiv   DWORD PTR [rsp+0x14]
+  5449ab:	0f b7 54 24 2a       	movzx  edx,WORD PTR [rsp+0x2a]
+  5449b0:	66 89 94 24 12 02 00 	mov    WORD PTR [rsp+0x212],dx
+  5449b7:	00 
+  5449b8:	48 8b 15 19 3d 38 00 	mov    rdx,QWORD PTR [rip+0x383d19]        # 8c86d8 <screen>
+  5449bf:	41 89 c6             	mov    r14d,eax
+  5449c2:	43 8d 04 36          	lea    eax,[r14+r14*1]
+  5449c6:	45 01 f6             	add    r14d,r14d
+  5449c9:	45 0f af f4          	imul   r14d,r12d
+  5449cd:	41 0f af c4          	imul   eax,r12d
+  5449d1:	66 03 44 24 1c       	add    ax,WORD PTR [rsp+0x1c]
+  5449d6:	41 83 c4 01          	add    r12d,0x1
+  5449da:	66 89 84 24 10 02 00 	mov    WORD PTR [rsp+0x210],ax
+  5449e1:	00 
+  5449e2:	e8 89 10 ec ff       	call   405a70 <SDL_UpperBlit@plt>
+  5449e7:	8b 7c 24 2c          	mov    edi,DWORD PTR [rsp+0x2c]
+  5449eb:	8b 0c ad c0 5c 8c 00 	mov    ecx,DWORD PTR [rbp*4+0x8c5cc0]
+  5449f2:	45 31 c0             	xor    r8d,r8d
+  5449f5:	4c 8b 0d 44 4a 38 00 	mov    r9,QWORD PTR [rip+0x384a44]        # 8c9440 <tinyFont>
+  5449fc:	8b 74 24 24          	mov    esi,DWORD PTR [rsp+0x24]
+  544a00:	4c 89 ea             	mov    rdx,r13
+  544a03:	44 01 f7             	add    edi,r14d
+  544a06:	e8 c5 11 fc ff       	call   505bd0 <_Z11PrintTextAtiiPKc9SDL_ColorP11SDL_SurfaceP9_TTF_Font>
+  544a0b:	44 3b 64 24 18       	cmp    r12d,DWORD PTR [rsp+0x18]
+  544a10:	0f 8d b1 10 00 00    	jge    545ac7 <_Z9DrawEquipii+0x1e17>
+  544a16:	83 c3 01             	add    ebx,0x1
+  544a19:	e9 f2 fe ff ff       	jmp    544910 <_Z9DrawEquipii+0xc60>
+  544a1e:	66 90                	xchg   ax,ax
+  544a20:	85 f6                	test   esi,esi
+  544a22:	0f 84 38 ff ff ff    	je     544960 <_Z9DrawEquipii+0xcb0>
+  544a28:	83 c3 01             	add    ebx,0x1
+  544a2b:	e9 fe fe ff ff       	jmp    54492e <_Z9DrawEquipii+0xc7e>
+  544a30:	31 d2                	xor    edx,edx
+  544a32:	be 01 00 00 00       	mov    esi,0x1
+  544a37:	48 63 eb             	movsxd rbp,ebx
+  544a3a:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  544a41:	85 c0                	test   eax,eax
+  544a43:	7e 04                	jle    544a49 <_Z9DrawEquipii+0xd99>
+  544a45:	01 c2                	add    edx,eax
+  544a47:	31 f6                	xor    esi,esi
+  544a49:	8b 84 a9 d8 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x6d8]
+  544a50:	85 c0                	test   eax,eax
+  544a52:	0f 8f 06 ff ff ff    	jg     54495e <_Z9DrawEquipii+0xcae>
+  544a58:	85 f6                	test   esi,esi
+  544a5a:	0f 84 00 ff ff ff    	je     544960 <_Z9DrawEquipii+0xcb0>
+  544a60:	83 c3 01             	add    ebx,0x1
+  544a63:	eb d2                	jmp    544a37 <_Z9DrawEquipii+0xd87>
+  544a65:	0f 1f 00             	nop    DWORD PTR [rax]
+  544a68:	44 89 fd             	mov    ebp,r15d
+  544a6b:	48 8d 5c 24 50       	lea    rbx,[rsp+0x50]
+  544a70:	8b 91 d4 02 00 00    	mov    edx,DWORD PTR [rcx+0x2d4]
+  544a76:	be 28 3a 64 00       	mov    esi,0x643a28
+  544a7b:	31 c0                	xor    eax,eax
+  544a7d:	41 bc ff ff ff 00    	mov    r12d,0xffffff
+  544a83:	48 89 df             	mov    rdi,rbx
+  544a86:	e8 35 10 ec ff       	call   405ac0 <sprintf@plt>
+  544a8b:	48 8b 05 6e 7d 38 00 	mov    rax,QWORD PTR [rip+0x387d6e]        # 8cc800 <curPlayer>
+  544a92:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544a96:	45 31 c9             	xor    r9d,r9d
+  544a99:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  544a9d:	48 8b 0d 8c 49 38 00 	mov    rcx,QWORD PTR [rip+0x38498c]        # 8c9430 <smallFont>
+  544aa4:	41 b8 f7 da 76 00    	mov    r8d,0x76daf7
+  544aaa:	48 8b 90 a0 03 00 00 	mov    rdx,QWORD PTR [rax+0x3a0]
+  544ab1:	83 c6 06             	add    esi,0x6
+  544ab4:	81 c7 97 00 00 00    	add    edi,0x97
+  544aba:	e8 41 12 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544abf:	44 8b 6c 24 20       	mov    r13d,DWORD PTR [rsp+0x20]
+  544ac4:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544ac8:	45 31 c9             	xor    r9d,r9d
+  544acb:	48 8b 0d 6e 49 38 00 	mov    rcx,QWORD PTR [rip+0x38496e]        # 8c9440 <tinyFont>
+  544ad2:	45 89 e0             	mov    r8d,r12d
+  544ad5:	48 89 da             	mov    rdx,rbx
+  544ad8:	41 81 c5 82 00 00 00 	add    r13d,0x82
+  544adf:	81 c6 4b 01 00 00    	add    esi,0x14b
+  544ae5:	44 89 ef             	mov    edi,r13d
+  544ae8:	e8 13 12 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544aed:	48 8b 05 0c 7d 38 00 	mov    rax,QWORD PTR [rip+0x387d0c]        # 8cc800 <curPlayer>
+  544af4:	48 89 df             	mov    rdi,rbx
+  544af7:	be 28 3a 64 00       	mov    esi,0x643a28
+  544afc:	8b 90 d8 02 00 00    	mov    edx,DWORD PTR [rax+0x2d8]
+  544b02:	31 c0                	xor    eax,eax
+  544b04:	e8 b7 0f ec ff       	call   405ac0 <sprintf@plt>
+  544b09:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544b0d:	48 8b 0d 2c 49 38 00 	mov    rcx,QWORD PTR [rip+0x38492c]        # 8c9440 <tinyFont>
+  544b14:	45 31 c9             	xor    r9d,r9d
+  544b17:	45 89 e0             	mov    r8d,r12d
+  544b1a:	48 89 da             	mov    rdx,rbx
+  544b1d:	44 89 ef             	mov    edi,r13d
+  544b20:	81 c6 5d 01 00 00    	add    esi,0x15d
+  544b26:	e8 d5 11 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544b2b:	48 8b 05 ce 7c 38 00 	mov    rax,QWORD PTR [rip+0x387cce]        # 8cc800 <curPlayer>
+  544b32:	48 89 df             	mov    rdi,rbx
+  544b35:	be 28 3a 64 00       	mov    esi,0x643a28
+  544b3a:	8b 90 dc 02 00 00    	mov    edx,DWORD PTR [rax+0x2dc]
+  544b40:	31 c0                	xor    eax,eax
+  544b42:	e8 79 0f ec ff       	call   405ac0 <sprintf@plt>
+  544b47:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544b4b:	48 8b 0d ee 48 38 00 	mov    rcx,QWORD PTR [rip+0x3848ee]        # 8c9440 <tinyFont>
+  544b52:	45 31 c9             	xor    r9d,r9d
+  544b55:	45 89 e0             	mov    r8d,r12d
+  544b58:	48 89 da             	mov    rdx,rbx
+  544b5b:	44 89 ef             	mov    edi,r13d
+  544b5e:	81 c6 6f 01 00 00    	add    esi,0x16f
+  544b64:	e8 97 11 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544b69:	48 8b 05 90 7c 38 00 	mov    rax,QWORD PTR [rip+0x387c90]        # 8cc800 <curPlayer>
+  544b70:	48 89 df             	mov    rdi,rbx
+  544b73:	be 28 3a 64 00       	mov    esi,0x643a28
+  544b78:	8b 90 e0 02 00 00    	mov    edx,DWORD PTR [rax+0x2e0]
+  544b7e:	31 c0                	xor    eax,eax
+  544b80:	e8 3b 0f ec ff       	call   405ac0 <sprintf@plt>
+  544b85:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544b89:	48 8b 0d b0 48 38 00 	mov    rcx,QWORD PTR [rip+0x3848b0]        # 8c9440 <tinyFont>
+  544b90:	45 31 c9             	xor    r9d,r9d
+  544b93:	45 89 e0             	mov    r8d,r12d
+  544b96:	48 89 da             	mov    rdx,rbx
+  544b99:	44 89 ef             	mov    edi,r13d
+  544b9c:	81 c6 81 01 00 00    	add    esi,0x181
+  544ba2:	e8 59 11 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544ba7:	48 8b 05 52 7c 38 00 	mov    rax,QWORD PTR [rip+0x387c52]        # 8cc800 <curPlayer>
+  544bae:	48 89 df             	mov    rdi,rbx
+  544bb1:	be 28 3a 64 00       	mov    esi,0x643a28
+  544bb6:	8b 90 e8 02 00 00    	mov    edx,DWORD PTR [rax+0x2e8]
+  544bbc:	31 c0                	xor    eax,eax
+  544bbe:	e8 fd 0e ec ff       	call   405ac0 <sprintf@plt>
+  544bc3:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544bc7:	48 8b 0d 72 48 38 00 	mov    rcx,QWORD PTR [rip+0x384872]        # 8c9440 <tinyFont>
+  544bce:	45 31 c9             	xor    r9d,r9d
+  544bd1:	45 89 e0             	mov    r8d,r12d
+  544bd4:	48 89 da             	mov    rdx,rbx
+  544bd7:	44 89 ef             	mov    edi,r13d
+  544bda:	81 c6 93 01 00 00    	add    esi,0x193
+  544be0:	e8 1b 11 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544be5:	48 8b 05 14 7c 38 00 	mov    rax,QWORD PTR [rip+0x387c14]        # 8cc800 <curPlayer>
+  544bec:	48 89 df             	mov    rdi,rbx
+  544bef:	be 28 3a 64 00       	mov    esi,0x643a28
+  544bf4:	8b 90 e4 02 00 00    	mov    edx,DWORD PTR [rax+0x2e4]
+  544bfa:	31 c0                	xor    eax,eax
+  544bfc:	e8 bf 0e ec ff       	call   405ac0 <sprintf@plt>
+  544c01:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  544c05:	48 8b 0d 34 48 38 00 	mov    rcx,QWORD PTR [rip+0x384834]        # 8c9440 <tinyFont>
+  544c0c:	45 89 e0             	mov    r8d,r12d
+  544c0f:	48 89 da             	mov    rdx,rbx
+  544c12:	44 89 ef             	mov    edi,r13d
+  544c15:	81 c6 a5 01 00 00    	add    esi,0x1a5
+  544c1b:	45 31 c9             	xor    r9d,r9d
+  544c1e:	e8 dd 10 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544c23:	48 8b 05 d6 7b 38 00 	mov    rax,QWORD PTR [rip+0x387bd6]        # 8cc800 <curPlayer>
+  544c2a:	48 89 df             	mov    rdi,rbx
+  544c2d:	be 28 3a 64 00       	mov    esi,0x643a28
+  544c32:	8b 90 40 02 00 00    	mov    edx,DWORD PTR [rax+0x240]
+  544c38:	31 c0                	xor    eax,eax
+  544c3a:	e8 81 0e ec ff       	call   405ac0 <sprintf@plt>
+  544c3f:	44 8b 74 24 10       	mov    r14d,DWORD PTR [rsp+0x10]
+  544c44:	44 8b 6c 24 20       	mov    r13d,DWORD PTR [rsp+0x20]
+  544c49:	45 31 c9             	xor    r9d,r9d
+  544c4c:	48 8b 0d ed 47 38 00 	mov    rcx,QWORD PTR [rip+0x3847ed]        # 8c9440 <tinyFont>
+  544c53:	45 89 e0             	mov    r8d,r12d
+  544c56:	48 89 da             	mov    rdx,rbx
+  544c59:	41 81 c5 b3 00 00 00 	add    r13d,0xb3
+  544c60:	41 81 c6 48 01 00 00 	add    r14d,0x148
+  544c67:	44 89 ef             	mov    edi,r13d
+  544c6a:	44 89 f6             	mov    esi,r14d
+  544c6d:	e8 8e 10 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544c72:	48 8b 05 87 7b 38 00 	mov    rax,QWORD PTR [rip+0x387b87]        # 8cc800 <curPlayer>
+  544c79:	48 89 df             	mov    rdi,rbx
+  544c7c:	be 28 3a 64 00       	mov    esi,0x643a28
+  544c81:	8b 90 48 02 00 00    	mov    edx,DWORD PTR [rax+0x248]
+  544c87:	31 c0                	xor    eax,eax
+  544c89:	e8 32 0e ec ff       	call   405ac0 <sprintf@plt>
+  544c8e:	44 8b 7c 24 10       	mov    r15d,DWORD PTR [rsp+0x10]
+  544c93:	48 8b 0d a6 47 38 00 	mov    rcx,QWORD PTR [rip+0x3847a6]        # 8c9440 <tinyFont>
+  544c9a:	45 31 c9             	xor    r9d,r9d
+  544c9d:	45 89 e0             	mov    r8d,r12d
+  544ca0:	48 89 da             	mov    rdx,rbx
+  544ca3:	44 89 ef             	mov    edi,r13d
+  544ca6:	41 81 c7 5a 01 00 00 	add    r15d,0x15a
+  544cad:	44 89 fe             	mov    esi,r15d
+  544cb0:	e8 4b 10 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544cb5:	48 8b 05 44 7b 38 00 	mov    rax,QWORD PTR [rip+0x387b44]        # 8cc800 <curPlayer>
+  544cbc:	48 89 df             	mov    rdi,rbx
+  544cbf:	be 28 3a 64 00       	mov    esi,0x643a28
+  544cc4:	8b 90 58 02 00 00    	mov    edx,DWORD PTR [rax+0x258]
+  544cca:	31 c0                	xor    eax,eax
+  544ccc:	e8 ef 0d ec ff       	call   405ac0 <sprintf@plt>
+  544cd1:	8b 4c 24 10          	mov    ecx,DWORD PTR [rsp+0x10]
+  544cd5:	45 31 c9             	xor    r9d,r9d
+  544cd8:	45 89 e0             	mov    r8d,r12d
+  544cdb:	48 89 da             	mov    rdx,rbx
+  544cde:	44 89 ef             	mov    edi,r13d
+  544ce1:	81 c1 6c 01 00 00    	add    ecx,0x16c
+  544ce7:	89 4c 24 0c          	mov    DWORD PTR [rsp+0xc],ecx
+  544ceb:	48 8b 0d 4e 47 38 00 	mov    rcx,QWORD PTR [rip+0x38474e]        # 8c9440 <tinyFont>
+  544cf2:	8b 74 24 0c          	mov    esi,DWORD PTR [rsp+0xc]
+  544cf6:	e8 05 10 fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544cfb:	48 8b 05 fe 7a 38 00 	mov    rax,QWORD PTR [rip+0x387afe]        # 8cc800 <curPlayer>
+  544d02:	48 89 df             	mov    rdi,rbx
+  544d05:	be 28 3a 64 00       	mov    esi,0x643a28
+  544d0a:	8b 90 44 02 00 00    	mov    edx,DWORD PTR [rax+0x244]
+  544d10:	31 c0                	xor    eax,eax
+  544d12:	e8 a9 0d ec ff       	call   405ac0 <sprintf@plt>
+  544d17:	8b 44 24 10          	mov    eax,DWORD PTR [rsp+0x10]
+  544d1b:	48 8b 0d 1e 47 38 00 	mov    rcx,QWORD PTR [rip+0x38471e]        # 8c9440 <tinyFont>
+  544d22:	45 31 c9             	xor    r9d,r9d
+  544d25:	45 89 e0             	mov    r8d,r12d
+  544d28:	48 89 da             	mov    rdx,rbx
+  544d2b:	44 89 ef             	mov    edi,r13d
+  544d2e:	05 7e 01 00 00       	add    eax,0x17e
+  544d33:	89 c6                	mov    esi,eax
+  544d35:	89 44 24 14          	mov    DWORD PTR [rsp+0x14],eax
+  544d39:	e8 c2 0f fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544d3e:	48 8b 05 bb 7a 38 00 	mov    rax,QWORD PTR [rip+0x387abb]        # 8cc800 <curPlayer>
+  544d45:	48 89 df             	mov    rdi,rbx
+  544d48:	be 28 3a 64 00       	mov    esi,0x643a28
+  544d4d:	8b 90 4c 02 00 00    	mov    edx,DWORD PTR [rax+0x24c]
+  544d53:	31 c0                	xor    eax,eax
+  544d55:	e8 66 0d ec ff       	call   405ac0 <sprintf@plt>
+  544d5a:	8b 54 24 10          	mov    edx,DWORD PTR [rsp+0x10]
+  544d5e:	48 8b 0d db 46 38 00 	mov    rcx,QWORD PTR [rip+0x3846db]        # 8c9440 <tinyFont>
+  544d65:	45 31 c9             	xor    r9d,r9d
+  544d68:	45 89 e0             	mov    r8d,r12d
+  544d6b:	44 89 ef             	mov    edi,r13d
+  544d6e:	81 c2 90 01 00 00    	add    edx,0x190
+  544d74:	89 54 24 24          	mov    DWORD PTR [rsp+0x24],edx
+  544d78:	8b 74 24 24          	mov    esi,DWORD PTR [rsp+0x24]
+  544d7c:	48 89 da             	mov    rdx,rbx
+  544d7f:	e8 7c 0f fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544d84:	48 8b 05 75 7a 38 00 	mov    rax,QWORD PTR [rip+0x387a75]        # 8cc800 <curPlayer>
+  544d8b:	48 89 df             	mov    rdi,rbx
+  544d8e:	be 28 3a 64 00       	mov    esi,0x643a28
+  544d93:	8b 90 64 02 00 00    	mov    edx,DWORD PTR [rax+0x264]
+  544d99:	31 c0                	xor    eax,eax
+  544d9b:	e8 20 0d ec ff       	call   405ac0 <sprintf@plt>
+  544da0:	8b 4c 24 10          	mov    ecx,DWORD PTR [rsp+0x10]
+  544da4:	45 31 c9             	xor    r9d,r9d
+  544da7:	45 89 e0             	mov    r8d,r12d
+  544daa:	48 89 da             	mov    rdx,rbx
+  544dad:	44 89 ef             	mov    edi,r13d
+  544db0:	81 c1 a2 01 00 00    	add    ecx,0x1a2
+  544db6:	89 4c 24 2c          	mov    DWORD PTR [rsp+0x2c],ecx
+  544dba:	48 8b 0d 7f 46 38 00 	mov    rcx,QWORD PTR [rip+0x38467f]        # 8c9440 <tinyFont>
+  544dc1:	8b 74 24 2c          	mov    esi,DWORD PTR [rsp+0x2c]
+  544dc5:	e8 36 0f fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544dca:	48 8b 05 2f 7a 38 00 	mov    rax,QWORD PTR [rip+0x387a2f]        # 8cc800 <curPlayer>
+  544dd1:	48 89 df             	mov    rdi,rbx
+  544dd4:	be 28 3a 64 00       	mov    esi,0x643a28
+  544dd9:	8b 90 60 02 00 00    	mov    edx,DWORD PTR [rax+0x260]
+  544ddf:	31 c0                	xor    eax,eax
+  544de1:	e8 da 0c ec ff       	call   405ac0 <sprintf@plt>
+  544de6:	44 8b 6c 24 20       	mov    r13d,DWORD PTR [rsp+0x20]
+  544deb:	48 8b 0d 4e 46 38 00 	mov    rcx,QWORD PTR [rip+0x38464e]        # 8c9440 <tinyFont>
+  544df2:	45 31 c9             	xor    r9d,r9d
+  544df5:	45 89 e0             	mov    r8d,r12d
+  544df8:	48 89 da             	mov    rdx,rbx
+  544dfb:	44 89 f6             	mov    esi,r14d
+  544dfe:	41 81 c5 e1 00 00 00 	add    r13d,0xe1
+  544e05:	44 89 ef             	mov    edi,r13d
+  544e08:	e8 f3 0e fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544e0d:	48 8b 05 ec 79 38 00 	mov    rax,QWORD PTR [rip+0x3879ec]        # 8cc800 <curPlayer>
+  544e14:	48 89 df             	mov    rdi,rbx
+  544e17:	be 28 3a 64 00       	mov    esi,0x643a28
+  544e1c:	8b 90 54 02 00 00    	mov    edx,DWORD PTR [rax+0x254]
+  544e22:	31 c0                	xor    eax,eax
+  544e24:	e8 97 0c ec ff       	call   405ac0 <sprintf@plt>
+  544e29:	48 8b 0d 10 46 38 00 	mov    rcx,QWORD PTR [rip+0x384610]        # 8c9440 <tinyFont>
+  544e30:	45 31 c9             	xor    r9d,r9d
+  544e33:	45 89 e0             	mov    r8d,r12d
+  544e36:	48 89 da             	mov    rdx,rbx
+  544e39:	44 89 ef             	mov    edi,r13d
+  544e3c:	44 89 fe             	mov    esi,r15d
+  544e3f:	e8 bc 0e fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544e44:	48 8b 05 b5 79 38 00 	mov    rax,QWORD PTR [rip+0x3879b5]        # 8cc800 <curPlayer>
+  544e4b:	48 89 df             	mov    rdi,rbx
+  544e4e:	be 28 3a 64 00       	mov    esi,0x643a28
+  544e53:	8b 90 50 02 00 00    	mov    edx,DWORD PTR [rax+0x250]
+  544e59:	31 c0                	xor    eax,eax
+  544e5b:	e8 60 0c ec ff       	call   405ac0 <sprintf@plt>
+  544e60:	48 8b 0d d9 45 38 00 	mov    rcx,QWORD PTR [rip+0x3845d9]        # 8c9440 <tinyFont>
+  544e67:	8b 74 24 0c          	mov    esi,DWORD PTR [rsp+0xc]
+  544e6b:	45 31 c9             	xor    r9d,r9d
+  544e6e:	45 89 e0             	mov    r8d,r12d
+  544e71:	48 89 da             	mov    rdx,rbx
+  544e74:	44 89 ef             	mov    edi,r13d
+  544e77:	e8 84 0e fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544e7c:	48 8b 05 7d 79 38 00 	mov    rax,QWORD PTR [rip+0x38797d]        # 8cc800 <curPlayer>
+  544e83:	48 89 df             	mov    rdi,rbx
+  544e86:	be 28 3a 64 00       	mov    esi,0x643a28
+  544e8b:	8b 90 5c 02 00 00    	mov    edx,DWORD PTR [rax+0x25c]
+  544e91:	31 c0                	xor    eax,eax
+  544e93:	e8 28 0c ec ff       	call   405ac0 <sprintf@plt>
+  544e98:	48 8b 0d a1 45 38 00 	mov    rcx,QWORD PTR [rip+0x3845a1]        # 8c9440 <tinyFont>
+  544e9f:	8b 74 24 14          	mov    esi,DWORD PTR [rsp+0x14]
+  544ea3:	45 31 c9             	xor    r9d,r9d
+  544ea6:	45 89 e0             	mov    r8d,r12d
+  544ea9:	48 89 da             	mov    rdx,rbx
+  544eac:	44 89 ef             	mov    edi,r13d
+  544eaf:	e8 4c 0e fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544eb4:	48 8b 05 45 79 38 00 	mov    rax,QWORD PTR [rip+0x387945]        # 8cc800 <curPlayer>
+  544ebb:	48 89 df             	mov    rdi,rbx
+  544ebe:	be 28 3a 64 00       	mov    esi,0x643a28
+  544ec3:	8b 90 68 02 00 00    	mov    edx,DWORD PTR [rax+0x268]
+  544ec9:	31 c0                	xor    eax,eax
+  544ecb:	e8 f0 0b ec ff       	call   405ac0 <sprintf@plt>
+  544ed0:	48 8b 0d 69 45 38 00 	mov    rcx,QWORD PTR [rip+0x384569]        # 8c9440 <tinyFont>
+  544ed7:	8b 74 24 24          	mov    esi,DWORD PTR [rsp+0x24]
+  544edb:	45 31 c9             	xor    r9d,r9d
+  544ede:	45 89 e0             	mov    r8d,r12d
+  544ee1:	48 89 da             	mov    rdx,rbx
+  544ee4:	44 89 ef             	mov    edi,r13d
+  544ee7:	e8 14 0e fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544eec:	48 8b 05 0d 79 38 00 	mov    rax,QWORD PTR [rip+0x38790d]        # 8cc800 <curPlayer>
+  544ef3:	48 89 df             	mov    rdi,rbx
+  544ef6:	be 28 3a 64 00       	mov    esi,0x643a28
+  544efb:	8b 90 80 02 00 00    	mov    edx,DWORD PTR [rax+0x280]
+  544f01:	31 c0                	xor    eax,eax
+  544f03:	e8 b8 0b ec ff       	call   405ac0 <sprintf@plt>
+  544f08:	48 8b 0d 31 45 38 00 	mov    rcx,QWORD PTR [rip+0x384531]        # 8c9440 <tinyFont>
+  544f0f:	8b 74 24 2c          	mov    esi,DWORD PTR [rsp+0x2c]
+  544f13:	45 31 c9             	xor    r9d,r9d
+  544f16:	45 89 e0             	mov    r8d,r12d
+  544f19:	48 89 da             	mov    rdx,rbx
+  544f1c:	44 89 ef             	mov    edi,r13d
+  544f1f:	e8 dc 0d fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544f24:	48 8b 05 d5 78 38 00 	mov    rax,QWORD PTR [rip+0x3878d5]        # 8cc800 <curPlayer>
+  544f2b:	48 89 df             	mov    rdi,rbx
+  544f2e:	be 28 3a 64 00       	mov    esi,0x643a28
+  544f33:	8b 90 7c 02 00 00    	mov    edx,DWORD PTR [rax+0x27c]
+  544f39:	31 c0                	xor    eax,eax
+  544f3b:	e8 80 0b ec ff       	call   405ac0 <sprintf@plt>
+  544f40:	44 8b 6c 24 20       	mov    r13d,DWORD PTR [rsp+0x20]
+  544f45:	48 8b 0d f4 44 38 00 	mov    rcx,QWORD PTR [rip+0x3844f4]        # 8c9440 <tinyFont>
+  544f4c:	45 31 c9             	xor    r9d,r9d
+  544f4f:	45 89 e0             	mov    r8d,r12d
+  544f52:	48 89 da             	mov    rdx,rbx
+  544f55:	44 89 f6             	mov    esi,r14d
+  544f58:	41 81 c5 0f 01 00 00 	add    r13d,0x10f
+  544f5f:	44 89 ef             	mov    edi,r13d
+  544f62:	e8 99 0d fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544f67:	48 8b 05 92 78 38 00 	mov    rax,QWORD PTR [rip+0x387892]        # 8cc800 <curPlayer>
+  544f6e:	48 89 df             	mov    rdi,rbx
+  544f71:	be 28 3a 64 00       	mov    esi,0x643a28
+  544f76:	8b 90 78 02 00 00    	mov    edx,DWORD PTR [rax+0x278]
+  544f7c:	31 c0                	xor    eax,eax
+  544f7e:	e8 3d 0b ec ff       	call   405ac0 <sprintf@plt>
+  544f83:	48 8b 0d b6 44 38 00 	mov    rcx,QWORD PTR [rip+0x3844b6]        # 8c9440 <tinyFont>
+  544f8a:	45 31 c9             	xor    r9d,r9d
+  544f8d:	45 89 e0             	mov    r8d,r12d
+  544f90:	48 89 da             	mov    rdx,rbx
+  544f93:	44 89 ef             	mov    edi,r13d
+  544f96:	44 89 fe             	mov    esi,r15d
+  544f99:	e8 62 0d fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544f9e:	48 8b 05 5b 78 38 00 	mov    rax,QWORD PTR [rip+0x38785b]        # 8cc800 <curPlayer>
+  544fa5:	48 89 df             	mov    rdi,rbx
+  544fa8:	be 28 3a 64 00       	mov    esi,0x643a28
+  544fad:	8b 90 94 02 00 00    	mov    edx,DWORD PTR [rax+0x294]
+  544fb3:	31 c0                	xor    eax,eax
+  544fb5:	e8 06 0b ec ff       	call   405ac0 <sprintf@plt>
+  544fba:	48 8b 0d 7f 44 38 00 	mov    rcx,QWORD PTR [rip+0x38447f]        # 8c9440 <tinyFont>
+  544fc1:	8b 74 24 0c          	mov    esi,DWORD PTR [rsp+0xc]
+  544fc5:	45 31 c9             	xor    r9d,r9d
+  544fc8:	45 89 e0             	mov    r8d,r12d
+  544fcb:	48 89 da             	mov    rdx,rbx
+  544fce:	44 89 ef             	mov    edi,r13d
+  544fd1:	e8 2a 0d fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  544fd6:	48 8b 05 23 78 38 00 	mov    rax,QWORD PTR [rip+0x387823]        # 8cc800 <curPlayer>
+  544fdd:	48 89 df             	mov    rdi,rbx
+  544fe0:	be 28 3a 64 00       	mov    esi,0x643a28
+  544fe5:	8b 90 84 02 00 00    	mov    edx,DWORD PTR [rax+0x284]
+  544feb:	31 c0                	xor    eax,eax
+  544fed:	e8 ce 0a ec ff       	call   405ac0 <sprintf@plt>
+  544ff2:	48 8b 0d 47 44 38 00 	mov    rcx,QWORD PTR [rip+0x384447]        # 8c9440 <tinyFont>
+  544ff9:	8b 74 24 14          	mov    esi,DWORD PTR [rsp+0x14]
+  544ffd:	45 31 c9             	xor    r9d,r9d
+  545000:	45 89 e0             	mov    r8d,r12d
+  545003:	48 89 da             	mov    rdx,rbx
+  545006:	44 89 ef             	mov    edi,r13d
+  545009:	e8 f2 0c fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  54500e:	48 8b 05 eb 77 38 00 	mov    rax,QWORD PTR [rip+0x3877eb]        # 8cc800 <curPlayer>
+  545015:	48 89 df             	mov    rdi,rbx
+  545018:	be 28 3a 64 00       	mov    esi,0x643a28
+  54501d:	8b 90 8c 02 00 00    	mov    edx,DWORD PTR [rax+0x28c]
+  545023:	31 c0                	xor    eax,eax
+  545025:	e8 96 0a ec ff       	call   405ac0 <sprintf@plt>
+  54502a:	48 8b 0d 0f 44 38 00 	mov    rcx,QWORD PTR [rip+0x38440f]        # 8c9440 <tinyFont>
+  545031:	8b 74 24 24          	mov    esi,DWORD PTR [rsp+0x24]
+  545035:	45 31 c9             	xor    r9d,r9d
+  545038:	45 89 e0             	mov    r8d,r12d
+  54503b:	48 89 da             	mov    rdx,rbx
+  54503e:	44 89 ef             	mov    edi,r13d
+  545041:	e8 ba 0c fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  545046:	48 8b 05 b3 77 38 00 	mov    rax,QWORD PTR [rip+0x3877b3]        # 8cc800 <curPlayer>
+  54504d:	48 89 df             	mov    rdi,rbx
+  545050:	be 28 3a 64 00       	mov    esi,0x643a28
+  545055:	8b 90 88 02 00 00    	mov    edx,DWORD PTR [rax+0x288]
+  54505b:	31 c0                	xor    eax,eax
+  54505d:	e8 5e 0a ec ff       	call   405ac0 <sprintf@plt>
+  545062:	48 8b 0d d7 43 38 00 	mov    rcx,QWORD PTR [rip+0x3843d7]        # 8c9440 <tinyFont>
+  545069:	8b 74 24 2c          	mov    esi,DWORD PTR [rsp+0x2c]
+  54506d:	45 31 c9             	xor    r9d,r9d
+  545070:	45 89 e0             	mov    r8d,r12d
+  545073:	48 89 da             	mov    rdx,rbx
+  545076:	44 89 ef             	mov    edi,r13d
+  545079:	e8 82 0c fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  54507e:	48 8b 05 7b 77 38 00 	mov    rax,QWORD PTR [rip+0x38777b]        # 8cc800 <curPlayer>
+  545085:	48 89 df             	mov    rdi,rbx
+  545088:	be ec 3a 64 00       	mov    esi,0x643aec
+  54508d:	8b 88 38 02 00 00    	mov    ecx,DWORD PTR [rax+0x238]
+  545093:	8b 90 50 01 00 00    	mov    edx,DWORD PTR [rax+0x150]
+  545099:	31 c0                	xor    eax,eax
+  54509b:	e8 20 0a ec ff       	call   405ac0 <sprintf@plt>
+  5450a0:	44 8b 6c 24 10       	mov    r13d,DWORD PTR [rsp+0x10]
+  5450a5:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  5450a9:	45 31 c9             	xor    r9d,r9d
+  5450ac:	48 8b 0d 8d 43 38 00 	mov    rcx,QWORD PTR [rip+0x38438d]        # 8c9440 <tinyFont>
+  5450b3:	45 89 e0             	mov    r8d,r12d
+  5450b6:	48 89 da             	mov    rdx,rbx
+  5450b9:	41 81 c5 be 01 00 00 	add    r13d,0x1be
+  5450c0:	83 c7 7d             	add    edi,0x7d
+  5450c3:	44 89 ee             	mov    esi,r13d
+  5450c6:	e8 35 0c fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  5450cb:	48 8b 05 2e 77 38 00 	mov    rax,QWORD PTR [rip+0x38772e]        # 8cc800 <curPlayer>
+  5450d2:	48 89 df             	mov    rdi,rbx
+  5450d5:	be ec 3a 64 00       	mov    esi,0x643aec
+  5450da:	8b 88 3c 02 00 00    	mov    ecx,DWORD PTR [rax+0x23c]
+  5450e0:	8b 90 54 01 00 00    	mov    edx,DWORD PTR [rax+0x154]
+  5450e6:	31 c0                	xor    eax,eax
+  5450e8:	e8 d3 09 ec ff       	call   405ac0 <sprintf@plt>
+  5450ed:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  5450f1:	48 8b 0d 48 43 38 00 	mov    rcx,QWORD PTR [rip+0x384348]        # 8c9440 <tinyFont>
+  5450f8:	45 31 c9             	xor    r9d,r9d
+  5450fb:	45 89 e0             	mov    r8d,r12d
+  5450fe:	48 89 da             	mov    rdx,rbx
+  545101:	44 89 ee             	mov    esi,r13d
+  545104:	81 c7 ed 00 00 00    	add    edi,0xed
+  54510a:	e8 f1 0b fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  54510f:	48 8b 05 ea 76 38 00 	mov    rax,QWORD PTR [rip+0x3876ea]        # 8cc800 <curPlayer>
+  545116:	48 89 df             	mov    rdi,rbx
+  545119:	be 28 3a 64 00       	mov    esi,0x643a28
+  54511e:	8b 90 6c 02 00 00    	mov    edx,DWORD PTR [rax+0x26c]
+  545124:	31 c0                	xor    eax,eax
+  545126:	e8 95 09 ec ff       	call   405ac0 <sprintf@plt>
+  54512b:	44 8b 6c 24 10       	mov    r13d,DWORD PTR [rsp+0x10]
+  545130:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  545134:	45 31 c9             	xor    r9d,r9d
+  545137:	48 8b 0d 02 43 38 00 	mov    rcx,QWORD PTR [rip+0x384302]        # 8c9440 <tinyFont>
+  54513e:	45 89 e0             	mov    r8d,r12d
+  545141:	48 89 da             	mov    rdx,rbx
+  545144:	41 81 c5 d0 01 00 00 	add    r13d,0x1d0
+  54514b:	81 c7 89 00 00 00    	add    edi,0x89
+  545151:	44 89 ee             	mov    esi,r13d
+  545154:	e8 a7 0b fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  545159:	48 8b 05 a0 76 38 00 	mov    rax,QWORD PTR [rip+0x3876a0]        # 8cc800 <curPlayer>
+  545160:	48 89 df             	mov    rdi,rbx
+  545163:	be 28 3a 64 00       	mov    esi,0x643a28
+  545168:	8b 90 70 02 00 00    	mov    edx,DWORD PTR [rax+0x270]
+  54516e:	31 c0                	xor    eax,eax
+  545170:	e8 4b 09 ec ff       	call   405ac0 <sprintf@plt>
+  545175:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  545179:	48 8b 0d c0 42 38 00 	mov    rcx,QWORD PTR [rip+0x3842c0]        # 8c9440 <tinyFont>
+  545180:	45 31 c9             	xor    r9d,r9d
+  545183:	45 89 e0             	mov    r8d,r12d
+  545186:	48 89 da             	mov    rdx,rbx
+  545189:	44 89 ee             	mov    esi,r13d
+  54518c:	81 c7 f9 00 00 00    	add    edi,0xf9
+  545192:	e8 69 0b fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  545197:	48 8b 05 62 76 38 00 	mov    rax,QWORD PTR [rip+0x387662]        # 8cc800 <curPlayer>
+  54519e:	48 89 df             	mov    rdi,rbx
+  5451a1:	be 28 3a 64 00       	mov    esi,0x643a28
+  5451a6:	8b 90 94 03 00 00    	mov    edx,DWORD PTR [rax+0x394]
+  5451ac:	31 c0                	xor    eax,eax
+  5451ae:	83 c2 01             	add    edx,0x1
+  5451b1:	e8 0a 09 ec ff       	call   405ac0 <sprintf@plt>
+  5451b6:	8b 74 24 10          	mov    esi,DWORD PTR [rsp+0x10]
+  5451ba:	8b 7c 24 20          	mov    edi,DWORD PTR [rsp+0x20]
+  5451be:	45 31 c9             	xor    r9d,r9d
+  5451c1:	48 8b 0d 78 42 38 00 	mov    rcx,QWORD PTR [rip+0x384278]        # 8c9440 <tinyFont>
+  5451c8:	48 89 da             	mov    rdx,rbx
+  5451cb:	45 89 e0             	mov    r8d,r12d
+  5451ce:	81 c6 2f 01 00 00    	add    esi,0x12f
+  5451d4:	83 c7 28             	add    edi,0x28
+  5451d7:	e8 24 0b fc ff       	call   505d00 <_Z22PrintTextCentered_FontiiPKcP9_TTF_Font9SDL_ColorP11SDL_Surface>
+  5451dc:	bf 81 5e 65 00       	mov    edi,0x655e81
+  5451e1:	e8 ba 5b fb ff       	call   4fada0 <_Z21GetQuestionMarkBlocksPKc>
+  5451e6:	48 8b 18             	mov    rbx,QWORD PTR [rax]
+  5451e9:	49 89 c5             	mov    r13,rax
+  5451ec:	48 39 d8             	cmp    rax,rbx
+  5451ef:	0f 84 2b 01 00 00    	je     545320 <_Z9DrawEquipii+0x1670>
+  5451f5:	4c 8d a4 24 10 02 00 	lea    r12,[rsp+0x210]
+  5451fc:	00 
+  5451fd:	eb 34                	jmp    545233 <_Z9DrawEquipii+0x1583>
+  5451ff:	90                   	nop
+  545200:	39 ce                	cmp    esi,ecx
+  545202:	0f 8f 87 00 00 00    	jg     54528f <_Z9DrawEquipii+0x15df>
+  545208:	98                   	cwde
+  545209:	8d 48 0e             	lea    ecx,[rax+0xe]
+  54520c:	44 39 c1             	cmp    ecx,r8d
+  54520f:	7c 7e                	jl     54528f <_Z9DrawEquipii+0x15df>
+  545211:	44 39 c0             	cmp    eax,r8d
+  545214:	7f 79                	jg     54528f <_Z9DrawEquipii+0x15df>
+  545216:	48 8b 3d 2b 77 38 00 	mov    rdi,QWORD PTR [rip+0x38772b]        # 8cc948 <questionMarkBlock+0x8>
+  54521d:	31 f6                	xor    esi,esi
+  54521f:	4c 89 e1             	mov    rcx,r12
+  545222:	e8 49 08 ec ff       	call   405a70 <SDL_UpperBlit@plt>
+  545227:	48 8b 1b             	mov    rbx,QWORD PTR [rbx]
+  54522a:	49 39 dd             	cmp    r13,rbx
+  54522d:	0f 84 ed 00 00 00    	je     545320 <_Z9DrawEquipii+0x1670>
+  545233:	8b 73 20             	mov    esi,DWORD PTR [rbx+0x20]
+  545236:	66 03 35 63 13 38 00 	add    si,WORD PTR [rip+0x381363]        # 8c65a0 <curEquipOffsetX>
+  54523d:	8b 8c 24 40 02 00 00 	mov    ecx,DWORD PTR [rsp+0x240]
+  545244:	48 8b 15 8d 34 38 00 	mov    rdx,QWORD PTR [rip+0x38348d]        # 8c86d8 <screen>
+  54524b:	44 8b 84 24 30 02 00 	mov    r8d,DWORD PTR [rsp+0x230]
+  545252:	00 
+  545253:	66 89 b4 24 10 02 00 	mov    WORD PTR [rsp+0x210],si
+  54525a:	00 
+  54525b:	0f bf f6             	movsx  esi,si
+  54525e:	8b 43 24             	mov    eax,DWORD PTR [rbx+0x24]
+  545261:	66 03 05 48 13 38 00 	add    ax,WORD PTR [rip+0x381348]        # 8c65b0 <curEquipOffsetY>
+  545268:	8d 7e 0e             	lea    edi,[rsi+0xe]
+  54526b:	66 c7 84 24 14 02 00 	mov    WORD PTR [rsp+0x214],0xe
+  545272:	00 0e 00 
+  545275:	66 c7 84 24 16 02 00 	mov    WORD PTR [rsp+0x216],0xe
+  54527c:	00 0e 00 
+  54527f:	39 cf                	cmp    edi,ecx
+  545281:	66 89 84 24 12 02 00 	mov    WORD PTR [rsp+0x212],ax
+  545288:	00 
+  545289:	0f 8d 71 ff ff ff    	jge    545200 <_Z9DrawEquipii+0x1550>
+  54528f:	48 8b 3d aa 76 38 00 	mov    rdi,QWORD PTR [rip+0x3876aa]        # 8cc940 <questionMarkBlock>
+  545296:	eb 85                	jmp    54521d <_Z9DrawEquipii+0x156d>
+  545298:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  54529f:	00 
+  5452a0:	4d 85 c0             	test   r8,r8
+  5452a3:	74 45                	je     5452ea <_Z9DrawEquipii+0x163a>
+  5452a5:	31 d2                	xor    edx,edx
+  5452a7:	be 01 00 00 00       	mov    esi,0x1
+  5452ac:	48 63 eb             	movsxd rbp,ebx
+  5452af:	41 8b 84 a8 d8 03 00 	mov    eax,DWORD PTR [r8+rbp*4+0x3d8]
+  5452b6:	00 
+  5452b7:	85 c0                	test   eax,eax
+  5452b9:	7e 04                	jle    5452bf <_Z9DrawEquipii+0x160f>
+  5452bb:	01 c2                	add    edx,eax
+  5452bd:	31 f6                	xor    esi,esi
+  5452bf:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  5452c6:	85 c0                	test   eax,eax
+  5452c8:	7e 04                	jle    5452ce <_Z9DrawEquipii+0x161e>
+  5452ca:	01 c2                	add    edx,eax
+  5452cc:	31 f6                	xor    esi,esi
+  5452ce:	8b 84 a9 98 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x698]
+  5452d5:	85 c0                	test   eax,eax
+  5452d7:	0f 8f 69 f4 ff ff    	jg     544746 <_Z9DrawEquipii+0xa96>
+  5452dd:	85 f6                	test   esi,esi
+  5452df:	0f 84 63 f4 ff ff    	je     544748 <_Z9DrawEquipii+0xa98>
+  5452e5:	83 c3 01             	add    ebx,0x1
+  5452e8:	eb c2                	jmp    5452ac <_Z9DrawEquipii+0x15fc>
+  5452ea:	31 d2                	xor    edx,edx
+  5452ec:	be 01 00 00 00       	mov    esi,0x1
+  5452f1:	48 63 eb             	movsxd rbp,ebx
+  5452f4:	8b 84 a9 a8 00 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0xa8]
+  5452fb:	85 c0                	test   eax,eax
+  5452fd:	7e 04                	jle    545303 <_Z9DrawEquipii+0x1653>
+  5452ff:	01 c2                	add    edx,eax
+  545301:	31 f6                	xor    esi,esi
+  545303:	8b 84 a9 98 06 00 00 	mov    eax,DWORD PTR [rcx+rbp*4+0x698]
+  54530a:	85 c0                	test   eax,eax
+  54530c:	0f 8f 34 f4 ff ff    	jg     544746 <_Z9DrawEquipii+0xa96>
+  545312:	85 f6                	test   esi,esi
+  545314:	0f 84 2e f4 ff ff    	je     544748 <_Z9DrawEquipii+0xa98>
+  54531a:	83 c3 01             	add    ebx,0x1
+  54531d:	eb d2                	jmp    5452f1 <_Z9DrawEquipii+0x1641>
+  54531f:	90                   	nop
+  545320:	80 7c 24 3d 01       	cmp    BYTE PTR [rsp+0x3d],0x1
+  545325:	19 c0                	sbb    eax,eax
+  545327:	83 e0 8d             	and    eax,0xffffff8d
+  54532a:	05 31 01 00 00       	add    eax,0x131
+  54532f:	85 ed                	test   ebp,ebp
+  545331:	89 44 24 10          	mov    DWORD PTR [rsp+0x10],eax
+  545335:	0f 8e 27 05 00 00    	jle    545862 <_Z9DrawEquipii+0x1bb2>
+  54533b:	8b 44 24 30          	mov    eax,DWORD PTR [rsp+0x30]
+  54533f:	48 8b 0d ba 74 38 00 	mov    rcx,QWORD PTR [rip+0x3874ba]        # 8cc800 <curPlayer>
+  545346:	8d 54 2d 00          	lea    edx,[rbp+rbp*1+0x0]
+  54534a:	45 31 ff             	xor    r15d,r15d
+  54534d:	45 31 e4             	xor    r12d,r12d
+  545350:	45 31 ed             	xor    r13d,r13d
+  545353:	89 54 24 0c          	mov    DWORD PTR [rsp+0xc],edx
+  545357:	89 6c 24 14          	mov    DWORD PTR [rsp+0x14],ebp
+  54535b:	83 c0 10             	add    eax,0x10
+  54535e:	48 89 ce             	mov    rsi,rcx
+  545361:	89 44 24 20          	mov    DWORD PTR [rsp+0x20],eax
+  545365:	0f 1f 00             	nop    DWORD PTR [rax]
+  545368:	48 8b b9 d8 09 00 00 	mov    rdi,QWORD PTR [rcx+0x9d8]
+  54536f:	48 8b a9 d0 09 00 00 	mov    rbp,QWORD PTR [rcx+0x9d0]
+  545376:	48 85 ff             	test   rdi,rdi
+  545379:	0f 84 f9 02 00 00    	je     545678 <_Z9DrawEquipii+0x19c8>
+  54537f:	48 85 ed             	test   rbp,rbp
+  545382:	0f 84 1c 01 00 00    	je     5454a4 <_Z9DrawEquipii+0x17f4>
+  545388:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  54538f:	00 
+  545390:	49 63 dc             	movsxd rbx,r12d
+  545393:	31 d2                	xor    edx,edx
+  545395:	48 8d 83 f4 00 00 00 	lea    rax,[rbx+0xf4]
+  54539c:	44 8b b4 99 a8 00 00 	mov    r14d,DWORD PTR [rcx+rbx*4+0xa8]
+  5453a3:	00 
+  5453a4:	44 8b 9c 99 98 06 00 	mov    r11d,DWORD PTR [rcx+rbx*4+0x698]
+  5453ab:	00 
+  5453ac:	83 7c 87 08 00       	cmp    DWORD PTR [rdi+rax*4+0x8],0x0
+  5453b1:	8b 44 85 08          	mov    eax,DWORD PTR [rbp+rax*4+0x8]
+  5453b5:	0f 9e c2             	setle  dl
+  5453b8:	85 c0                	test   eax,eax
+  5453ba:	41 0f 4f d5          	cmovg  edx,r13d
+  5453be:	45 85 f6             	test   r14d,r14d
+  5453c1:	41 0f 4f d5          	cmovg  edx,r13d
+  5453c5:	45 85 db             	test   r11d,r11d
+  5453c8:	0f 8e 92 02 00 00    	jle    545660 <_Z9DrawEquipii+0x19b0>
+  5453ce:	41 83 fc 0f          	cmp    r12d,0xf
+  5453d2:	0f 8f fe 00 00 00    	jg     5454d6 <_Z9DrawEquipii+0x1826>
+  5453d8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  5453df:	00 
+  5453e0:	8b 44 24 10          	mov    eax,DWORD PTR [rsp+0x10]
+  5453e4:	8b ac 24 30 02 00 00 	mov    ebp,DWORD PTR [rsp+0x230]
+  5453eb:	89 c2                	mov    edx,eax
+  5453ed:	c1 fa 1f             	sar    edx,0x1f
+  5453f0:	f7 7c 24 0c          	idiv   DWORD PTR [rsp+0xc]
+  5453f4:	8b 94 24 40 02 00 00 	mov    edx,DWORD PTR [rsp+0x240]
+  5453fb:	01 c0                	add    eax,eax
+  5453fd:	41 0f af c7          	imul   eax,r15d
+  545401:	66 03 44 24 1c       	add    ax,WORD PTR [rsp+0x1c]
+  545406:	98                   	cwde
+  545407:	8d 78 20             	lea    edi,[rax+0x20]
+  54540a:	39 d7                	cmp    edi,edx
+  54540c:	7c 6c                	jl     54547a <_Z9DrawEquipii+0x17ca>
+  54540e:	39 d0                	cmp    eax,edx
+  545410:	7f 68                	jg     54547a <_Z9DrawEquipii+0x17ca>
+  545412:	39 6c 24 20          	cmp    DWORD PTR [rsp+0x20],ebp
+  545416:	7c 62                	jl     54547a <_Z9DrawEquipii+0x17ca>
+  545418:	3b 6c 24 30          	cmp    ebp,DWORD PTR [rsp+0x30]
+  54541c:	7c 5c                	jl     54547a <_Z9DrawEquipii+0x17ca>
+  54541e:	bf f5 5f 65 00       	mov    edi,0x655ff5
+  545423:	e8 a8 5e fb ff       	call   4fb2d0 <_Z14GetTooltipInfoPKc>
+  545428:	4c 8b 30             	mov    r14,QWORD PTR [rax]
+  54542b:	48 89 c5             	mov    rbp,rax
+  54542e:	4c 39 f0             	cmp    rax,r14
+  545431:	75 0d                	jne    545440 <_Z9DrawEquipii+0x1790>
+  545433:	eb 3b                	jmp    545470 <_Z9DrawEquipii+0x17c0>
+  545435:	0f 1f 00             	nop    DWORD PTR [rax]
+  545438:	4d 8b 36             	mov    r14,QWORD PTR [r14]
+  54543b:	4c 39 f5             	cmp    rbp,r14
+  54543e:	74 30                	je     545470 <_Z9DrawEquipii+0x17c0>
+  545440:	48 8b 34 dd 40 5b 8c 	mov    rsi,QWORD PTR [rbx*8+0x8c5b40]
+  545447:	00 
+  545448:	49 8d 7e 10          	lea    rdi,[r14+0x10]
+  54544c:	e8 0f 07 ec ff       	call   405b60 <_ZNKSs7compareEPKc@plt>
+  545451:	85 c0                	test   eax,eax
+  545453:	75 e3                	jne    545438 <_Z9DrawEquipii+0x1788>
+  545455:	49 8b 56 18          	mov    rdx,QWORD PTR [r14+0x18]
+  545459:	48 8b 3c dd 20 65 8c 	mov    rdi,QWORD PTR [rbx*8+0x8c6520]
+  545460:	00 
+  545461:	31 f6                	xor    esi,esi
+  545463:	e8 f8 64 07 00       	call   5bb960 <_Z13RenderTooltipPKcS0_S0_>
+  545468:	4d 8b 36             	mov    r14,QWORD PTR [r14]
+  54546b:	4c 39 f5             	cmp    rbp,r14
+  54546e:	75 d0                	jne    545440 <_Z9DrawEquipii+0x1790>
+  545470:	48 8b 0d 89 73 38 00 	mov    rcx,QWORD PTR [rip+0x387389]        # 8cc800 <curPlayer>
+  545477:	48 89 ce             	mov    rsi,rcx
+  54547a:	41 83 c7 01          	add    r15d,0x1
+  54547e:	44 3b 7c 24 14       	cmp    r15d,DWORD PTR [rsp+0x14]
+  545483:	0f 8d e0 03 00 00    	jge    545869 <_Z9DrawEquipii+0x1bb9>
+  545489:	41 83 c4 01          	add    r12d,0x1
+  54548d:	e9 d6 fe ff ff       	jmp    545368 <_Z9DrawEquipii+0x16b8>
+  545492:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+  545498:	85 c0                	test   eax,eax
+  54549a:	0f 84 2e ff ff ff    	je     5453ce <_Z9DrawEquipii+0x171e>
+  5454a0:	41 83 c4 01          	add    r12d,0x1
+  5454a4:	49 63 dc             	movsxd rbx,r12d
+  5454a7:	31 c0                	xor    eax,eax
+  5454a9:	83 bc 9f d8 03 00 00 	cmp    DWORD PTR [rdi+rbx*4+0x3d8],0x0
+  5454b0:	00 
+  5454b1:	8b ac 99 a8 00 00 00 	mov    ebp,DWORD PTR [rcx+rbx*4+0xa8]
+  5454b8:	8b 94 99 98 06 00 00 	mov    edx,DWORD PTR [rcx+rbx*4+0x698]
+  5454bf:	0f 9e c0             	setle  al
+  5454c2:	85 ed                	test   ebp,ebp
+  5454c4:	41 0f 4f c5          	cmovg  eax,r13d
+  5454c8:	85 d2                	test   edx,edx
+  5454ca:	7e cc                	jle    545498 <_Z9DrawEquipii+0x17e8>
+  5454cc:	41 83 fc 0f          	cmp    r12d,0xf
+  5454d0:	0f 8e 0a ff ff ff    	jle    5453e0 <_Z9DrawEquipii+0x1730>
+  5454d6:	80 7c 24 3e 01       	cmp    BYTE PTR [rsp+0x3e],0x1
+  5454db:	8b 6c 24 18          	mov    ebp,DWORD PTR [rsp+0x18]
+  5454df:	19 d2                	sbb    edx,edx
+  5454e1:	83 e2 8d             	and    edx,0xffffff8d
+  5454e4:	81 c2 31 01 00 00    	add    edx,0x131
+  5454ea:	85 ed                	test   ebp,ebp
+  5454ec:	89 54 24 10          	mov    DWORD PTR [rsp+0x10],edx
+  5454f0:	0f 8e 0f 02 00 00    	jle    545705 <_Z9DrawEquipii+0x1a55>
+  5454f6:	0f bf 54 24 2a       	movsx  edx,WORD PTR [rsp+0x2a]
+  5454fb:	8b 44 24 18          	mov    eax,DWORD PTR [rsp+0x18]
+  5454ff:	45 31 ed             	xor    r13d,r13d
+  545502:	31 ed                	xor    ebp,ebp
+  545504:	45 31 e4             	xor    r12d,r12d
+  545507:	01 c0                	add    eax,eax
+  545509:	89 54 24 20          	mov    DWORD PTR [rsp+0x20],edx
+  54550d:	83 c2 10             	add    edx,0x10
+  545510:	89 44 24 0c          	mov    DWORD PTR [rsp+0xc],eax
+  545514:	89 54 24 14          	mov    DWORD PTR [rsp+0x14],edx
+  545518:	48 8b 91 08 0a 00 00 	mov    rdx,QWORD PTR [rcx+0xa08]
+  54551f:	48 85 d2             	test   rdx,rdx
+  545522:	0f 84 00 01 00 00    	je     545628 <_Z9DrawEquipii+0x1978>
+  545528:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  54552f:	00 
+  545530:	48 63 dd             	movsxd rbx,ebp
+  545533:	31 c0                	xor    eax,eax
+  545535:	83 bc 9a d8 03 00 00 	cmp    DWORD PTR [rdx+rbx*4+0x3d8],0x0
+  54553c:	00 
+  54553d:	8b bc 99 a8 00 00 00 	mov    edi,DWORD PTR [rcx+rbx*4+0xa8]
+  545544:	44 8b bc 99 d8 06 00 	mov    r15d,DWORD PTR [rcx+rbx*4+0x6d8]
+  54554b:	00 
+  54554c:	0f 9e c0             	setle  al
+  54554f:	85 ff                	test   edi,edi
+  545551:	41 0f 4f c4          	cmovg  eax,r12d
+  545555:	45 85 ff             	test   r15d,r15d
+  545558:	0f 8e 92 01 00 00    	jle    5456f0 <_Z9DrawEquipii+0x1a40>
+  54555e:	83 fd 0f             	cmp    ebp,0xf
+  545561:	0f 8f a1 01 00 00    	jg     545708 <_Z9DrawEquipii+0x1a58>
+  545567:	8b 44 24 10          	mov    eax,DWORD PTR [rsp+0x10]
+  54556b:	8b bc 24 30 02 00 00 	mov    edi,DWORD PTR [rsp+0x230]
+  545572:	89 c2                	mov    edx,eax
+  545574:	c1 fa 1f             	sar    edx,0x1f
+  545577:	f7 7c 24 0c          	idiv   DWORD PTR [rsp+0xc]
+  54557b:	8b 94 24 40 02 00 00 	mov    edx,DWORD PTR [rsp+0x240]
+  545582:	01 c0                	add    eax,eax
+  545584:	41 0f af c5          	imul   eax,r13d
+  545588:	66 03 44 24 1c       	add    ax,WORD PTR [rsp+0x1c]
+  54558d:	98                   	cwde
+  54558e:	8d 70 20             	lea    esi,[rax+0x20]
+  545591:	39 d6                	cmp    esi,edx
+  545593:	7c 6a                	jl     5455ff <_Z9DrawEquipii+0x194f>
+  545595:	39 d0                	cmp    eax,edx
+  545597:	7f 66                	jg     5455ff <_Z9DrawEquipii+0x194f>
+  545599:	39 7c 24 14          	cmp    DWORD PTR [rsp+0x14],edi
+  54559d:	7c 60                	jl     5455ff <_Z9DrawEquipii+0x194f>
+  54559f:	39 7c 24 20          	cmp    DWORD PTR [rsp+0x20],edi
+  5455a3:	7f 5a                	jg     5455ff <_Z9DrawEquipii+0x194f>
+  5455a5:	bf f5 5f 65 00       	mov    edi,0x655ff5
+  5455aa:	e8 21 5d fb ff       	call   4fb2d0 <_Z14GetTooltipInfoPKc>
+  5455af:	4c 8b 30             	mov    r14,QWORD PTR [rax]
+  5455b2:	49 89 c7             	mov    r15,rax
+  5455b5:	4c 39 f0             	cmp    rax,r14
+  5455b8:	75 0e                	jne    5455c8 <_Z9DrawEquipii+0x1918>
+  5455ba:	eb 3c                	jmp    5455f8 <_Z9DrawEquipii+0x1948>
+  5455bc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  5455c0:	4d 8b 36             	mov    r14,QWORD PTR [r14]
+  5455c3:	4d 39 f7             	cmp    r15,r14
+  5455c6:	74 30                	je     5455f8 <_Z9DrawEquipii+0x1948>
+  5455c8:	48 8b 34 dd 40 5b 8c 	mov    rsi,QWORD PTR [rbx*8+0x8c5b40]
+  5455cf:	00 
+  5455d0:	49 8d 7e 10          	lea    rdi,[r14+0x10]
+  5455d4:	e8 87 05 ec ff       	call   405b60 <_ZNKSs7compareEPKc@plt>
+  5455d9:	85 c0                	test   eax,eax
+  5455db:	75 e3                	jne    5455c0 <_Z9DrawEquipii+0x1910>
+  5455dd:	49 8b 56 18          	mov    rdx,QWORD PTR [r14+0x18]
+  5455e1:	48 8b 3c dd 20 65 8c 	mov    rdi,QWORD PTR [rbx*8+0x8c6520]
+  5455e8:	00 
+  5455e9:	31 f6                	xor    esi,esi
+  5455eb:	e8 70 63 07 00       	call   5bb960 <_Z13RenderTooltipPKcS0_S0_>
+  5455f0:	4d 8b 36             	mov    r14,QWORD PTR [r14]
+  5455f3:	4d 39 f7             	cmp    r15,r14
+  5455f6:	75 d0                	jne    5455c8 <_Z9DrawEquipii+0x1918>
+  5455f8:	48 8b 0d 01 72 38 00 	mov    rcx,QWORD PTR [rip+0x387201]        # 8cc800 <curPlayer>
+  5455ff:	41 83 c5 01          	add    r13d,0x1
+  545603:	44 3b 6c 24 18       	cmp    r13d,DWORD PTR [rsp+0x18]
+  545608:	0f 8d f7 00 00 00    	jge    545705 <_Z9DrawEquipii+0x1a55>
+  54560e:	48 8b 91 08 0a 00 00 	mov    rdx,QWORD PTR [rcx+0xa08]
+  545615:	83 c5 01             	add    ebp,0x1
+  545618:	48 89 ce             	mov    rsi,rcx
+  54561b:	48 85 d2             	test   rdx,rdx
+  54561e:	0f 85 0c ff ff ff    	jne    545530 <_Z9DrawEquipii+0x1880>
+  545624:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  545628:	48 63 dd             	movsxd rbx,ebp
+  54562b:	31 c0                	xor    eax,eax
+  54562d:	83 bc 99 a8 00 00 00 	cmp    DWORD PTR [rcx+rbx*4+0xa8],0x0
+  545634:	00 
+  545635:	44 8b b4 99 d8 06 00 	mov    r14d,DWORD PTR [rcx+rbx*4+0x6d8]
+  54563c:	00 
+  54563d:	0f 9e c0             	setle  al
+  545640:	45 85 f6             	test   r14d,r14d
+  545643:	0f 8f 15 ff ff ff    	jg     54555e <_Z9DrawEquipii+0x18ae>
+  545649:	85 c0                	test   eax,eax
+  54564b:	0f 84 0d ff ff ff    	je     54555e <_Z9DrawEquipii+0x18ae>
+  545651:	83 c5 01             	add    ebp,0x1
+  545654:	eb d2                	jmp    545628 <_Z9DrawEquipii+0x1978>
+  545656:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  54565d:	00 00 00 
+  545660:	85 d2                	test   edx,edx
+  545662:	0f 84 66 fd ff ff    	je     5453ce <_Z9DrawEquipii+0x171e>
+  545668:	41 83 c4 01          	add    r12d,0x1
+  54566c:	e9 1f fd ff ff       	jmp    545390 <_Z9DrawEquipii+0x16e0>
+  545671:	0f 1f 80 00 00 00 00 	nop    DWORD PTR [rax+0x0]
+  545678:	48 85 ed             	test   rbp,rbp
+  54567b:	74 4d                	je     5456ca <_Z9DrawEquipii+0x1a1a>
+  54567d:	0f 1f 00             	nop    DWORD PTR [rax]
+  545680:	49 63 dc             	movsxd rbx,r12d
+  545683:	31 c0                	xor    eax,eax
+  545685:	83 bc 9d d8 03 00 00 	cmp    DWORD PTR [rbp+rbx*4+0x3d8],0x0
+  54568c:	00 
+  54568d:	44 8b 8c 99 a8 00 00 	mov    r9d,DWORD PTR [rcx+rbx*4+0xa8]
+  545694:	00 
+  545695:	44 8b 84 99 98 06 00 	mov    r8d,DWORD PTR [rcx+rbx*4+0x698]
+  54569c:	00 
+  54569d:	0f 9e c0             	setle  al
+  5456a0:	45 85 c9             	test   r9d,r9d
+  5456a3:	41 0f 4f c5          	cmovg  eax,r13d
+  5456a7:	45 85 c0             	test   r8d,r8d
+  5456aa:	0f 8f 1e fd ff ff    	jg     5453ce <_Z9DrawEquipii+0x171e>
+  5456b0:	85 c0                	test   eax,eax
+  5456b2:	0f 84 16 fd ff ff    	je     5453ce <_Z9DrawEquipii+0x171e>
+  5456b8:	41 83 c4 01          	add    r12d,0x1
+  5456bc:	eb c2                	jmp    545680 <_Z9DrawEquipii+0x19d0>
+  5456be:	85 c0                	test   eax,eax
+  5456c0:	0f 84 08 fd ff ff    	je     5453ce <_Z9DrawEquipii+0x171e>
+  5456c6:	41 83 c4 01          	add    r12d,0x1
+  5456ca:	49 63 dc             	movsxd rbx,r12d
+  5456cd:	31 c0                	xor    eax,eax
+  5456cf:	83 bc 99 a8 00 00 00 	cmp    DWORD PTR [rcx+rbx*4+0xa8],0x0
+  5456d6:	00 
+  5456d7:	44 8b 94 99 98 06 00 	mov    r10d,DWORD PTR [rcx+rbx*4+0x698]
+  5456de:	00 
+  5456df:	0f 9e c0             	setle  al
+  5456e2:	45 85 d2             	test   r10d,r10d
+  5456e5:	0f 8f e3 fc ff ff    	jg     5453ce <_Z9DrawEquipii+0x171e>
+  5456eb:	eb d1                	jmp    5456be <_Z9DrawEquipii+0x1a0e>
+  5456ed:	0f 1f 00             	nop    DWORD PTR [rax]
+  5456f0:	85 c0                	test   eax,eax
+  5456f2:	0f 84 66 fe ff ff    	je     54555e <_Z9DrawEquipii+0x18ae>
+  5456f8:	83 c5 01             	add    ebp,0x1
+  5456fb:	0f 1f 44 00 00       	nop    DWORD PTR [rax+rax*1+0x0]
+  545700:	e9 2b fe ff ff       	jmp    545530 <_Z9DrawEquipii+0x1880>
+  545705:	48 89 ce             	mov    rsi,rcx
+  545708:	83 7c 24 38 08       	cmp    DWORD PTR [rsp+0x38],0x8
+  54570d:	0f 8f 65 02 00 00    	jg     545978 <_Z9DrawEquipii+0x1cc8>
+  545713:	44 0f b7 7c 24 36    	movzx  r15d,WORD PTR [rsp+0x36]
+  545719:	0f b7 4c 24 34       	movzx  ecx,WORD PTR [rsp+0x34]
+  54571e:	45 31 ed             	xor    r13d,r13d
+  545721:	45 31 e4             	xor    r12d,r12d
+  545724:	31 ed                	xor    ebp,ebp
+  545726:	41 83 c7 35          	add    r15d,0x35
+  54572a:	83 c1 36             	add    ecx,0x36
+  54572d:	45 0f bf ff          	movsx  r15d,r15w
+  545731:	66 89 4c 24 18       	mov    WORD PTR [rsp+0x18],cx
+  545736:	45 8d 77 20          	lea    r14d,[r15+0x20]
+  54573a:	44 89 7c 24 1c       	mov    DWORD PTR [rsp+0x1c],r15d
+  54573f:	45 89 f7             	mov    r15d,r14d
+  545742:	45 89 ee             	mov    r14d,r13d
+  545745:	0f 1f 00             	nop    DWORD PTR [rax]
+  545748:	48 63 c5             	movsxd rax,ebp
+  54574b:	44 8b 94 86 e8 00 00 	mov    r10d,DWORD PTR [rsi+rax*4+0xe8]
+  545752:	00 
+  545753:	45 85 d2             	test   r10d,r10d
+  545756:	0f 84 88 00 00 00    	je     5457e4 <_Z9DrawEquipii+0x1b34>
+  54575c:	8b 84 24 40 02 00 00 	mov    eax,DWORD PTR [rsp+0x240]
+  545763:	8b 94 24 30 02 00 00 	mov    edx,DWORD PTR [rsp+0x230]
+  54576a:	41 39 c7             	cmp    r15d,eax
+  54576d:	7c 71                	jl     5457e0 <_Z9DrawEquipii+0x1b30>
+  54576f:	39 44 24 1c          	cmp    DWORD PTR [rsp+0x1c],eax
+  545773:	7f 6b                	jg     5457e0 <_Z9DrawEquipii+0x1b30>
+  545775:	0f b7 4c 24 18       	movzx  ecx,WORD PTR [rsp+0x18]
+  54577a:	43 8d 04 f6          	lea    eax,[r14+r14*8]
+  54577e:	8d 04 41             	lea    eax,[rcx+rax*2]
+  545781:	98                   	cwde
+  545782:	8d 48 12             	lea    ecx,[rax+0x12]
+  545785:	39 d1                	cmp    ecx,edx
+  545787:	7c 57                	jl     5457e0 <_Z9DrawEquipii+0x1b30>
+  545789:	39 d0                	cmp    eax,edx
+  54578b:	7f 53                	jg     5457e0 <_Z9DrawEquipii+0x1b30>
+  54578d:	bf f8 35 65 00       	mov    edi,0x6535f8
+  545792:	e8 39 5b fb ff       	call   4fb2d0 <_Z14GetTooltipInfoPKc>
+  545797:	48 8b 18             	mov    rbx,QWORD PTR [rax]
+  54579a:	49 89 c5             	mov    r13,rax
+  54579d:	48 39 d8             	cmp    rax,rbx
+  5457a0:	75 0e                	jne    5457b0 <_Z9DrawEquipii+0x1b00>
+  5457a2:	eb 3c                	jmp    5457e0 <_Z9DrawEquipii+0x1b30>
+  5457a4:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+  5457a8:	48 8b 1b             	mov    rbx,QWORD PTR [rbx]
+  5457ab:	49 39 dd             	cmp    r13,rbx
+  5457ae:	74 30                	je     5457e0 <_Z9DrawEquipii+0x1b30>
+  5457b0:	49 8b b4 24 40 5b 8c 	mov    rsi,QWORD PTR [r12+0x8c5b40]
+  5457b7:	00 
+  5457b8:	48 8d 7b 10          	lea    rdi,[rbx+0x10]
+  5457bc:	e8 9f 03 ec ff       	call   405b60 <_ZNKSs7compareEPKc@plt>
+  5457c1:	85 c0                	test   eax,eax
+  5457c3:	75 e3                	jne    5457a8 <_Z9DrawEquipii+0x1af8>
+  5457c5:	48 8b 53 18          	mov    rdx,QWORD PTR [rbx+0x18]
+  5457c9:	49 8b bc 24 20 65 8c 	mov    rdi,QWORD PTR [r12+0x8c6520]
+  5457d0:	00 
+  5457d1:	31 f6                	xor    esi,esi
+  5457d3:	e8 88 61 07 00       	call   5bb960 <_Z13RenderTooltipPKcS0_S0_>
+  5457d8:	48 8b 1b             	mov    rbx,QWORD PTR [rbx]
+  5457db:	49 39 dd             	cmp    r13,rbx
+  5457de:	75 d0                	jne    5457b0 <_Z9DrawEquipii+0x1b00>
+  5457e0:	41 83 c6 01          	add    r14d,0x1
+  5457e4:	83 c5 01             	add    ebp,0x1
+  5457e7:	49 83 c4 08          	add    r12,0x8
+  5457eb:	83 fd 10             	cmp    ebp,0x10
+  5457ee:	74 10                	je     545800 <_Z9DrawEquipii+0x1b50>
+  5457f0:	48 8b 35 09 70 38 00 	mov    rsi,QWORD PTR [rip+0x387009]        # 8cc800 <curPlayer>
+  5457f7:	e9 4c ff ff ff       	jmp    545748 <_Z9DrawEquipii+0x1a98>
+  5457fc:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
