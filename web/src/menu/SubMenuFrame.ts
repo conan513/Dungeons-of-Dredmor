@@ -49,14 +49,14 @@ export class SubMenuFrame {
    *   2. Center bg_paintingframe.png  (832×632)
    *   3. Tile topbar_horz_tile_bg.png (400×64) horizontally across the very top
    *   4. Center menubg_sepia.png      (800×600)  – only if sepiaPath != null
-   *   5. Center titleImg on the topbar (64 px high strip)
+   *   5. Center titleImg on the full canvas
    *
    * @param ctx      Canvas rendering context
    * @param width    Canvas width
    * @param height   Canvas height
-   * @param titleImgPath  Path to the title logo image placed on the topbar
+   * @param titleImgPath  Path to the title image centered over the background
    * @param sepiaPath     Path to the inner sepia background (default: menubg_sepia.png).
-   *                      Pass null to skip (ChooseDifficulty draws it separately).
+   *                      Pass null to skip the sepia layer.
    */
   public renderBackground(
     ctx: CanvasRenderingContext2D,
@@ -88,7 +88,6 @@ export class SubMenuFrame {
 
     // 3. Tile topbar (64 px high) from left to right across the very top
     const topbarImg = this.assetMgr.getImageSync('/ui/menus/topbar_horz_tile_bg.png');
-    const TOPBAR_H = topbarImg ? topbarImg.height : 64; // always 64 in original
     if (topbarImg) {
       const cols = Math.ceil(width / topbarImg.width);
       for (let i = 0; i < cols; i++) {
@@ -108,12 +107,12 @@ export class SubMenuFrame {
       }
     }
 
-    // 5. Center title on topbar
+    // 5. The title image is centered on the whole canvas, after the sepia layer.
     const titleImg = this.assetMgr.getImageSync(titleImgPath);
     if (titleImg) {
       const tx = Math.floor((width - titleImg.width) / 2);
-      const ty = Math.floor((TOPBAR_H - titleImg.height) / 2);
-      ctx.drawImage(titleImg, tx, Math.max(0, ty));
+      const ty = Math.floor((height - titleImg.height) / 2);
+      ctx.drawImage(titleImg, tx, ty);
     }
 
     return { sepiaX, sepiaY };

@@ -4,13 +4,12 @@ import { SubMenuFrame } from './SubMenuFrame';
 /**
  * ChooseDifficultyMenu — reconstructed from Dredmor-amd64 @ 0x4ec340.
  *
- * BuildFramedBackground is called with (NULL, NULL), so SubMenuFrame draws:
- *   stone → paintingframe → topbar  (but NOT sepia, NOT title yet)
+ * BuildFramedBackground is called with (NULL, NULL). The menu then draws its
+ * own centered title and difficulty panel over that framed background.
  *
  * Then ChooseDifficultyMenu draws:
- *   1. menubg_sepia.png  centered
- *   2. panel_choosedifficulty107.png (460×600) centered
- *   3. title_choosedifficulty.png on topbar
+ *   1. title_choosedifficulty.png centered
+ *   2. panel_choosedifficulty107.png centered
  *   4. Back / Done buttons
  */
 export class DiffMenuScene {
@@ -123,19 +122,10 @@ export class DiffMenuScene {
   // ── Render ────────────────────────────────────────────────────────────────
 
   public render(ctx: CanvasRenderingContext2D, width: number, height: number): void {
-    // 1. Stone + painting frame + topbar (ChooseDifficultyMenu calls BFB with NULL, NULL)
+    // The original menu draws its own centered title over the stone/frame layers.
     this.frame.renderBackground(ctx, width, height, '/ui/menus/title_choosedifficulty.png', null);
 
-    // 2. menubg_sepia.png centered
-    const sepia = this.assetMgr.getImageSync('/ui/menus/menubg_sepia.png');
-    if (sepia) {
-      ctx.drawImage(sepia,
-        Math.floor((width  - sepia.width)  / 2),
-        Math.floor((height - sepia.height) / 2)
-      );
-    }
-
-    // 3. panel_choosedifficulty107.png (460×600) centered
+    // panel_choosedifficulty107.png (460×600) centered over the title layer.
     const p = this.getPanelRect(width, height);
     const panelImg = this.assetMgr.getImageSync('/ui/menus/panel_choosedifficulty107.png');
     if (panelImg) ctx.drawImage(panelImg, p.x, p.y);
